@@ -291,7 +291,7 @@ $("bNova").onclick=async()=>{const s=$("nSenha").value, s2=$("nSenha2").value;
     if(!r.ok){msgE(await erroAuth(r));}else{modoNova=false; $("nSenha").value=$("nSenha2").value=""; await iniciar();}}
   catch(x){msgE("Sem conexão agora. Tente de novo.");}
   $("bNova").disabled=false;};
-function encherClinicas(){const cs=$("cClin"); if(D&&cs.options.length<2)cs.innerHTML='<option value="">Escolha a sua clínica…</option><option value="__gerente">👔 Sou gerente</option>'+D.clinicas.slice().sort((a,b)=>a.nome.localeCompare(b.nome)).map(c=>`<option value="${c.id}">${esc(c.nome)}</option>`).join("");}
+function encherClinicas(){const cs=$("cClin"); if(D&&cs.options.length<3)cs.innerHTML='<option value="">Escolha a sua clínica…</option><option value="__gerente">👔 Sou gerente</option>'+D.clinicas.slice().sort((a,b)=>a.nome.localeCompare(b.nome)).map(c=>`<option value="${c.id}">${esc(c.nome)}</option>`).join("");}
 $("irCriar").onclick=()=>{encherClinicas();$("cEmail").value=$("cEmail").value||$("lEmail").value;telaEntrada("fCriar");};
 $("irEsqueci").onclick=()=>{$("rEmail").value=$("rEmail").value||$("lEmail").value;telaEntrada("fEsqueci");};
 document.querySelectorAll(".irEntrar").forEach(x=>x.onclick=()=>telaEntrada("fEntrar"));
