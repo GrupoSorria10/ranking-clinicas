@@ -161,7 +161,9 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 <div id="v3" hidden><div class="card"><div class="sub" id="gsub">Escolha a sua clínica na aba "Minha clínica" para ver a sua gerência.</div><table id="gtab"></table></div></div>
 <div id="v2" hidden><div class="card"><table id="tab"></table></div></div>
 <div id="v7" hidden><div id="acescad"></div></div>
-<div id="v8" hidden><div id="repaba"></div></div>
+<div id="v8" hidden>
+<div class="reptabs" style="margin-top:0"><button class="tab" id="swA" aria-selected="false">👀 Acompanhamento de acesso</button><button class="tab" id="swP" aria-selected="true">📝 Acompanhamento de preenchimento</button></div>
+<div id="acoacesso" hidden></div><div id="repaba"></div></div>
 <div id="v4" hidden>
 <div class="card"><div class="sec" style="margin-top:0">A nota da clínica</div>
 <p>A nota vai de <b>0 a 100</b>. Ela é a soma de 6 indicadores do mês, que juntos valem 100 pontos.</p>
@@ -676,7 +678,52 @@ function desenharGerencia(meu){
 }
 const ABAS=[["t1","v1"],["t3","v3"],["t2","v2"],["t4","v4"],["t5","v7"],["t6","v8"]];
 function aba(id){ABAS.forEach(([t,v])=>{const on=t===id;document.getElementById(t).setAttribute("aria-selected",on);document.getElementById(v).hidden=!on;});}
-ABAS.forEach(([t])=>document.getElementById(t).onclick=()=>{aba(t); if(t==="t5")carregarAcessosAba(); if(t==="t6")carregarReportes();});
+ABAS.forEach(([t])=>document.getElementById(t).onclick=()=>{aba(t); if(t==="t5")carregarAcessosAba(); if(t==="t6")abrirAcomp(ler("acomp")||"p");});
+// Aba Acompanhamento com dois cards (Willian, 08/12/2026): acesso ao site e preenchimento do acompanhamento.
+async function abrirAcomp(q){guardar("acomp",q);
+  $("swA").setAttribute("aria-selected",q==="a"); $("swP").setAttribute("aria-selected",q==="p");
+  $("acoacesso").hidden=q!=="a"; $("repaba").hidden=q!=="p";
+  if(q==="p"){carregarReportes();return;}
+  const box=$("acoacesso"); if(!P||!(P.papel==="gerente"||P.papel==="admin")){box.innerHTML="";return;}
+  for(let i=0;i<50&&!D;i++)await new Promise(r=>setTimeout(r,200));
+  let g; try{g=await gerenteDoEmail();}catch(e){box.innerHTML='<div class="card erro">Não foi possível carregar agora. Tente de novo em instantes.</div>';return;}
+  if(!g){box.innerHTML='<div class="card erro">Este e-mail não está cadastrado como gerente.</div>';return;}
+  relatorioAcessos(box,g==="*"?null:g);}
+$("swA").onclick=()=>abrirAcomp("a"); $("swP").onclick=()=>abrirAcomp("p");
+// Relatório de acessos ao site. gerFixa = null (administrador: todas as gerências, com filtro) ou o nome da gerência do gerente.
+// O gerente só recebe do Supabase os acessos das clínicas da gerência dele (política acessos_gerente_le).
+async function relatorioAcessos(box,gerFixa){
+  const tk=await token();
+  if(!tk){telaEntrada("fEntrar","Sua sessão terminou. Entre de novo.");return;}
+  box.innerHTML='<div class="card sub">Carregando acessos…</div>';
+  const hoje=diaSP(new Date()), ini=hoje.slice(0,8)+"01";
+  let rows=[],de=0;
+  try{ while(true){const r=await fetch(`${SBU}/rest/v1/acessos?select=email,clinica,criado_em&criado_em=gte.${ini}T03:00:00Z&order=criado_em.desc`,{headers:{apikey:SBK,Authorization:"Bearer "+tk,Range:`${de}-${de+999}`}});
+      if(r.status===401){limparSessao();telaEntrada("fEntrar","Sua sessão terminou. Entre de novo.");return;}
+      if(!r.ok)throw new Error(r.status); const L=await r.json(); rows=rows.concat(L.filter(x=>(x.email||"").toLowerCase()!==ADMIN_EMAIL)); if(L.length<1000)break; de+=1000;} }
+  catch(e){box.innerHTML='<div class="card erro">Não foi possível carregar os acessos agora. Tente de novo em alguns minutos.</div>';return;}
+  const N=diasTrab(ini,hoje), nomes={}, ger={};
+  D.clinicas.filter(c=>!gerFixa||c.gerencia===gerFixa).forEach(c=>{nomes[c.id]=c.nome;ger[c.id]=c.gerencia;});
+  rows=rows.filter(r=>nomes[r.clinica]);  // só acessos com clínica (gerentes sem clínica não entram)
+  const porC={}; for(const r of rows){const k=diaSP(new Date(r.criado_em));
+    const x=porC[r.clinica]||(porC[r.clinica]={n:0,dias:new Set(),em:{}}); x.n++; x.dias.add(k);
+    const e=x.em[r.email]||(x.em[r.email]={n:0,dias:new Set(),ult:r.criado_em}); e.n++; e.dias.add(k); if(r.criado_em>e.ult)e.ult=r.criado_em;}
+  const L=Object.keys(nomes).map(id=>({id,nome:nomes[id],ger:ger[id],x:porC[id]||{n:0,dias:new Set(),em:{}}}))
+    .sort((a,b)=>a.x.dias.size-b.x.dias.size||a.nome.localeCompare(b.nome));
+  const emails=new Set(rows.map(r=>r.email)), hojeC=L.filter(c=>c.x.dias.has(hoje)).length, nada=L.filter(c=>!c.x.n).length;
+  const gers=[...new Set(L.map(c=>c.ger))].sort(), mes=new Date(ini+"T12:00:00").toLocaleString("pt-BR",{month:"long"});
+  let h=`<div class="card"><div class="sec" style="margin-top:0">👀 Acompanhamento de acesso · ${mes} (01 a ${hoje.slice(8)}/${hoje.slice(5,7)})${gerFixa?" · "+esc(gerFixa):""}</div>
+  <div class="sub">Quem está abrindo o site. Dias trabalhados no mês até hoje: ${N}. Cada abertura do site com a clínica escolhida conta 1 acesso; vários acessos no mesmo dia contam 1 dia.</div>
+  <div class="kpis"><div class="kpi"><b>${hojeC} de ${L.length}</b>clínicas acessaram hoje</div><div class="kpi"><b>${nada}</b>sem nenhum acesso no mês</div><div class="kpi"><b>${emails.size}</b>pessoas acessaram no mês</div></div>
+  ${gerFixa?"":`<div style="margin-top:12px"><select class="accger" style="max-width:260px"><option value="">Todas as gerências</option>${gers.map(g=>`<option>${esc(g)}</option>`).join("")}</select></div>`}</div>
+  <div class="card"><table class="adm acctab"><tr><td><b>Clínica</b></td><td class="n"><b>Hoje</b></td><td class="n"><b>Dias com acesso</b></td><td class="n"><b>Acessos</b></td></tr>`;
+  for(const c of L){const em=Object.entries(c.x.em).sort((a,b)=>b[1].dias.size-a[1].dias.size);
+    h+=`<tr class="${c.x.n?"":"zero"}" data-g="${esc(c.ger)}"><td><details><summary>${esc(c.nome)}</summary>${em.length?em.map(([e,v])=>`<div class="em">${esc(e)} · ${v.dias.size} de ${N} dias · ${v.n} acesso${v.n>1?"s":""} · último ${horaSP(v.ult)}</div>`).join(""):'<div class="em">Nenhum acesso no mês.</div>'}</details><div class="em">${esc(c.ger)}</div></td>
+    <td class="n">${c.x.dias.has(hoje)?"✅":"—"}</td><td class="n">${c.x.dias.size} de ${N}</td><td class="n">${c.x.n}</td></tr>`;}
+  h+=`</table><div class="ft">Em vermelho, as clínicas sem nenhum acesso no mês. Toque no nome da clínica para ver quem acessou.</div></div>`;
+  box.innerHTML=h;
+  const sg=box.querySelector(".accger"); if(sg)sg.onchange=e=>{const g=e.target.value;box.querySelectorAll(".acctab tr[data-g]").forEach(tr=>tr.hidden=!!g&&tr.dataset.g!==g);};
+}
 Promise.all([fetch("dados.json?v="+Date.now()).then(r=>r.json()),fetch("acoes.json?v="+Date.now()).then(r=>r.json())]).then(([d,a])=>{
   D=d;A=a; encherClinicas();
   document.getElementById("sub").textContent=`Dados até ${d.data_br} · ${d.dia_trabalhado}º de ${d.dias_mes} dias trabalhados de ${d.mes}`;
