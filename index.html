@@ -172,9 +172,9 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 <div class="ind-row"><div><div class="ind-n">🎯 Faturamento</div><div class="ind-h">A clínica está no ritmo quando o faturamento do mês até hoje, mantido o mesmo ritmo até o fim do mês, chega ao objetivo da clínica. No ritmo vale tudo; fora do ritmo vale zero.</div></div><div class="pill ok">30</div></div>
 <div class="ind-row"><div><div class="ind-n">📋 Performance de avaliação</div><div class="ind-h">Compara a clínica com o padrão ouro do grupo: contratação (até 10 pontos, padrão de 65% das avaliações fechadas), ticket médio (até 7, padrão de R$ 1.621) e pedida (até 3, padrão de R$ 4.500). Cada parte vale proporcional ao quanto chega do padrão.</div></div><div class="pill ok">20</div></div>
 <div class="ind-row"><div><div class="ind-n">⭐ Avaliação do Google</div><div class="ind-h">Avaliações 5★ do mês contra o objetivo do plano de notas até hoje. Avaliações de 1 a 4★ aumentam o número de 5★ necessárias. Clínica com objetivo de manter 5,0 fica no ritmo enquanto exibir 5,0. No ritmo vale tudo; fora, zero.</div></div><div class="pill ok">10</div></div>
-<div class="ind-row"><div><div class="ind-n">🙂 Reclamações</div><div class="ind-h">Começa com 10. Cada reclamação de paciente no mês tira 2 pontos.</div></div><div class="pill ok">10</div></div>
+<div class="ind-row"><div><div class="ind-n">🙂 Reclamações</div><div class="ind-h">Começa com 10. Cada reclamação de paciente no mês tira 1 ponto.</div></div><div class="pill ok">10</div></div>
 <div class="ind-row"><div><div class="ind-n">📈 Crescimento de avaliação</div><div class="ind-h">Primeiras avaliações do mês contra o mês anterior no mesmo número de dias trabalhados. Crescer 10% ou mais vale tudo; entre 0 e 10% vale proporcional; caiu, zero.</div></div><div class="pill ok">15</div></div>
-<div class="ind-row"><div><div class="ind-n">🧾 Pagamento por atendimento</div><div class="ind-h">Faturamento do mês dividido pelos pacientes que compareceram. Chegando ao objetivo do grupo, de R$ 280 por atendimento, vale tudo; abaixo, zero.</div></div><div class="pill ok">15</div></div></div>
+<div class="ind-row"><div><div class="ind-n">🧾 Pagamento por atendimento</div><div class="ind-h">Faturamento do mês dividido pelos pacientes que compareceram. Chegando ao objetivo do grupo, de R$ 300 por atendimento, vale tudo; abaixo, zero.</div></div><div class="pill ok">15</div></div></div>
 <div class="card"><div class="sec" style="margin-top:0">Missão do dia</div>
 <p>A missão do dia mostra <b>todos os indicadores fora do padrão</b> em 🔴 vermelho, começando pelo que mais tira pontos da nota, cada um com o que fazer hoje. Os que estão no padrão aparecem em 🟢 verde, para manter. Na Performance de avaliação, contratação, ticket e pedida aparecem separados, cada um com a sua cor. No topo, o objetivo de hoje mostra o menor grupo de indicadores que faz a clínica subir cerca de 10 posições no ranking; esses indicadores vêm primeiro, marcados como prioridade. Em cada indicador aparece quantas posições a clínica sobe se recuperar só aquele indicador, contando que as outras clínicas fiquem como estão.</p>
 <div class="sec">Quando atualiza</div>
@@ -345,7 +345,7 @@ const CAMPOS_PARTE={"Contratação":["feitas","fechadas"],"Ticket":["fechadas","
 function alvoDe(k,i){
   if(i.alvo)return i.alvo; const h=String(i.hoje||"");
   if(k==="google"||k==="crescimento"){const m=h.match(/Hoje: (?:pelo menos )?(\d+)/);return {n:m?+m[1]:1};}
-  if(k==="pagantes"){const m=h.match(/R\$ ([\d.]+)/);return {rs_at:m?+m[1].replace(/\./g,""):280};}
+  if(k==="pagantes"){const m=h.match(/R\$ ([\d.]+)/);return {rs_at:m?+m[1].replace(/\./g,""):300};}
   return {};}
 // Itens do acompanhamento da clínica = todos os indicadores fora do padrão (pedido do Willian), com o número do dia guardado junto.
 function itensReport(c){const L=[];
@@ -428,7 +428,7 @@ async function renderReport(c){
     catch(e){m.textContent="Sem conexão agora. Tente de novo.";b.disabled=false;}};
 }
 // ---------- Aba Acompanhamento (gerente e administrador) ----------
-let repData=null, repGer="";
+let repData=null, repFim=null, repGer="";
 async function carregarReportes(){
   const el=$("repaba"); if(!P||!(P.papel==="gerente"||P.papel==="admin")){el.innerHTML="";return;}
   el.innerHTML='<div class="card sub">Carregando acompanhamento…</div>';
@@ -439,6 +439,8 @@ async function carregarReportes(){
   const gers=g==="*"?[...new Set(D.clinicas.map(c=>c.gerencia))].sort():[g];
   if(g!=="*")repGer=g;
   const CL=D.clinicas.filter(c=>!repGer||c.gerencia===repGer);
+  let fimP=repFim&&repFim>dia?repFim:dia; if(fimP>ag.data)fimP=ag.data;
+  if(fimP>dia){await reportesPeriodo(el,ag,dia,fimP,gers,CL);return;}
   let L; try{L=await lerReportes(`data=eq.${dia}`);}catch(e){el.innerHTML='<div class="card erro">Não foi possível carregar o acompanhamento agora.</div>';return;}
   const por={}; L.forEach(r=>(por[r.clinica]=por[r.clinica]||{})[r.periodo]=r);
   const venceu=pp=>!hoje||ag.min>PRAZO[pp];
@@ -455,8 +457,7 @@ async function carregarReportes(){
   const cnt=t=>linhas.filter(x=>x.st[perAtual].tipo===t).length;
   let h=`<div class="card"><div class="sec" style="margin-top:0">📝 Acompanhamento das clínicas</div>
    <div class="sub">Manhã até 13:00 (objetivo proporcional: 5 de 11 horas do dia) · Tarde até 19:00 (objetivo do dia todo, somando manhã e tarde). Toque na clínica para ver os números.</div>
-   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><input type="date" id="repdia" value="${dia}" style="padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)">
-   ${gers.length>1?`<select id="repger" style="max-width:260px"><option value="">Todas as gerências</option>${gers.map(x=>`<option${x===repGer?" selected":""}>${esc(x)}</option>`).join("")}</select>`:""}</div>
+   ${filtroRep(dia,dia,ag.data,gers)}
    <div class="kpis"><div class="kpi"><b>${cnt("nao")}</b>não preencheram</div><div class="kpi"><b>${cnt("fora")}</b>fora do ritmo</div><div class="kpi"><b>${cnt("ok")}</b>no ritmo</div></div>
    <div class="sub" style="margin-top:6px">Contagem do período ${perAtual==="manha"?"da manhã":"da tarde"}${hoje?"":" ("+dia.split("-").reverse().join("/")+")"}.</div></div>`;
   const cobrar=linhas.filter(x=>["nao","fora"].includes(x.st[perAtual].tipo));
@@ -467,9 +468,49 @@ async function carregarReportes(){
   for(const x of linhas)h+=`<tr class="${x.st[perAtual].tipo==="nao"?"zero":""}"><td><details><summary>${esc(x.c.nome)}</summary>${det(x.st.manha)}${det(x.st.tarde)}</details><div class="em">${esc(x.c.gerencia)}</div></td>
     <td class="rst ${x.st.manha.tipo}">${esc(x.st.manha.txt)}</td><td class="rst ${x.st.tarde.tipo}">${esc(x.st.tarde.txt)}</td></tr>`;
   h+=`</table></div>`;
-  el.innerHTML=h;
-  $("repdia").onchange=e=>{repData=e.target.value||null;carregarReportes();};
-  const sg=$("repger"); if(sg)sg.onchange=()=>{repGer=sg.value;carregarReportes();};
+  el.innerHTML=h; ligarFiltroRep();
+}
+// Filtro de período no acompanhamento de preenchimento (Willian, 10/12/2026): De/até; um dia só = visão do dia.
+const ESTD='style="padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)"';
+function filtroRep(ini,fim,hoje,gers){
+  return `<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px">De <input type="date" id="repdia" value="${ini}" max="${hoje}" ${ESTD}> até <input type="date" id="repfim" value="${fim}" max="${hoje}" ${ESTD}>
+   <button class="btn2" id="rephoje">Hoje</button><button class="btn2" id="repmes">Mês atual</button>
+   ${gers.length>1?`<select id="repger" style="max-width:260px"><option value="">Todas as gerências</option>${gers.map(x=>`<option${x===repGer?" selected":""}>${esc(x)}</option>`).join("")}</select>`:""}</div>`;}
+function ligarFiltroRep(){const hoje=agoraSP().data;
+  $("repdia").onchange=e=>{repData=e.target.value||null; if(repFim&&repData&&repFim<repData)repFim=repData; carregarReportes();};
+  $("repfim").onchange=e=>{repFim=e.target.value||null; carregarReportes();};
+  $("rephoje").onclick=()=>{repData=null;repFim=null;carregarReportes();};
+  $("repmes").onclick=()=>{repData=hoje.slice(0,8)+"01";repFim=hoje;carregarReportes();};
+  const sg=$("repger"); if(sg)sg.onchange=()=>{repGer=sg.value;carregarReportes();};}
+function diasDoPeriodo(ini,fim){const L=[];for(let d=new Date(ini+"T12:00:00");diaSP(d)<=fim;d.setDate(d.getDate()+1)){const k=diaSP(d);if(d.getDay()!==0&&!FERIADOS_ADM.includes(k))L.push(k);}return L;}
+async function reportesPeriodo(el,ag,ini,fim,gers,CL){
+  let L; try{L=await lerReportes(`data=gte.${ini}&data=lte.${fim}`);}catch(e){el.innerHTML='<div class="card erro">Não foi possível carregar o acompanhamento agora.</div>';return;}
+  const dias=diasDoPeriodo(ini,fim), br=k=>k.split("-").reverse().join("/");
+  const por={}; L.forEach(r=>((por[r.clinica]=por[r.clinica]||{})[r.data]=por[r.clinica][r.data]||{})[r.periodo]=r);
+  const venceu=(k,pp)=>k<ag.data||(k===ag.data&&ag.min>PRAZO[pp]);
+  const linhas=CL.map(c=>{const pc=por[c.id]||{}, semItens=!itensReport(c).length, st={}; let falta=0,fora=0,ok=0,esp=0,atr=0;
+    for(const pp of ["manha","tarde"]){let f=0,n=0,fr=0,pr=0,nf=[];
+      for(const k of dias){if(!venceu(k,pp))continue; n++; const rows=pc[k]||{};
+        if(!rows[pp]){if(!semItens){f++;nf.push(k.slice(8)+"/"+k.slice(5,7));}continue;}
+        pr++; const res=resultado(pp,rows)||[]; if(res.some(x=>x.ok===false))fr++; if(atrasado(rows[pp],pp))atr++;}
+      st[pp]={n,f,fr,pr,nf}; falta+=f; fora+=fr;}
+    return {c,st,falta,fora,atr,semItens};});
+  linhas.sort((a,b)=>b.falta-a.falta||b.fora-a.fora||a.c.nome.localeCompare(b.c.nome));
+  const tot=linhas.reduce((t,x)=>t+x.falta,0), totF=linhas.reduce((t,x)=>t+x.fora,0), zero=linhas.filter(x=>!x.falta).length;
+  let h=`<div class="card"><div class="sec" style="margin-top:0">📝 Acompanhamento das clínicas · ${br(ini)} a ${br(fim)}</div>
+   <div class="sub">${dias.length} dia(s) trabalhado(s) no período. Conta manhã (até 13:00) e tarde (até 19:00) de cada dia; o dia de hoje só entra depois do prazo. Toque na clínica para ver os dias sem preenchimento.</div>
+   ${filtroRep(ini,fim,ag.data,gers)}
+   <div class="kpis"><div class="kpi"><b>${tot}</b>preenchimentos que faltaram</div><div class="kpi"><b>${totF}</b>fora do ritmo</div><div class="kpi"><b>${zero} de ${linhas.length}</b>clínicas sem falta</div></div></div>`;
+  const cobrar=linhas.filter(x=>x.falta);
+  if(cobrar.length){const porG={};cobrar.forEach(x=>(porG[x.c.gerencia]=porG[x.c.gerencia]||[]).push(x));
+    h+=`<div class="card"><div class="sec" style="margin-top:0">📣 Para cobrar (preenchimentos que faltaram no período)</div>`+Object.entries(porG).map(([gg,xs])=>`<div class="m-sub"><b>${esc(gg)}</b>: ${xs.map(x=>`${esc(x.c.nome)} (${x.falta})`).join("; ")}</div>`).join("")+`</div>`;}
+  const cel=s=>!s.n?"—":`${s.pr} de ${s.n} preenchidos${s.f?` · ⏰ ${s.f} sem`:""}${s.fr?` · 🔴 ${s.fr} fora`:""}`;
+  const tipo=s=>!s.n?"esp":s.f?"nao":s.fr?"fora":"ok";
+  h+=`<div class="card"><table class="adm"><tr><td><b>Clínica</b></td><td><b>Manhã</b></td><td><b>Tarde</b></td></tr>`;
+  for(const x of linhas)h+=`<tr class="${x.falta?"zero":""}"><td><details><summary>${esc(x.c.nome)}</summary><div class="em">${x.semItens&&!x.falta?"Hoje todos os indicadores estão no padrão (sem acompanhamento obrigatório).":`Manhã sem preenchimento: ${x.st.manha.nf.join(", ")||"nenhum dia"}<br>Tarde sem preenchimento: ${x.st.tarde.nf.join(", ")||"nenhum dia"}`}${x.atr?`<br>Enviados com atraso: ${x.atr}`:""}</div></details><div class="em">${esc(x.c.gerencia)}</div></td>
+    <td class="rst ${tipo(x.st.manha)}">${cel(x.st.manha)}</td><td class="rst ${tipo(x.st.tarde)}">${cel(x.st.tarde)}</td></tr>`;
+  h+=`</table><div class="ft">Em vermelho, as clínicas com algum preenchimento faltando no período.</div></div>`;
+  el.innerHTML=h; ligarFiltroRep();
 }
 // ---------- Cadastros (gerente e administrador aprovam e escolhem a clínica) ----------
 async function carregarCadastros(el,perm,titulo){
@@ -688,21 +729,24 @@ async function abrirAcomp(q){guardar("acomp",q);
   for(let i=0;i<50&&!D;i++)await new Promise(r=>setTimeout(r,200));
   let g; try{g=await gerenteDoEmail();}catch(e){box.innerHTML='<div class="card erro">Não foi possível carregar agora. Tente de novo em instantes.</div>';return;}
   if(!g){box.innerHTML='<div class="card erro">Este e-mail não está cadastrado como gerente.</div>';return;}
-  relatorioAcessos(box,g==="*"?null:g);}
+  relatorioAcessos(box,g==="*"?null:g,ler("accini"),ler("accfim"));}
 $("swA").onclick=()=>abrirAcomp("a"); $("swP").onclick=()=>abrirAcomp("p");
 // Relatório de acessos ao site. gerFixa = null (administrador: todas as gerências, com filtro) ou o nome da gerência do gerente.
 // O gerente só recebe do Supabase os acessos das clínicas da gerência dele (política acessos_gerente_le).
-async function relatorioAcessos(box,gerFixa){
+// Filtro de período (Willian, 10/12/2026): de/até; padrão = do dia 1 do mês até hoje.
+const maisUmDia=k=>{const d=new Date(k+"T12:00:00");d.setDate(d.getDate()+1);return diaSP(d);};
+async function relatorioAcessos(box,gerFixa,pIni,pFim){
   const tk=await token();
   if(!tk){telaEntrada("fEntrar","Sua sessão terminou. Entre de novo.");return;}
   box.innerHTML='<div class="card sub">Carregando acessos…</div>';
-  const hoje=diaSP(new Date()), ini=hoje.slice(0,8)+"01";
+  const hoje=diaSP(new Date()); let ini=pIni||hoje.slice(0,8)+"01", fim=pFim||hoje;
+  if(fim>hoje)fim=hoje; if(ini>fim)ini=fim;
   let rows=[],de=0;
-  try{ while(true){const r=await fetch(`${SBU}/rest/v1/acessos?select=email,clinica,criado_em&criado_em=gte.${ini}T03:00:00Z&order=criado_em.desc`,{headers:{apikey:SBK,Authorization:"Bearer "+tk,Range:`${de}-${de+999}`}});
+  try{ while(true){const r=await fetch(`${SBU}/rest/v1/acessos?select=email,clinica,criado_em&criado_em=gte.${ini}T03:00:00Z&criado_em=lt.${maisUmDia(fim)}T03:00:00Z&order=criado_em.desc`,{headers:{apikey:SBK,Authorization:"Bearer "+tk,Range:`${de}-${de+999}`}});
       if(r.status===401){limparSessao();telaEntrada("fEntrar","Sua sessão terminou. Entre de novo.");return;}
       if(!r.ok)throw new Error(r.status); const L=await r.json(); rows=rows.concat(L.filter(x=>(x.email||"").toLowerCase()!==ADMIN_EMAIL)); if(L.length<1000)break; de+=1000;} }
   catch(e){box.innerHTML='<div class="card erro">Não foi possível carregar os acessos agora. Tente de novo em alguns minutos.</div>';return;}
-  const N=diasTrab(ini,hoje), nomes={}, ger={};
+  const N=diasTrab(ini,fim), nomes={}, ger={}, temHoje=fim===hoje, br=k=>k.slice(8)+"/"+k.slice(5,7);
   D.clinicas.filter(c=>!gerFixa||c.gerencia===gerFixa).forEach(c=>{nomes[c.id]=c.nome;ger[c.id]=c.gerencia;});
   rows=rows.filter(r=>nomes[r.clinica]);  // só acessos com clínica (gerentes sem clínica não entram)
   const porC={}; for(const r of rows){const k=diaSP(new Date(r.criado_em));
@@ -711,17 +755,23 @@ async function relatorioAcessos(box,gerFixa){
   const L=Object.keys(nomes).map(id=>({id,nome:nomes[id],ger:ger[id],x:porC[id]||{n:0,dias:new Set(),em:{}}}))
     .sort((a,b)=>a.x.dias.size-b.x.dias.size||a.nome.localeCompare(b.nome));
   const emails=new Set(rows.map(r=>r.email)), hojeC=L.filter(c=>c.x.dias.has(hoje)).length, nada=L.filter(c=>!c.x.n).length;
-  const gers=[...new Set(L.map(c=>c.ger))].sort(), mes=new Date(ini+"T12:00:00").toLocaleString("pt-BR",{month:"long"});
-  let h=`<div class="card"><div class="sec" style="margin-top:0">👀 Acompanhamento de acesso · ${mes} (01 a ${hoje.slice(8)}/${hoje.slice(5,7)})${gerFixa?" · "+esc(gerFixa):""}</div>
-  <div class="sub">Quem está abrindo o site. Dias trabalhados no mês até hoje: ${N}. Cada abertura do site com a clínica escolhida conta 1 acesso; vários acessos no mesmo dia contam 1 dia.</div>
-  <div class="kpis"><div class="kpi"><b>${hojeC} de ${L.length}</b>clínicas acessaram hoje</div><div class="kpi"><b>${nada}</b>sem nenhum acesso no mês</div><div class="kpi"><b>${emails.size}</b>pessoas acessaram no mês</div></div>
+  const gers=[...new Set(L.map(c=>c.ger))].sort();
+  const dt='style="padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)"';
+  let h=`<div class="card"><div class="sec" style="margin-top:0">👀 Acompanhamento de acesso · ${br(ini)} a ${br(fim)}${gerFixa?" · "+esc(gerFixa):""}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0">De <input type="date" class="accini" value="${ini}" max="${hoje}" ${dt}> até <input type="date" class="accfim" value="${fim}" max="${hoje}" ${dt}><button class="btn2 accmes">Mês atual</button></div>
+  <div class="sub">Quem está abrindo o site. Dias trabalhados no período: ${N}. Cada abertura do site com a clínica escolhida conta 1 acesso; vários acessos no mesmo dia contam 1 dia.</div>
+  <div class="kpis">${temHoje?`<div class="kpi"><b>${hojeC} de ${L.length}</b>clínicas acessaram hoje</div>`:""}<div class="kpi"><b>${nada}</b>sem nenhum acesso no período</div><div class="kpi"><b>${emails.size}</b>pessoas acessaram no período</div></div>
   ${gerFixa?"":`<div style="margin-top:12px"><select class="accger" style="max-width:260px"><option value="">Todas as gerências</option>${gers.map(g=>`<option>${esc(g)}</option>`).join("")}</select></div>`}</div>
-  <div class="card"><table class="adm acctab"><tr><td><b>Clínica</b></td><td class="n"><b>Hoje</b></td><td class="n"><b>Dias com acesso</b></td><td class="n"><b>Acessos</b></td></tr>`;
+  <div class="card"><table class="adm acctab"><tr><td><b>Clínica</b></td>${temHoje?'<td class="n"><b>Hoje</b></td>':""}<td class="n"><b>Dias com acesso</b></td><td class="n"><b>Acessos</b></td></tr>`;
   for(const c of L){const em=Object.entries(c.x.em).sort((a,b)=>b[1].dias.size-a[1].dias.size);
-    h+=`<tr class="${c.x.n?"":"zero"}" data-g="${esc(c.ger)}"><td><details><summary>${esc(c.nome)}</summary>${em.length?em.map(([e,v])=>`<div class="em">${esc(e)} · ${v.dias.size} de ${N} dias · ${v.n} acesso${v.n>1?"s":""} · último ${horaSP(v.ult)}</div>`).join(""):'<div class="em">Nenhum acesso no mês.</div>'}</details><div class="em">${esc(c.ger)}</div></td>
-    <td class="n">${c.x.dias.has(hoje)?"✅":"—"}</td><td class="n">${c.x.dias.size} de ${N}</td><td class="n">${c.x.n}</td></tr>`;}
-  h+=`</table><div class="ft">Em vermelho, as clínicas sem nenhum acesso no mês. Toque no nome da clínica para ver quem acessou.</div></div>`;
+    h+=`<tr class="${c.x.n?"":"zero"}" data-g="${esc(c.ger)}"><td><details><summary>${esc(c.nome)}</summary>${em.length?em.map(([e,v])=>`<div class="em">${esc(e)} · ${v.dias.size} de ${N} dias · ${v.n} acesso${v.n>1?"s":""} · último ${horaSP(v.ult)}</div>`).join(""):'<div class="em">Nenhum acesso no período.</div>'}</details><div class="em">${esc(c.ger)}</div></td>
+    ${temHoje?`<td class="n">${c.x.dias.has(hoje)?"✅":"—"}</td>`:""}<td class="n">${c.x.dias.size} de ${N}</td><td class="n">${c.x.n}</td></tr>`;}
+  h+=`</table><div class="ft">Em vermelho, as clínicas sem nenhum acesso no período. Toque no nome da clínica para ver quem acessou.</div></div>`;
   box.innerHTML=h;
+  const muda=(x,y)=>{guardar("accini",x);guardar("accfim",y);relatorioAcessos(box,gerFixa,x,y);};
+  box.querySelector(".accini").onchange=e=>{if(e.target.value)muda(e.target.value,fim);};
+  box.querySelector(".accfim").onchange=e=>{if(e.target.value)muda(ini,e.target.value);};
+  box.querySelector(".accmes").onclick=()=>muda(hoje.slice(0,8)+"01",hoje);
   const sg=box.querySelector(".accger"); if(sg)sg.onchange=e=>{const g=e.target.value;box.querySelectorAll(".acctab tr[data-g]").forEach(tr=>tr.hidden=!!g&&tr.dataset.g!==g);};
 }
 Promise.all([fetch("dados.json?v="+Date.now()).then(r=>r.json()),fetch("acoes.json?v="+Date.now()).then(r=>r.json())]).then(([d,a])=>{

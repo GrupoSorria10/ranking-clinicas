@@ -198,7 +198,7 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia."
    },
-   "posicao": 38
+   "posicao": 39
   },
   {
    "id": "GO030",
@@ -1169,7 +1169,7 @@
    "id": "GO006",
    "nome": "Goiânia 01",
    "gerencia": "Murilo",
-   "nota": 42.2,
+   "nota": 43.2,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1231,7 +1231,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 9,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -1261,7 +1261,7 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%)."
    },
-   "posicao": 36
+   "posicao": 35
   },
   {
    "id": "GO007",
@@ -1365,7 +1365,7 @@
    "id": "SGG03",
    "nome": "Goiânia 03",
    "gerencia": "Paulo",
-   "nota": 82.7,
+   "nota": 83.7,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -1421,7 +1421,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 9,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2137,7 +2137,7 @@
    "id": "SGL01",
    "nome": "Luziânia",
    "gerencia": "Mattheus",
-   "nota": 68.9,
+   "nota": 69.9,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2196,7 +2196,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 9,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2523,7 +2523,7 @@
    "id": "GO021",
    "nome": "Morrinhos",
    "gerencia": "Alex",
-   "nota": 38.0,
+   "nota": 39.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2582,7 +2582,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 9,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2615,7 +2615,7 @@
     "nome": "Faturamento",
     "texto": "Faturar hoje 2,6 vez(es) a média diária da clínica para voltar ao ritmo."
    },
-   "posicao": 39
+   "posicao": 38
   },
   {
    "id": "GO012",
@@ -3068,7 +3068,7 @@
     "nome": "Pagamento por atendimento",
     "texto": "Hoje: cada atendimento precisa render R$ 303 (sem atendimento sem pagamento)."
    },
-   "posicao": 35
+   "posicao": 36
   },
   {
    "id": "GO023",
