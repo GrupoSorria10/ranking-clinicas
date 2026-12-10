@@ -183,7 +183,7 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 </div>
 <div id="v5" hidden>
 <button class="btn2" id="admvoltar">← Voltar ao ranking</button>
-<div id="admcad"></div><div id="admconteudo"></div>
+<div id="admcad"></div><div id="admgerentes"></div><div id="admconteudo"></div>
 </div>
 <div id="v6" hidden>
 <button class="btn2" id="gervoltar">← Voltar ao ranking</button>
@@ -566,6 +566,7 @@ async function carregarAdm(){
       if(!r.ok)throw new Error(r.status); const L=await r.json(); rows=rows.concat(L.filter(x=>(x.email||"").toLowerCase()!=="whjacometo@gmail.com")); if(L.length<1000)break; de+=1000;} }
   catch(e){box.innerHTML='<div class="card erro">Não foi possível carregar os acessos agora. Tente de novo em alguns minutos.</div>';return;}
   carregarCadastros(document.getElementById("admcad"),D.clinicas.slice().sort((a,b)=>a.nome.localeCompare(b.nome)),"todas as clínicas");
+  relatorioGerentes(document.getElementById("admgerentes"),ler("gacini"),ler("gacfim"));
   const N=diasTrab(ini,hoje), nomes={}, ger={}; (D?D.clinicas:[]).forEach(c=>{nomes[c.id]=c.nome;ger[c.id]=c.gerencia;});
   const porC={}; for(const r of rows){const c=r.clinica||"—"; const k=diaSP(new Date(r.criado_em));
     const x=porC[c]||(porC[c]={n:0,dias:new Set(),em:{}}); x.n++; x.dias.add(k);
@@ -586,6 +587,50 @@ async function carregarAdm(){
   h+=`</table><div class="ft">Toque no nome da clínica para ver os e-mails.</div></div>`;
   box.innerHTML=h;
   document.getElementById("admger").onchange=e=>{const g=e.target.value;document.querySelectorAll("#admtab tr[data-g]").forEach(tr=>tr.hidden=!!g&&tr.dataset.g!==g);};
+}
+// Acesso dos gerentes (Willian, 10/12/2026): só na Área do administrador, com filtro de período.
+// Conta as aberturas do site feitas com o e-mail de cada gerente (perfis com papel gerente e tabela gerentes) e os acompanhamentos que ele mesmo enviou.
+async function relatorioGerentes(box,pIni,pFim){
+  if(!box||!P||P.papel!=="admin")return;
+  box.innerHTML='<div class="card sub">Carregando acesso dos gerentes…</div>';
+  const hoje=diaSP(new Date()); let ini=pIni||hoje.slice(0,8)+"01", fim=pFim||hoje; if(fim>hoje)fim=hoje; if(ini>fim)ini=fim;
+  const br=k=>k.slice(8)+"/"+k.slice(5,7);
+  let perf=[],tab=[],rows=[],reps=[];
+  try{const r=await api("/rest/v1/perfis?select=email,nome,papel,criado_em&papel=eq.gerente"); if(!r.ok)throw 0; perf=await r.json();
+    try{const t=await api("/rest/v1/gerentes?select=email,gerente"); if(t.ok)tab=await t.json();}catch(e){}
+    for(let de=0;;de+=1000){const x=await api(`/rest/v1/acessos?select=email,criado_em&criado_em=gte.${ini}T03:00:00Z&criado_em=lt.${maisUmDia(fim)}T03:00:00Z&order=criado_em.desc`,{headers:{Range:`${de}-${de+999}`}});
+      if(!x.ok)throw 0; const L=await x.json(); rows=rows.concat(L); if(L.length<1000)break;}
+    try{const x=await api(`/rest/v1/reportes?select=autor_email,data,periodo&data=gte.${ini}&data=lte.${fim}`); if(x.ok)reps=await x.json();}catch(e){}}
+  catch(e){box.innerHTML='<div class="card erro">Não foi possível carregar o acesso dos gerentes agora. Tente de novo em instantes.</div>';return;}
+  const G={}; const low=e=>String(e||"").toLowerCase();
+  for(const t of tab)G[low(t.email)]={email:low(t.email),nome:t.gerente,conta:false};
+  for(const p of perf){const e=low(p.email); G[e]=Object.assign(G[e]||{email:e},{nome:(G[e]&&G[e].nome)||p.nome||e.split("@")[0],conta:true,nomeConta:p.nome});}
+  delete G[ADMIN_EMAIL];
+  const N=diasTrab(ini,fim), temHoje=fim===hoje;
+  const L=Object.values(G).map(g=>{const a=rows.filter(r=>low(r.email)===g.email), dias={};
+    a.forEach(r=>{const k=diaSP(new Date(r.criado_em)); dias[k]=(dias[k]||0)+1;});
+    const env=reps.filter(r=>low(r.autor_email)===g.email).length;
+    return {...g,n:a.length,dias,nd:Object.keys(dias).length,ult:a.length?a.reduce((m,r)=>r.criado_em>m?r.criado_em:m,a[0].criado_em):null,env};})
+    .sort((a,b)=>a.nd-b.nd||a.n-b.n||String(a.nome).localeCompare(String(b.nome)));
+  const hojeC=L.filter(g=>g.dias[hoje]).length, nada=L.filter(g=>!g.n).length;
+  const dt='style="padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg)"';
+  let h=`<div class="card"><div class="sec" style="margin-top:0">👔 Acesso dos gerentes · ${br(ini)} a ${br(fim)}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0">De <input type="date" class="gacini" value="${ini}" max="${hoje}" ${dt}> até <input type="date" class="gacfim" value="${fim}" max="${hoje}" ${dt}><button class="btn2 gacmes">Mês atual</button></div>
+  <div class="sub">Dias trabalhados no período: ${N}. Cada vez que o gerente abre o site conta 1 acesso; vários acessos no mesmo dia contam 1 dia.</div>
+  <div class="kpis">${temHoje?`<div class="kpi"><b>${hojeC} de ${L.length}</b>gerentes acessaram hoje</div>`:""}<div class="kpi"><b>${nada}</b>sem nenhum acesso no período</div><div class="kpi"><b>${L.reduce((t,g)=>t+g.n,0)}</b>acessos dos gerentes</div></div></div>
+  <div class="card"><table class="adm"><tr><td><b>Gerente</b></td>${temHoje?'<td class="n"><b>Hoje</b></td>':""}<td class="n"><b>Dias com acesso</b></td><td class="n"><b>Acessos</b></td></tr>`;
+  for(const g of L){const ds=Object.entries(g.dias).sort((a,b)=>a[0]<b[0]?1:-1);
+    h+=`<tr class="${g.n?"":"zero"}"><td><details><summary>${esc(g.nome)}</summary><div class="em">${esc(g.email)}${g.conta?"":" · ainda não criou o acesso no site"}</div>
+      <div class="em">${ds.length?"Dias: "+ds.map(([k,v])=>`${br(k)} (${v})`).join(", "):"Nenhum acesso no período."}</div>
+      <div class="em">Acompanhamentos enviados por ele no período: ${g.env}</div></details>
+      <div class="em">${g.ult?"Último acesso "+horaSP(g.ult):"Sem acesso no período"}</div></td>
+      ${temHoje?`<td class="n">${g.dias[hoje]?"✅":"—"}</td>`:""}<td class="n">${g.nd} de ${N}</td><td class="n">${g.n}</td></tr>`;}
+  h+=`</table><div class="ft">Em vermelho, os gerentes sem nenhum acesso no período. Toque no nome para ver os dias e quantas vezes abriu o site em cada um.</div></div>`;
+  box.innerHTML=h;
+  const muda=(a,b)=>{guardar("gacini",a);guardar("gacfim",b);relatorioGerentes(box,a,b);};
+  box.querySelector(".gacini").onchange=e=>{if(e.target.value)muda(e.target.value,fim);};
+  box.querySelector(".gacfim").onchange=e=>{if(e.target.value)muda(ini,e.target.value);};
+  box.querySelector(".gacmes").onclick=()=>muda(hoje.slice(0,8)+"01",hoje);
 }
 document.getElementById("admlink").onclick=mostrarAdm;
 document.getElementById("admvoltar").onclick=sairAdm;
