@@ -1,17 +1,17 @@
 {
- "data": "2026-12-18",
- "data_br": "18/12/2026",
+ "data": "2026-12-19",
+ "data_br": "19/12/2026",
  "mes": "dezembro",
- "dia_trabalhado": 16,
+ "dia_trabalhado": 17,
  "dias_mes": 24,
- "total_clinicas": 52,
+ "total_clinicas": 53,
  "reclamacoes_disponivel": true,
  "clinicas": [
   {
    "id": "SGA01",
    "nome": "Anápolis 01",
    "gerencia": "Jéssica",
-   "nota": 41.2,
+   "nota": 49.9,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -19,26 +19,26 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "95% do ritmo do objetivo",
-     "hoje": "Faturar hoje 2,0 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "91% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 15996
+      "rs": 21591
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.2,
+     "pts": 16.9,
      "ok": false,
-     "status": "Abaixo: contratação 45,1% (objetivo 60%); pedida 89% do objetivo",
+     "status": "Abaixo: contratação 45,1% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.5,
+       "pts": 6.9,
        "ok": false,
-       "status": "45,1% (objetivo 60%)",
+       "status": "45,1% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -46,34 +46,31 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.817 (objetivo R$ 1.715)",
+       "status": "R$ 2.817 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.7,
-       "ok": false,
-       "status": "R$ 4.650 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.650 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
     "google": {
      "nome": "Avaliação do Google",
      "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 2 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 2 avaliação(ões) 5★ no Google.",
-     "alvo": {
-      "n": 2
-     }
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
     },
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 9,
+     "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -83,8 +80,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-34% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 34 para +10%).",
+     "status": "-37% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 39 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -94,22 +91,22 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 339 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 331 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 2,0 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo."
    },
-   "posicao": 30
+   "posicao": 28
   },
   {
    "id": "SGA02",
    "nome": "Anápolis 02",
    "gerencia": "Jéssica",
-   "nota": 85.0,
+   "nota": 84.6,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -123,25 +120,25 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 20,
-     "ok": true,
-     "status": "No objetivo",
-     "hoje": "Manter o padrão: todo paciente avaliado sai com plano completo apresentado.",
+     "pts": 19.6,
+     "ok": false,
+     "status": "Abaixo: contratação 62,2% (objetivo 65%)",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "61,0% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
+       "pts": 9.6,
+       "ok": false,
+       "status": "62,2% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 3.299 (objetivo R$ 1.715)",
+       "status": "R$ 2.992 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -149,7 +146,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.636 (objetivo R$ 5.197)",
+       "status": "R$ 5.605 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -186,7 +183,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 321 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 325 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
@@ -195,13 +192,13 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia."
    },
-   "posicao": 5
+   "posicao": 8
   },
   {
    "id": "GO030",
    "nome": "Barreiras",
    "gerencia": "Nathan",
-   "nota": 80.2,
+   "nota": 80.3,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -209,39 +206,39 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "104% do ritmo do objetivo",
+     "status": "107% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.2,
+     "pts": 15.3,
      "ok": false,
-     "status": "Abaixo: ticket 45% do objetivo; pedida 68% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "status": "Abaixo: contratação 63,3% (objetivo 65%); ticket 47% do objetivo; pedida 76% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "61,1% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
+       "pts": 9.7,
+       "ok": false,
+       "status": "63,3% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.1,
+       "pts": 3.3,
        "ok": false,
-       "status": "R$ 765 (objetivo R$ 1.715)",
+       "status": "R$ 757 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.1,
+       "pts": 2.3,
        "ok": false,
-       "status": "R$ 3.557 (objetivo R$ 5.197)",
+       "status": "R$ 3.413 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -267,7 +264,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+14% de primeiras avaliações sobre o mês anterior",
+     "status": "+11% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -275,25 +272,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 196 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 507 (sem atendimento sem pagamento).",
+     "status": "R$ 197 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 550 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 507
+      "rs_at": 550
      }
     }
    },
    "missao": {
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
-    "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 9
+   "posicao": 11
   },
   {
    "id": "PB002",
    "nome": "Campina Grande",
    "gerencia": "Luiz",
-   "nota": 67.6,
+   "nota": 68.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -301,15 +298,15 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "124% do ritmo do objetivo",
+     "status": "122% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.6,
+     "pts": 18.0,
      "ok": false,
-     "status": "Abaixo: ticket 74% do objetivo; pedida 80% do objetivo",
+     "status": "Abaixo: ticket 76% do objetivo; pedida 90% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
      "partes": [
       {
@@ -317,23 +314,23 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "64,4% (objetivo 60%)",
+       "status": "65,6% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.2,
+       "pts": 5.3,
        "ok": false,
-       "status": "R$ 1.270 (objetivo R$ 1.715)",
+       "status": "R$ 1.237 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.4,
+       "pts": 2.7,
        "ok": false,
-       "status": "R$ 4.153 (objetivo R$ 5.197)",
+       "status": "R$ 4.044 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -359,8 +356,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-4% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%).",
+     "status": "-9% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 20 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -370,25 +367,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 288 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 324 (sem atendimento sem pagamento).",
+     "status": "R$ 287 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 331 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 324
+      "rs_at": 331
      }
     }
    },
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 324 (sem atendimento sem pagamento)."
+    "texto": "Hoje: cada atendimento precisa render R$ 331 (sem atendimento sem pagamento)."
    },
-   "posicao": 16
+   "posicao": 17
   },
   {
    "id": "GO022",
    "nome": "Canaã",
    "gerencia": "Felipe",
-   "nota": 38.3,
+   "nota": 31.3,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -396,34 +393,34 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "60% do ritmo do objetivo",
+     "status": "57% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 69033
+      "rs": 76659
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 14.3,
+     "pts": 13.8,
      "ok": false,
-     "status": "Abaixo: contratação 52,4% (objetivo 60%); ticket 36% do objetivo",
+     "status": "Abaixo: contratação 52,4% (objetivo 65%); ticket 38% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.7,
+       "pts": 8.1,
        "ok": false,
-       "status": "52,4% (objetivo 60%)",
+       "status": "52,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.5,
+       "pts": 2.7,
        "ok": false,
-       "status": "R$ 624 (objetivo R$ 1.715)",
+       "status": "R$ 624 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -431,7 +428,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.774 (objetivo R$ 5.197)",
+       "status": "R$ 6.774 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -441,16 +438,16 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 5 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 5 avaliação(ões) 5★ no Google.",
+     "status": "Faltam 4 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 4 avaliação(ões) 5★ no Google.",
      "alvo": {
-      "n": 5
+      "n": 4
      }
     },
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 9,
+     "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -458,35 +455,38 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "+12% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+     "pts": 9.5,
+     "ok": false,
+     "status": "+6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "alvo": {
+      "n": 3
+     }
     },
     "pagantes": {
      "nome": "Pagamento por atendimento",
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 184 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 531 (sem atendimento sem pagamento).",
+     "status": "R$ 178 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 596 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 531
+      "rs_at": 596
      }
     }
    },
    "missao": {
-    "indicador": "google",
-    "nome": "Avaliação do Google",
-    "texto": "Hoje: 5 avaliação(ões) 5★ no Google."
+    "indicador": "crescimento",
+    "nome": "Crescimento de avaliação",
+    "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
    },
-   "posicao": 32
+   "posicao": 36
   },
   {
    "id": "GO025",
    "nome": "Castelo Branco",
    "gerencia": "Alef",
-   "nota": 36.2,
+   "nota": 24.8,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -494,26 +494,26 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "42% do ritmo do objetivo",
+     "status": "40% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 67119
+      "rs": 72051
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.1,
+     "pts": 14.8,
      "ok": false,
-     "status": "Abaixo: contratação 37,9% (objetivo 60%); pedida 58% do objetivo",
+     "status": "Abaixo: contratação 37,9% (objetivo 65%); pedida 67% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.3,
+       "pts": 5.8,
        "ok": false,
-       "status": "37,9% (objetivo 60%)",
+       "status": "37,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -521,15 +521,15 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 3.250 (objetivo R$ 1.715)",
+       "status": "R$ 3.250 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 1.7,
+       "pts": 2.0,
        "ok": false,
-       "status": "R$ 3.024 (objetivo R$ 5.197)",
+       "status": "R$ 3.024 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -556,12 +556,12 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 11.1,
+     "pts": 0,
      "ok": false,
-     "status": "+7% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "+0% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
      "alvo": {
-      "n": 1
+      "n": 3
      }
     },
     "pagantes": {
@@ -569,19 +569,19 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 271 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 358 (sem atendimento sem pagamento).",
+     "status": "R$ 270 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 372 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 358
+      "rs_at": 372
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
    },
-   "posicao": 36
+   "posicao": 50
   },
   {
    "id": "GO028",
@@ -598,7 +598,7 @@
      "status": "57% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 51568
+      "rs": 53850
      }
     },
     "avaliacao": {
@@ -614,7 +614,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "75,0% (objetivo 60%)",
+       "status": "76,9% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -622,7 +622,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.742 (objetivo R$ 1.715)",
+       "status": "R$ 1.773 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -630,7 +630,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 11.439 (objetivo R$ 5.197)",
+       "status": "R$ 10.490 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -670,10 +670,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 259 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 381 (sem atendimento sem pagamento).",
+     "status": "R$ 266 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 382 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 381
+      "rs_at": 382
      }
     }
    },
@@ -682,13 +682,13 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
    },
-   "posicao": 40
+   "posicao": 38
   },
   {
    "id": "GO024",
    "nome": "Ceilândia",
    "gerencia": "Mattheus",
-   "nota": 36.9,
+   "nota": 36.3,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -696,26 +696,124 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "61% do ritmo do objetivo",
+     "status": "58% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 62808
+      "rs": 70435
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.9,
+     "pts": 16.3,
      "ok": false,
-     "status": "Abaixo: contratação 56,9% (objetivo 60%); ticket 63% do objetivo",
+     "status": "Abaixo: contratação 56,6% (objetivo 65%); ticket 65% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.5,
+       "pts": 8.7,
        "ok": false,
-       "status": "56,9% (objetivo 60%)",
+       "status": "56,6% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 4.5,
+       "ok": false,
+       "status": "R$ 1.053 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 5.821 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-32% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 33 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 208 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 523 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 523
+     }
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+   },
+   "posicao": 33
+  },
+  {
+   "id": "GO010",
+   "nome": "Formosa",
+   "gerencia": "Mattheus",
+   "nota": 26.2,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "83% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "alvo": {
+      "rs": 25600
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 14.0,
+     "ok": false,
+     "status": "Abaixo: contratação 48,6% (objetivo 65%); ticket 62% do objetivo; pedida 72% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 7.5,
+       "ok": false,
+       "status": "48,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -723,796 +821,15 @@
        "max": 7,
        "pts": 4.4,
        "ok": false,
-       "status": "R$ 1.084 (objetivo R$ 1.715)",
+       "status": "R$ 1.010 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 5.852 (objetivo R$ 5.197)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-29% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 29 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 212 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 476 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 476
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
-   },
-   "posicao": 35
-  },
-  {
-   "id": "GO010",
-   "nome": "Formosa",
-   "gerencia": "Mattheus",
-   "nota": 36.9,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "85% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 22529
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 14.4,
-     "ok": false,
-     "status": "Abaixo: contratação 49,2% (objetivo 60%); ticket 61% do objetivo; pedida 64% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 8.2,
+       "pts": 2.2,
        "ok": false,
-       "status": "49,2% (objetivo 60%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 4.2,
-       "ok": false,
-       "status": "R$ 1.039 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 1.9,
-       "ok": false,
-       "status": "R$ 3.323 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 1 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 1 avaliação(ões) 5★ no Google.",
-     "alvo": {
-      "n": 1
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 12.5,
-     "ok": false,
-     "status": "+8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
-     "alvo": {
-      "n": 1
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 193 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 514 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 514
-     }
-    }
-   },
-   "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
-   },
-   "posicao": 34
-  },
-  {
-   "id": "GO009",
-   "nome": "Garavelo",
-   "gerencia": "Jéssica",
-   "nota": 25.8,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "94% do ritmo do objetivo",
-     "hoje": "Faturar hoje 2,1 vez(es) a média diária da clínica para voltar ao ritmo.",
-     "alvo": {
-      "rs": 30438
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 16.8,
-     "ok": false,
-     "status": "Abaixo: contratação 50,0% (objetivo 60%); ticket 80% do objetivo; pedida 96% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 8.3,
-       "ok": false,
-       "status": "50,0% (objetivo 60%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 5.6,
-       "ok": false,
-       "status": "R$ 1.378 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.9,
-       "ok": false,
-       "status": "R$ 4.974 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 99 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 99 para o ritmo).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 9,
-     "ok": false,
-     "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-13% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 41 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 214 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 472 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 472
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Faturar hoje 2,1 vez(es) a média diária da clínica para voltar ao ritmo."
-   },
-   "posicao": 48
-  },
-  {
-   "id": "PE002",
-   "nome": "Goiana",
-   "gerencia": "Luiz",
-   "nota": 64.3,
-   "atencao": false,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "82% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 19984
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 17.1,
-     "ok": false,
-     "status": "Abaixo: ticket 84% do objetivo; pedida 43% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "71,7% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 5.8,
-       "ok": false,
-       "status": "R$ 1.433 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 1.3,
-       "ok": false,
-       "status": "R$ 2.210 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 12.2,
-     "ok": false,
-     "status": "+8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
-     "alvo": {
-      "n": 1
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "R$ 311 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
-   },
-   "posicao": 19
-  },
-  {
-   "id": "GO018",
-   "nome": "Goianira",
-   "gerencia": "Alef",
-   "nota": 35.8,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "75% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 34365
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 15.8,
-     "ok": false,
-     "status": "Abaixo: contratação 46,8% (objetivo 60%); ticket 76% do objetivo; pedida 88% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 7.8,
-       "ok": false,
-       "status": "46,8% (objetivo 60%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 5.3,
-       "ok": false,
-       "status": "R$ 1.309 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.6,
-       "ok": false,
-       "status": "R$ 4.559 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-10% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 143 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 613 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 613
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
-   },
-   "posicao": 38
-  },
-  {
-   "id": "GO006",
-   "nome": "Goiânia 01",
-   "gerencia": "Murilo",
-   "nota": 43.5,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "89% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 37978
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 19.5,
-     "ok": false,
-     "status": "Abaixo: ticket 93% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "62,5% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 6.5,
-       "ok": false,
-       "status": "R$ 1.599 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 6.763 (objetivo R$ 5.197)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 76 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 76 para o ritmo).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 9,
-     "ok": false,
-     "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-12% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 19 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "R$ 335 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
-   },
-   "posicao": 29
-  },
-  {
-   "id": "GO007",
-   "nome": "Goiânia 02",
-   "gerencia": "Murilo",
-   "nota": 27.5,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "85% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 45075
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 17.5,
-     "ok": false,
-     "status": "Abaixo: contratação 53,4% (objetivo 60%); ticket 93% do objetivo; pedida 70% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 8.9,
-       "ok": false,
-       "status": "53,4% (objetivo 60%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 6.5,
-       "ok": false,
-       "status": "R$ 1.595 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.1,
-       "ok": false,
-       "status": "R$ 3.655 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 4 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 4 avaliação(ões) 5★ no Google.",
-     "alvo": {
-      "n": 4
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "+0% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 254 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 391 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 391
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
-   },
-   "posicao": 45
-  },
-  {
-   "id": "SGG03",
-   "nome": "Goiânia 03",
-   "gerencia": "Paulo",
-   "nota": 95.9,
-   "atencao": false,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "137% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 19.6,
-     "ok": false,
-     "status": "Abaixo: contratação 57,8% (objetivo 60%)",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 9.6,
-       "ok": false,
-       "status": "57,8% (objetivo 60%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 7,
-       "ok": true,
-       "status": "R$ 2.270 (objetivo R$ 1.715)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 5.415 (objetivo R$ 5.197)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 8,
-     "ok": false,
-     "status": "2 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 13.3,
-     "ok": false,
-     "status": "+9% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 2 primeira(s) avaliação(ões) a mais que a média do dia.",
-     "alvo": {
-      "n": 2
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "R$ 403 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 2 primeira(s) avaliação(ões) a mais que a média do dia."
-   },
-   "posicao": 1
-  },
-  {
-   "id": "GO016",
-   "nome": "Independência",
-   "gerencia": "Paulo",
-   "nota": 70.0,
-   "atencao": false,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "106% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 15.0,
-     "ok": false,
-     "status": "Abaixo: contratação 52,6% (objetivo 60%); ticket 51% do objetivo; pedida 90% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 8.8,
-       "ok": false,
-       "status": "52,6% (objetivo 60%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 3.5,
-       "ok": false,
-       "status": "R$ 867 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.7,
-       "ok": false,
-       "status": "R$ 4.657 (objetivo R$ 5.197)",
+       "status": "R$ 3.228 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -1539,6 +856,683 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
+     "pts": 2.2,
+     "ok": false,
+     "status": "+1% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 191 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 565 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 565
+     }
+    }
+   },
+   "missao": {
+    "indicador": "google",
+    "nome": "Avaliação do Google",
+    "texto": "Hoje: 2 avaliação(ões) 5★ no Google."
+   },
+   "posicao": 46
+  },
+  {
+   "id": "GO009",
+   "nome": "Garavelo",
+   "gerencia": "Jéssica",
+   "nota": 24.8,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "91% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 39750
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 16.8,
+     "ok": false,
+     "status": "Abaixo: contratação 51,0% (objetivo 65%); ticket 85% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 7.8,
+       "ok": false,
+       "status": "51,0% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 6.0,
+       "ok": false,
+       "status": "R$ 1.379 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.879 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 99 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 99 para o ritmo).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 8,
+     "ok": false,
+     "status": "1 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-16% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 46 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 215 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 506 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 506
+     }
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "posicao": 49
+  },
+  {
+   "id": "PE002",
+   "nome": "Goiana",
+   "gerencia": "Luiz",
+   "nota": 64.6,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "79% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "alvo": {
+      "rs": 23702
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 17.6,
+     "ok": false,
+     "status": "Abaixo: ticket 87% do objetivo; pedida 53% do objetivo",
+     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 10,
+       "ok": true,
+       "status": "72,2% (objetivo 65%)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 6.1,
+       "ok": false,
+       "status": "R$ 1.404 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 1.6,
+       "ok": false,
+       "status": "R$ 2.364 (objetivo R$ 4.500)",
+       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 12.0,
+     "ok": false,
+     "status": "+8% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "alvo": {
+      "n": 1
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 311 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "crescimento",
+    "nome": "Crescimento de avaliação",
+    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
+   },
+   "posicao": 20
+  },
+  {
+   "id": "GO018",
+   "nome": "Goianira",
+   "gerencia": "Alef",
+   "nota": 36.3,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "81% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "alvo": {
+      "rs": 28666
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 16.3,
+     "ok": false,
+     "status": "Abaixo: contratação 47,6% (objetivo 65%); ticket 85% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 7.3,
+       "ok": false,
+       "status": "47,6% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 5.9,
+       "ok": false,
+       "status": "R$ 1.376 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.700 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-15% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 19 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 157 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 648 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 648
+     }
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+   },
+   "posicao": 34
+  },
+  {
+   "id": "GO006",
+   "nome": "Goiânia 01",
+   "gerencia": "Murilo",
+   "nota": 42.4,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "86% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "alvo": {
+      "rs": 45502
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 19.4,
+     "ok": false,
+     "status": "Abaixo: contratação 63,5% (objetivo 65%); ticket 95% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 9.8,
+       "ok": false,
+       "status": "63,5% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 6.6,
+       "ok": false,
+       "status": "R$ 1.537 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 6.778 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 75 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 75 para o ritmo).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 8,
+     "ok": false,
+     "status": "1 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-11% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 331 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+   },
+   "posicao": 30
+  },
+  {
+   "id": "GO007",
+   "nome": "Goiânia 02",
+   "gerencia": "Murilo",
+   "nota": 29.1,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "82% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "alvo": {
+      "rs": 52920
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 17.5,
+     "ok": false,
+     "status": "Abaixo: contratação 54,8% (objetivo 65%); ticket 95% do objetivo; pedida 81% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 8.4,
+       "ok": false,
+       "status": "54,8% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 6.7,
+       "ok": false,
+       "status": "R$ 1.546 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 2.4,
+       "ok": false,
+       "status": "R$ 3.630 (objetivo R$ 4.500)",
+       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 6 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 6 avaliação(ões) 5★ no Google.",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 1.6,
+     "ok": false,
+     "status": "+1% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 253 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 415 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 415
+     }
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+   },
+   "posicao": 39
+  },
+  {
+   "id": "SGG03",
+   "nome": "Goiânia 03",
+   "gerencia": "Paulo",
+   "nota": 94.8,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "130% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 18.8,
+     "ok": false,
+     "status": "Abaixo: contratação 57,4% (objetivo 65%)",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 8.8,
+       "ok": false,
+       "status": "57,4% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 2.170 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 5.311 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 6,
+     "ok": false,
+     "status": "2 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "+12% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 380 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "posicao": 3
+  },
+  {
+   "id": "GO016",
+   "nome": "Independência",
+   "gerencia": "Paulo",
+   "nota": 80.1,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "106% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 15.1,
+     "ok": false,
+     "status": "Abaixo: contratação 53,3% (objetivo 65%); ticket 55% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 8.2,
+       "ok": false,
+       "status": "53,3% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 3.9,
+       "ok": false,
+       "status": "R$ 899 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.725 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
      "pts": 15,
      "ok": true,
      "status": "+11% de primeiras avaliações sobre o mês anterior",
@@ -1549,19 +1543,19 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 213 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 475 (sem atendimento sem pagamento).",
+     "status": "R$ 216 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 505 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 475
+      "rs_at": 505
      }
     }
    },
    "missao": {
-    "indicador": "google",
-    "nome": "Avaliação do Google",
-    "texto": "Hoje: 2 avaliação(ões) 5★ no Google."
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 13
+   "posicao": 12
   },
   {
    "id": "SGI01",
@@ -1575,10 +1569,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "83% do ritmo do objetivo",
+     "status": "79% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 37390
+      "rs": 45101
      }
     },
     "avaliacao": {
@@ -1594,7 +1588,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "71,4% (objetivo 60%)",
+       "status": "72,7% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1602,7 +1596,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.796 (objetivo R$ 1.715)",
+       "status": "R$ 2.626 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1610,7 +1604,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.527 (objetivo R$ 5.197)",
+       "status": "R$ 5.391 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1639,8 +1633,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-21% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%).",
+     "status": "-23% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 19 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -1650,10 +1644,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 264 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 373 (sem atendimento sem pagamento).",
+     "status": "R$ 260 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 396 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 373
+      "rs_at": 396
      }
     }
    },
@@ -1662,13 +1656,13 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 39
+   "posicao": 37
   },
   {
    "id": "GO014",
    "nome": "Itumbiara",
    "gerencia": "Alex",
-   "nota": 28.8,
+   "nota": 28.3,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1676,34 +1670,34 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "73% do ritmo do objetivo",
+     "status": "72% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 39915
+      "rs": 43537
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.8,
+     "pts": 18.3,
      "ok": false,
-     "status": "Abaixo: contratação 55,3% (objetivo 60%); ticket 94% do objetivo",
+     "status": "Abaixo: contratação 54,2% (objetivo 65%); ticket 99% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.2,
+       "pts": 8.3,
        "ok": false,
-       "status": "55,3% (objetivo 60%)",
+       "status": "54,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.6,
+       "pts": 6.9,
        "ok": false,
-       "status": "R$ 1.608 (objetivo R$ 1.715)",
+       "status": "R$ 1.608 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -1711,7 +1705,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.350 (objetivo R$ 5.197)",
+       "status": "R$ 6.350 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1721,8 +1715,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 30 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 30 para o ritmo).",
+     "status": "Faltam 28 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 28 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -1740,8 +1734,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-20% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
+     "status": "-26% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 24 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -1751,10 +1745,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 231 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 438 (sem atendimento sem pagamento).",
+     "status": "R$ 230 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 469 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 438
+      "rs_at": 469
      }
     }
    },
@@ -1763,13 +1757,13 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 43
+   "posicao": 41
   },
   {
    "id": "MT002",
    "nome": "Jaciara",
    "gerencia": "Felipe",
-   "nota": 25.1,
+   "nota": 24.6,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1777,34 +1771,34 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "37% do ritmo do objetivo",
+     "status": "35% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 58862
+      "rs": 64177
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.1,
+     "pts": 14.6,
      "ok": false,
-     "status": "Abaixo: contratação 43,3% (objetivo 60%); ticket 70% do objetivo",
+     "status": "Abaixo: contratação 41,9% (objetivo 65%); ticket 74% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.2,
+       "pts": 6.4,
        "ok": false,
-       "status": "43,3% (objetivo 60%)",
+       "status": "41,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.9,
+       "pts": 5.2,
        "ok": false,
-       "status": "R$ 1.199 (objetivo R$ 1.715)",
+       "status": "R$ 1.199 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -1812,7 +1806,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 9.448 (objetivo R$ 5.197)",
+       "status": "R$ 9.448 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1822,10 +1816,10 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 2 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 2 avaliação(ões) 5★ no Google.",
+     "status": "Faltam 1 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 1 avaliação(ões) 5★ no Google.",
      "alvo": {
-      "n": 2
+      "n": 1
      }
     },
     "reclamacoes": {
@@ -1841,10 +1835,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+0% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "-3% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 5 primeira(s) avaliação(ões) a mais que a média do dia.",
      "alvo": {
-      "n": 3
+      "n": 5
      }
     },
     "pagantes": {
@@ -1852,25 +1846,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 139 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 621 (sem atendimento sem pagamento).",
+     "status": "R$ 136 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 698 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 621
+      "rs_at": 698
      }
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
+    "indicador": "google",
+    "nome": "Avaliação do Google",
+    "texto": "Hoje: 1 avaliação(ões) 5★ no Google."
    },
-   "posicao": 50
+   "posicao": 51
   },
   {
    "id": "GO020",
    "nome": "Jardim Ingá",
    "gerencia": "Mattheus",
-   "nota": 59.9,
+   "nota": 59.4,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1878,23 +1872,23 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "127% do ritmo do objetivo",
+     "status": "120% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.9,
+     "pts": 19.4,
      "ok": false,
-     "status": "Abaixo: contratação 59,3% (objetivo 60%)",
+     "status": "Abaixo: contratação 61,1% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.9,
+       "pts": 9.4,
        "ok": false,
-       "status": "59,3% (objetivo 60%)",
+       "status": "61,1% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -1902,7 +1896,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.243 (objetivo R$ 1.715)",
+       "status": "R$ 2.243 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1910,7 +1904,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.689 (objetivo R$ 5.197)",
+       "status": "R$ 5.517 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1920,8 +1914,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 35 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 35 para o ritmo).",
+     "status": "Faltam 34 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 34 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -1939,8 +1933,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-32% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 34 para +10%).",
+     "status": "-38% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 42 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -1950,41 +1944,44 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 282 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 336 (sem atendimento sem pagamento).",
+     "status": "R$ 272 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 367 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 336
+      "rs_at": 367
      }
     }
    },
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 336 (sem atendimento sem pagamento)."
+    "texto": "Hoje: cada atendimento precisa render R$ 367 (sem atendimento sem pagamento)."
    },
-   "posicao": 20
+   "posicao": 22
   },
   {
    "id": "GO011",
    "nome": "Jataí",
    "gerencia": "Alex",
-   "nota": 58.0,
+   "nota": 28.2,
    "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "101% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "97% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,5 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 14477
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.0,
+     "pts": 18.2,
      "ok": false,
-     "status": "Abaixo: ticket 72% do objetivo",
+     "status": "Abaixo: ticket 74% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
      "partes": [
       {
@@ -1992,15 +1989,15 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "79,4% (objetivo 60%)",
+       "status": "80,6% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.0,
+       "pts": 5.2,
        "ok": false,
-       "status": "R$ 1.237 (objetivo R$ 1.715)",
+       "status": "R$ 1.197 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -2008,7 +2005,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.574 (objetivo R$ 5.197)",
+       "status": "R$ 6.789 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2038,7 +2035,7 @@
      "pts": 0,
      "ok": false,
      "status": "-18% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 24 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2049,24 +2046,24 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 203 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 493 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 536 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 493
+      "rs_at": 536
      }
     }
    },
    "missao": {
-    "indicador": "google",
-    "nome": "Avaliação do Google",
-    "texto": "Hoje: 1 avaliação(ões) 5★ no Google."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,5 vez(es) a média diária da clínica para voltar ao ritmo."
    },
-   "posicao": 21
+   "posicao": 42
   },
   {
    "id": "PB001",
    "nome": "João Pessoa",
    "gerencia": "Luiz",
-   "nota": 67.5,
+   "nota": 68.8,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2074,15 +2071,15 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "130% do ritmo do objetivo",
+     "status": "144% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.5,
+     "pts": 18.8,
      "ok": false,
-     "status": "Abaixo: ticket 64% do objetivo",
+     "status": "Abaixo: ticket 83% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
      "partes": [
       {
@@ -2090,15 +2087,15 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "67,8% (objetivo 60%)",
+       "status": "65,7% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.5,
+       "pts": 5.8,
        "ok": false,
-       "status": "R$ 1.092 (objetivo R$ 1.715)",
+       "status": "R$ 1.341 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -2106,7 +2103,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.494 (objetivo R$ 5.197)",
+       "status": "R$ 7.793 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2132,8 +2129,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-13% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 24 para +10%).",
+     "status": "-6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2143,25 +2140,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 273 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 354 (sem atendimento sem pagamento).",
+     "status": "R$ 295 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 312 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 354
+      "rs_at": 312
      }
     }
    },
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 354 (sem atendimento sem pagamento)."
+    "texto": "Hoje: cada atendimento precisa render R$ 312 (sem atendimento sem pagamento)."
    },
-   "posicao": 17
+   "posicao": 16
   },
   {
    "id": "SGL01",
    "nome": "Luziânia",
    "gerencia": "Mattheus",
-   "nota": 54.8,
+   "nota": 52.9,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2169,13 +2166,13 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "126% do ritmo do objetivo",
+     "status": "121% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.8,
+     "pts": 16.9,
      "ok": false,
      "status": "Abaixo: ticket 55% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -2185,15 +2182,15 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "77,3% (objetivo 60%)",
+       "status": "77,6% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.8,
+       "pts": 3.9,
        "ok": false,
-       "status": "R$ 936 (objetivo R$ 1.715)",
+       "status": "R$ 894 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -2201,7 +2198,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.290 (objetivo R$ 5.197)",
+       "status": "R$ 7.250 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2211,8 +2208,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 10 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 10 para o ritmo).",
+     "status": "Faltam 11 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 11 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -2220,7 +2217,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 6,
      "ok": false,
      "status": "2 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2230,8 +2227,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-27% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
+     "status": "-21% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 20 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2241,10 +2238,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 249 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 401 (sem atendimento sem pagamento).",
+     "status": "R$ 246 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 432 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 401
+      "rs_at": 432
      }
     }
    },
@@ -2253,13 +2250,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
    },
-   "posicao": 23
+   "posicao": 26
   },
   {
    "id": "GO003",
    "nome": "Madre Germana",
    "gerencia": "Jéssica",
-   "nota": 40.8,
+   "nota": 39.8,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2267,10 +2264,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "91% do ritmo do objetivo",
+     "status": "92% do ritmo do objetivo",
      "hoje": "Faturar hoje 2,6 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 12260
+      "rs": 12344
      }
     },
     "avaliacao": {
@@ -2278,31 +2275,31 @@
      "max": 20,
      "pts": 16.8,
      "ok": false,
-     "status": "Abaixo: contratação 56,3% (objetivo 60%); ticket 69% do objetivo; pedida 85% do objetivo",
+     "status": "Abaixo: contratação 58,0% (objetivo 65%); ticket 72% do objetivo; pedida 92% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.4,
+       "pts": 8.9,
        "ok": false,
-       "status": "56,3% (objetivo 60%)",
+       "status": "58,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.8,
+       "pts": 5.1,
        "ok": false,
-       "status": "R$ 1.183 (objetivo R$ 1.715)",
+       "status": "R$ 1.174 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.6,
+       "pts": 2.8,
        "ok": false,
-       "status": "R$ 4.422 (objetivo R$ 5.197)",
+       "status": "R$ 4.147 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -2312,8 +2309,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 45 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 45 para o ritmo).",
+     "status": "Faltam 42 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 42 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -2321,7 +2318,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 9,
+     "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2331,7 +2328,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+20% de primeiras avaliações sobre o mês anterior",
+     "status": "+22% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -2339,10 +2336,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 226 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 447 (sem atendimento sem pagamento).",
+     "status": "R$ 231 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 467 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 447
+      "rs_at": 467
      }
     }
    },
@@ -2357,7 +2354,7 @@
    "id": "GO015",
    "nome": "Mangalô",
    "gerencia": "Alef",
-   "nota": 43.6,
+   "nota": 43.1,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2365,26 +2362,26 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "91% do ritmo do objetivo",
-     "hoje": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "86% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 21676
+      "rs": 29726
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.6,
+     "pts": 18.1,
      "ok": false,
-     "status": "Abaixo: contratação 51,7% (objetivo 60%)",
+     "status": "Abaixo: contratação 52,5% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.6,
+       "pts": 8.1,
        "ok": false,
-       "status": "51,7% (objetivo 60%)",
+       "status": "52,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2392,7 +2389,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.829 (objetivo R$ 1.715)",
+       "status": "R$ 1.778 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2400,7 +2397,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.042 (objetivo R$ 5.197)",
+       "status": "R$ 6.266 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2429,8 +2426,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-3% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%).",
+     "status": "-9% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 13 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2440,22 +2437,22 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 377 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 369 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 28
+   "posicao": 29
   },
   {
    "id": "SGM01",
    "nome": "Maysa",
    "gerencia": "Paulo",
-   "nota": 26.6,
+   "nota": 26.7,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2463,18 +2460,18 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "77% do ritmo do objetivo",
+     "status": "76% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 42253
+      "rs": 46422
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.6,
+     "pts": 16.7,
      "ok": false,
-     "status": "Abaixo: ticket 62% do objetivo; pedida 77% do objetivo",
+     "status": "Abaixo: ticket 60% do objetivo; pedida 83% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
      "partes": [
       {
@@ -2482,23 +2479,23 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "78,7% (objetivo 60%)",
+       "status": "80,9% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.3,
+       "pts": 4.2,
        "ok": false,
-       "status": "R$ 1.062 (objetivo R$ 1.715)",
+       "status": "R$ 967 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.3,
+       "pts": 2.5,
        "ok": false,
-       "status": "R$ 4.007 (objetivo R$ 5.197)",
+       "status": "R$ 3.751 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -2527,8 +2524,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-27% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 32 para +10%).",
+     "status": "-23% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 29 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2538,10 +2535,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 176 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 548 (sem atendimento sem pagamento).",
+     "status": "R$ 167 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 624 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 548
+      "rs_at": 624
      }
     }
    },
@@ -2550,13 +2547,13 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 46
+   "posicao": 44
   },
   {
    "id": "GO021",
    "nome": "Morrinhos",
    "gerencia": "Alex",
-   "nota": 28.9,
+   "nota": 26.7,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2564,26 +2561,26 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "96% do ritmo do objetivo",
-     "hoje": "Faturar hoje 1,7 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "95% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,0 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 14115
+      "rs": 16486
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.9,
+     "pts": 18.7,
      "ok": false,
-     "status": "Abaixo: contratação 59,5% (objetivo 60%)",
+     "status": "Abaixo: contratação 56,4% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.9,
+       "pts": 8.7,
        "ok": false,
-       "status": "59,5% (objetivo 60%)",
+       "status": "56,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2591,7 +2588,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.498 (objetivo R$ 1.715)",
+       "status": "R$ 2.498 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2599,7 +2596,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.715 (objetivo R$ 5.197)",
+       "status": "R$ 5.715 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2609,8 +2606,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 6 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 6 avaliação(ões) 5★ no Google.",
+     "status": "Faltam 24 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 24 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -2618,7 +2615,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 9,
+     "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2628,8 +2625,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-23% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 16 para +10%).",
+     "status": "-20% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 15 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2639,25 +2636,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 260 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 381 (sem atendimento sem pagamento).",
+     "status": "R$ 263 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 391 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 381
+      "rs_at": 391
      }
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 1,7 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Faturar hoje 2,0 vez(es) a média diária da clínica para voltar ao ritmo."
    },
-   "posicao": 42
+   "posicao": 45
   },
   {
    "id": "GO012",
    "nome": "Novo Gama",
    "gerencia": "Mattheus",
-   "nota": 68.9,
+   "nota": 61.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2665,40 +2662,40 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "102% do ritmo do objetivo",
+     "status": "107% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.5,
+     "pts": 19.1,
      "ok": false,
-     "status": "Abaixo: contratação 58,4% (objetivo 60%); ticket 90% do objetivo; pedida 84% do objetivo",
+     "status": "Abaixo: contratação 61,0% (objetivo 65%); ticket 96% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.7,
+       "pts": 9.4,
        "ok": false,
-       "status": "58,4% (objetivo 60%)",
+       "status": "61,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.3,
+       "pts": 6.7,
        "ok": false,
-       "status": "R$ 1.536 (objetivo R$ 1.715)",
+       "status": "R$ 1.562 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.5,
-       "ok": false,
-       "status": "R$ 4.378 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.918 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -2724,12 +2721,12 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 10.4,
+     "pts": 1.9,
      "ok": false,
-     "status": "+7% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "+1% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%).",
      "alvo": {
-      "n": 3
+      "n": 6
      }
     },
     "pagantes": {
@@ -2737,25 +2734,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 211 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 478 (sem atendimento sem pagamento).",
+     "status": "R$ 221 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 492 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 478
+      "rs_at": 492
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%)."
    },
-   "posicao": 14
+   "posicao": 21
   },
   {
    "id": "DF003",
    "nome": "Núcleo Band.",
    "gerencia": "Mattheus",
-   "nota": 75.0,
+   "nota": 74.6,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2763,31 +2760,31 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "137% do ritmo do objetivo",
+     "status": "132% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 20,
-     "ok": true,
-     "status": "No objetivo",
-     "hoje": "Manter o padrão: todo paciente avaliado sai com plano completo apresentado.",
+     "pts": 19.6,
+     "ok": false,
+     "status": "Abaixo: contratação 62,5% (objetivo 65%)",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "60,3% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
+       "pts": 9.6,
+       "ok": false,
+       "status": "62,5% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.700 (objetivo R$ 1.715)",
+       "status": "R$ 2.622 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2795,7 +2792,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.869 (objetivo R$ 5.197)",
+       "status": "R$ 6.480 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2824,8 +2821,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-12% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%).",
+     "status": "-10% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 16 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2835,22 +2832,22 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 362 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 351 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%)."
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 10
+   "posicao": 14
   },
   {
    "id": "GO036",
    "nome": "Núcleo Band. Ii",
    "gerencia": "Mattheus",
-   "nota": 93.2,
+   "nota": 94.3,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2858,7 +2855,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "112% do ritmo do objetivo",
+     "status": "109% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -2866,31 +2863,31 @@
      "max": 20,
      "pts": 14.9,
      "ok": false,
-     "status": "Abaixo: contratação 51,6% (objetivo 60%); ticket 60% do objetivo; pedida 70% do objetivo",
+     "status": "Abaixo: contratação 52,4% (objetivo 65%); ticket 64% do objetivo; pedida 80% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.6,
+       "pts": 8.1,
        "ok": false,
-       "status": "51,6% (objetivo 60%)",
+       "status": "52,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.2,
+       "pts": 4.5,
        "ok": false,
-       "status": "R$ 1.036 (objetivo R$ 1.715)",
+       "status": "R$ 1.041 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.1,
+       "pts": 2.4,
        "ok": false,
-       "status": "R$ 3.659 (objetivo R$ 5.197)",
+       "status": "R$ 3.582 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -2908,8 +2905,97 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+32% de primeiras avaliações sobre o mês anterior",
+     "status": "+24% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 310 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "posicao": 4
+  },
+  {
+   "id": "GO034",
+   "nome": "Palmeiras de Goiás",
+   "gerencia": "Alex",
+   "nota": 97.8,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "114% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 18.0,
+     "ok": false,
+     "status": "Abaixo: contratação 52,0% (objetivo 65%)",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 8.0,
+       "ok": false,
+       "status": "52,0% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 2.793 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 6.752 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "+100% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 775 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -2923,7 +3009,7 @@
    "id": "GO029",
    "nome": "Paracatu",
    "gerencia": "Nathan",
-   "nota": 66.6,
+   "nota": 66.1,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2931,31 +3017,31 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "108% do ritmo do objetivo",
+     "status": "102% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.6,
+     "pts": 16.1,
      "ok": false,
-     "status": "Abaixo: contratação 58,9% (objetivo 60%); ticket 55% do objetivo",
+     "status": "Abaixo: contratação 58,9% (objetivo 65%); ticket 58% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.8,
+       "pts": 9.1,
        "ok": false,
-       "status": "58,9% (objetivo 60%)",
+       "status": "58,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.8,
+       "pts": 4.1,
        "ok": false,
-       "status": "R$ 938 (objetivo R$ 1.715)",
+       "status": "R$ 938 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -2963,7 +3049,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.319 (objetivo R$ 5.197)",
+       "status": "R$ 5.319 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2989,8 +3075,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-15% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
+     "status": "-19% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 26 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3000,10 +3086,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 247 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 406 (sem atendimento sem pagamento).",
+     "status": "R$ 246 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 432 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 406
+      "rs_at": 432
      }
     }
    },
@@ -3012,13 +3098,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 18
+   "posicao": 19
   },
   {
    "id": "DF001",
    "nome": "Paranoá",
    "gerencia": "Mattheus",
-   "nota": 52.7,
+   "nota": 53.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3026,420 +3112,43 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "93% do ritmo do objetivo",
-     "hoje": "Faturar hoje 2,2 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "90% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 34597
+      "rs": 43722
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.7,
+     "pts": 18.0,
      "ok": false,
-     "status": "Abaixo: ticket 78% do objetivo; pedida 76% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "61,9% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 5.4,
-       "ok": false,
-       "status": "R$ 1.334 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.3,
-       "ok": false,
-       "status": "R$ 3.954 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "+18% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 285 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 330 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 330
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Faturar hoje 2,2 vez(es) a média diária da clínica para voltar ao ritmo."
-   },
-   "posicao": 25
-  },
-  {
-   "id": "GO023",
-   "nome": "Parque Anhanguera",
-   "gerencia": "Felipe",
-   "nota": 54.0,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "88% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 15921
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 19.0,
-     "ok": false,
-     "status": "Abaixo: contratação 57,4% (objetivo 60%); pedida 82% do objetivo",
+     "status": "Abaixo: contratação 63,0% (objetivo 65%); ticket 80% do objetivo; pedida 90% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.6,
+       "pts": 9.7,
        "ok": false,
-       "status": "57,4% (objetivo 60%)",
+       "status": "63,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 7,
-       "ok": true,
-       "status": "R$ 1.770 (objetivo R$ 1.715)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.5,
+       "pts": 5.6,
        "ok": false,
-       "status": "R$ 4.276 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "+35% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 256 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 388 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 388
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
-   },
-   "posicao": 24
-  },
-  {
-   "id": "GO005",
-   "nome": "Planaltina",
-   "gerencia": "Mattheus",
-   "nota": 52.3,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "91% do ritmo do objetivo",
-     "hoje": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo.",
-     "alvo": {
-      "rs": 14597
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 17.3,
-     "ok": false,
-     "status": "Abaixo: ticket 61% do objetivo; pedida 99% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "70,7% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 4.3,
-       "ok": false,
-       "status": "R$ 1.054 (objetivo R$ 1.715)",
+       "status": "R$ 1.299 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 3.0,
+       "pts": 2.7,
        "ok": false,
-       "status": "R$ 5.132 (objetivo R$ 5.197)",
+       "status": "R$ 4.049 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "+64% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 254 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 392 (sem atendimento sem pagamento).",
-     "alvo": {
-      "rs_at": 392
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo."
-   },
-   "posicao": 26
-  },
-  {
-   "id": "GO026",
-   "nome": "Plano Piloto",
-   "gerencia": "Mattheus",
-   "nota": 75.0,
-   "atencao": false,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "115% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 20,
-     "ok": true,
-     "status": "No objetivo",
-     "hoje": "Manter o padrão: todo paciente avaliado sai com plano completo apresentado.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "83,3% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 7,
-       "ok": true,
-       "status": "R$ 4.446 (objetivo R$ 1.715)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 5.280 (objetivo R$ 5.197)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 106 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 106 para o ritmo).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-28% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "R$ 672 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%)."
-   },
-   "posicao": 11
-  },
-  {
-   "id": "RO001",
-   "nome": "Porto Velho",
-   "gerencia": "Murilo",
-   "nota": 82.6,
-   "atencao": false,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "108% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 17.6,
-     "ok": false,
-     "status": "Abaixo: ticket 66% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "61,2% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 4.6,
-       "ok": false,
-       "status": "R$ 1.137 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 6.073 (objetivo R$ 5.197)",
-       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -3472,25 +3181,25 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 194 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 512 (sem atendimento sem pagamento).",
+     "status": "R$ 276 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 357 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 512
+      "rs_at": 357
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo."
    },
-   "posicao": 7
+   "posicao": 25
   },
   {
-   "id": "GO032",
-   "nome": "Praça A",
-   "gerencia": "Alef",
-   "nota": 85.0,
+   "id": "GO023",
+   "nome": "Parque Anhanguera",
+   "gerencia": "Felipe",
+   "nota": 98.6,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3499,6 +3208,190 @@
      "pts": 30,
      "ok": true,
      "status": "113% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 18.6,
+     "ok": false,
+     "status": "Abaixo: contratação 56,1% (objetivo 65%); pedida 98% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 8.6,
+       "ok": false,
+       "status": "56,1% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 2.134 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3.0,
+       "ok": false,
+       "status": "R$ 4.432 (objetivo R$ 4.500)",
+       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "+27% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 342 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "posicao": 1
+  },
+  {
+   "id": "GO005",
+   "nome": "Planaltina",
+   "gerencia": "Mattheus",
+   "nota": 53.2,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "95% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,9 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 10675
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 18.2,
+     "ok": false,
+     "status": "Abaixo: ticket 74% do objetivo",
+     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 10,
+       "ok": true,
+       "status": "71,1% (objetivo 65%)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 5.2,
+       "ok": false,
+       "status": "R$ 1.202 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 5.118 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "+55% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 270 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 373 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 373
+     }
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,9 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "posicao": 24
+  },
+  {
+   "id": "GO026",
+   "nome": "Plano Piloto",
+   "gerencia": "Mattheus",
+   "nota": 75.0,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "109% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -3514,7 +3407,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "62,7% (objetivo 60%)",
+       "status": "83,3% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -3522,7 +3415,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.983 (objetivo R$ 1.715)",
+       "status": "R$ 4.446 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -3530,7 +3423,102 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 9.246 (objetivo R$ 5.197)",
+       "status": "R$ 5.280 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 108 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 108 para o ritmo).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-38% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 652 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "crescimento",
+    "nome": "Crescimento de avaliação",
+    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%)."
+   },
+   "posicao": 13
+  },
+  {
+   "id": "RO001",
+   "nome": "Porto Velho",
+   "gerencia": "Murilo",
+   "nota": 82.1,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "103% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 17.1,
+     "ok": false,
+     "status": "Abaixo: contratação 60,2% (objetivo 65%); ticket 69% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 9.3,
+       "ok": false,
+       "status": "60,2% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 4.8,
+       "ok": false,
+       "status": "R$ 1.119 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 6.044 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3554,134 +3542,36 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-9% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 13 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 514 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 13 para +10%)."
-   },
-   "posicao": 6
-  },
-  {
-   "id": "GO017",
-   "nome": "Quirinópolis",
-   "gerencia": "Alex",
-   "nota": 37.5,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "64% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
-     "alvo": {
-      "rs": 61358
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 18.5,
-     "ok": false,
-     "status": "Abaixo: ticket 81% do objetivo; pedida 93% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "68,3% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 5.7,
-       "ok": false,
-       "status": "R$ 1.392 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 2.8,
-       "ok": false,
-       "status": "R$ 4.840 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 9,
-     "ok": false,
-     "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "+0% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 5 primeira(s) avaliação(ões) a mais que a média do dia.",
-     "alvo": {
-      "n": 5
-     }
+     "status": "+10% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
      "nome": "Pagamento por atendimento",
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 229 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 442 (sem atendimento sem pagamento).",
+     "status": "R$ 190 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 566 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 442
+      "rs_at": 566
      }
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 5 primeira(s) avaliação(ões) a mais que a média do dia."
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 33
+   "posicao": 9
   },
   {
-   "id": "SGRV1",
-   "nome": "Rio Verde 03",
-   "gerencia": "Alex",
-   "nota": 55.6,
-   "atencao": true,
+   "id": "GO032",
+   "nome": "Praça A",
+   "gerencia": "Alef",
+   "nota": 84.7,
+   "atencao": false,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -3694,33 +3584,223 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.6,
+     "pts": 19.7,
      "ok": false,
-     "status": "Abaixo: contratação 50,0% (objetivo 60%); ticket 70% do objetivo; pedida 81% do objetivo",
+     "status": "Abaixo: contratação 63,3% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.3,
+       "pts": 9.7,
        "ok": false,
-       "status": "50,0% (objetivo 60%)",
+       "status": "63,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.9,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 2.983 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 8.993 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "Nenhuma reclamação no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-13% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 16 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 507 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "posicao": 7
+  },
+  {
+   "id": "GO017",
+   "nome": "Quirinópolis",
+   "gerencia": "Alex",
+   "nota": 36.9,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "62% do ritmo do objetivo",
+     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "alvo": {
+      "rs": 67832
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 18.9,
+     "ok": false,
+     "status": "Abaixo: ticket 84% do objetivo",
+     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 10,
+       "ok": true,
+       "status": "69,0% (objetivo 65%)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 5.9,
        "ok": false,
-       "status": "R$ 1.196 (objetivo R$ 1.715)",
+       "status": "R$ 1.369 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.4,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.890 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 8,
+     "ok": false,
+     "status": "1 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-7% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 230 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 471 (sem atendimento sem pagamento).",
+     "alvo": {
+      "rs_at": 471
+     }
+    }
+   },
+   "missao": {
+    "indicador": "crescimento",
+    "nome": "Crescimento de avaliação",
+    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%)."
+   },
+   "posicao": 32
+  },
+  {
+   "id": "SGRV1",
+   "nome": "Rio Verde 03",
+   "gerencia": "Alex",
+   "nota": 55.7,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "105% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 15.7,
+     "ok": false,
+     "status": "Abaixo: contratação 50,0% (objetivo 65%); ticket 74% do objetivo; pedida 93% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 7.7,
        "ok": false,
-       "status": "R$ 4.202 (objetivo R$ 5.197)",
+       "status": "50,0% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 5.2,
+       "ok": false,
+       "status": "R$ 1.196 (objetivo R$ 1.621)",
+       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 2.8,
+       "ok": false,
+       "status": "R$ 4.202 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -3730,8 +3810,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 102 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 102 para o ritmo).",
+     "status": "Faltam 100 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 100 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -3749,8 +3829,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-43% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 32 para +10%).",
+     "status": "-46% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 36 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3760,10 +3840,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 188 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 525 (sem atendimento sem pagamento).",
+     "status": "R$ 186 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 576 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 525
+      "rs_at": 576
      }
     }
    },
@@ -3772,13 +3852,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 22
+   "posicao": 23
   },
   {
    "id": "MT001",
    "nome": "Rondonópolis",
    "gerencia": "Alef",
-   "nota": 25.8,
+   "nota": 25.5,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3786,34 +3866,34 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "81% do ritmo do objetivo",
+     "status": "79% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 37249
+      "rs": 41178
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.8,
+     "pts": 15.5,
      "ok": false,
-     "status": "Abaixo: contratação 42,9% (objetivo 60%); ticket 81% do objetivo",
+     "status": "Abaixo: contratação 42,2% (objetivo 65%); ticket 86% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.1,
+       "pts": 6.5,
        "ok": false,
-       "status": "42,9% (objetivo 60%)",
+       "status": "42,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.7,
+       "pts": 6.0,
        "ok": false,
-       "status": "R$ 1.387 (objetivo R$ 1.715)",
+       "status": "R$ 1.387 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -3821,7 +3901,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 8.103 (objetivo R$ 5.197)",
+       "status": "R$ 8.103 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3850,8 +3930,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-29% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 35 para +10%).",
+     "status": "-32% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 40 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3861,10 +3941,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 229 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 443 (sem atendimento sem pagamento).",
+     "status": "R$ 223 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 486 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 443
+      "rs_at": 486
      }
     }
    },
@@ -3873,13 +3953,13 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 49
+   "posicao": 48
   },
   {
    "id": "GO004",
    "nome": "Santa Rita",
    "gerencia": "Paulo",
-   "nota": 25.8,
+   "nota": 25.9,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3887,43 +3967,43 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "89% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "status": "92% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,6 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 22667
+      "rs": 19813
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.8,
+     "pts": 15.9,
      "ok": false,
-     "status": "Abaixo: contratação 55,1% (objetivo 60%); ticket 54% do objetivo; pedida 93% do objetivo",
+     "status": "Abaixo: contratação 56,0% (objetivo 65%); ticket 62% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.2,
+       "pts": 8.6,
        "ok": false,
-       "status": "55,1% (objetivo 60%)",
+       "status": "56,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.8,
+       "pts": 4.3,
        "ok": false,
-       "status": "R$ 929 (objetivo R$ 1.715)",
+       "status": "R$ 998 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.8,
-       "ok": false,
-       "status": "R$ 4.836 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.767 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -3932,10 +4012,10 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 5 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 5 avaliação(ões) 5★ no Google.",
+     "status": "Faltam 7 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 7 para o ritmo).",
      "alvo": {
-      "n": 5
+      "n": 6
      }
     },
     "reclamacoes": {
@@ -3951,8 +4031,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+0% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%).",
+     "status": "-4% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 11 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3962,17 +4042,17 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 175 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 549 (sem atendimento sem pagamento).",
+     "status": "R$ 181 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 589 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 549
+      "rs_at": 589
      }
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": "Faturar hoje 2,6 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "posicao": 47
   },
@@ -3980,7 +4060,7 @@
    "id": "PE004",
    "nome": "Santo Antão",
    "gerencia": "Luiz",
-   "nota": 67.8,
+   "nota": 68.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3988,40 +4068,40 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "141% do ritmo do objetivo",
+     "status": "134% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.8,
+     "pts": 18.0,
      "ok": false,
-     "status": "Abaixo: ticket 72% do objetivo; pedida 90% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "status": "Abaixo: contratação 63,4% (objetivo 65%); ticket 75% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "63,2% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
+       "pts": 9.8,
+       "ok": false,
+       "status": "63,4% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.0,
+       "pts": 5.2,
        "ok": false,
-       "status": "R$ 1.235 (objetivo R$ 1.715)",
+       "status": "R$ 1.211 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.7,
-       "ok": false,
-       "status": "R$ 4.695 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.644 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -4057,10 +4137,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 259 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 382 (sem atendimento sem pagamento).",
+     "status": "R$ 257 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 403 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 382
+      "rs_at": 403
      }
     }
    },
@@ -4069,13 +4149,13 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 11 para +10%)."
    },
-   "posicao": 15
+   "posicao": 18
   },
   {
    "id": "GO001",
    "nome": "Santo Antônio",
    "gerencia": "Nathan",
-   "nota": 35.9,
+   "nota": 36.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4083,18 +4163,18 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "74% do ritmo do objetivo",
+     "status": "72% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 45025
+      "rs": 49815
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.9,
+     "pts": 16.0,
      "ok": false,
-     "status": "Abaixo: ticket 42% do objetivo",
+     "status": "Abaixo: ticket 43% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
      "partes": [
       {
@@ -4102,15 +4182,15 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "68,9% (objetivo 60%)",
+       "status": "70,8% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.9,
+       "pts": 3.0,
        "ok": false,
-       "status": "R$ 719 (objetivo R$ 1.715)",
+       "status": "R$ 690 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -4118,7 +4198,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.495 (objetivo R$ 5.197)",
+       "status": "R$ 6.445 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4144,8 +4224,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-12% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 12 para +10%).",
+     "status": "-13% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 13 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4155,10 +4235,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 136 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 628 (sem atendimento sem pagamento).",
+     "status": "R$ 138 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 694 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 628
+      "rs_at": 694
      }
     }
    },
@@ -4167,13 +4247,13 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 37
+   "posicao": 35
   },
   {
    "id": "GO031",
    "nome": "Santo Hilário",
    "gerencia": "Felipe",
-   "nota": 28.3,
+   "nota": 27.6,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4181,42 +4261,42 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "59% do ritmo do objetivo",
+     "status": "61% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 64741
+      "rs": 65772
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.3,
+     "pts": 19.6,
      "ok": false,
-     "status": "Abaixo: ticket 99% do objetivo; pedida 78% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "status": "Abaixo: contratação 64,4% (objetivo 65%); pedida 91% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "64,3% (objetivo 60%)",
-       "hoje": "Manter o objetivo."
+       "pts": 9.9,
+       "ok": false,
+       "status": "64,4% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 7.0,
-       "ok": false,
-       "status": "R$ 1.703 (objetivo R$ 1.715)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 1.861 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.3,
+       "pts": 2.7,
        "ok": false,
-       "status": "R$ 4.035 (objetivo R$ 5.197)",
+       "status": "R$ 4.105 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -4235,7 +4315,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 9,
+     "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -4245,8 +4325,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-24% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 19 para +10%).",
+     "status": "-21% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4256,10 +4336,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 273 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 354 (sem atendimento sem pagamento).",
+     "status": "R$ 293 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 318 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 354
+      "rs_at": 318
      }
     }
    },
@@ -4268,13 +4348,13 @@
     "nome": "Avaliação do Google",
     "texto": "Hoje: pedir avaliação 5★ a todo paciente satisfeito para a nota voltar a 5,0."
    },
-   "posicao": 44
+   "posicao": 43
   },
   {
    "id": "GSC01",
    "nome": "Sen. Canedo",
    "gerencia": "Felipe",
-   "nota": 73.1,
+   "nota": 72.7,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4282,23 +4362,23 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "128% do ritmo do objetivo",
+     "status": "123% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.1,
+     "pts": 17.7,
      "ok": false,
-     "status": "Abaixo: contratação 54,8% (objetivo 60%); pedida 67% do objetivo",
+     "status": "Abaixo: contratação 54,1% (objetivo 65%); pedida 79% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.1,
+       "pts": 8.3,
        "ok": false,
-       "status": "54,8% (objetivo 60%)",
+       "status": "54,1% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4306,15 +4386,15 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.419 (objetivo R$ 1.715)",
+       "status": "R$ 2.339 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.0,
+       "pts": 2.4,
        "ok": false,
-       "status": "R$ 3.465 (objetivo R$ 5.197)",
+       "status": "R$ 3.560 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -4324,8 +4404,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 10 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 10 para o ritmo).",
+     "status": "Faltam 6 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 6 avaliação(ões) 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -4343,7 +4423,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+27% de primeiras avaliações sobre o mês anterior",
+     "status": "+21% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -4351,10 +4431,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 237 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 427 (sem atendimento sem pagamento).",
+     "status": "R$ 225 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 481 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 427
+      "rs_at": 481
      }
     }
    },
@@ -4363,13 +4443,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 12
+   "posicao": 15
   },
   {
    "id": "GO013",
    "nome": "Studio OralGold",
    "gerencia": "Jéssica",
-   "nota": 51.7,
+   "nota": 51.6,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4380,40 +4460,40 @@
      "status": "48% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 86509
+      "rs": 90695
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.7,
+     "pts": 16.6,
      "ok": false,
-     "status": "Abaixo: contratação 44,1% (objetivo 60%); ticket 94% do objetivo; pedida 93% do objetivo",
+     "status": "Abaixo: contratação 42,9% (objetivo 65%); ticket 100% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.3,
+       "pts": 6.6,
        "ok": false,
-       "status": "44,1% (objetivo 60%)",
+       "status": "42,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.6,
+       "pts": 7.0,
        "ok": false,
-       "status": "R$ 1.617 (objetivo R$ 1.715)",
+       "status": "R$ 1.617 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.8,
-       "ok": false,
-       "status": "R$ 4.810 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.810 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -4438,7 +4518,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+17% de primeiras avaliações sobre o mês anterior",
+     "status": "+13% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -4446,10 +4526,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 234 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 432 (sem atendimento sem pagamento).",
+     "status": "R$ 247 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 429 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 432
+      "rs_at": 429
      }
     }
    },
@@ -4464,7 +4544,7 @@
    "id": "DF002",
    "nome": "Taguatinga",
    "gerencia": "Nathan",
-   "nota": 20.4,
+   "nota": 19.4,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4472,10 +4552,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "44% do ritmo do objetivo",
+     "status": "42% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 88135
+      "rs": 96034
      }
     },
     "avaliacao": {
@@ -4483,7 +4563,7 @@
      "max": 20,
      "pts": 11.4,
      "ok": false,
-     "status": "Abaixo: contratação 48,7% (objetivo 60%); ticket 33% do objetivo; pedida 31% do objetivo",
+     "status": "Abaixo: contratação 52,4% (objetivo 65%); ticket 32% do objetivo; pedida 36% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -4491,23 +4571,23 @@
        "max": 10,
        "pts": 8.1,
        "ok": false,
-       "status": "48,7% (objetivo 60%)",
+       "status": "52,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.3,
+       "pts": 2.2,
        "ok": false,
-       "status": "R$ 570 (objetivo R$ 1.715)",
+       "status": "R$ 516 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 0.9,
+       "pts": 1.1,
        "ok": false,
-       "status": "R$ 1.596 (objetivo R$ 5.197)",
+       "status": "R$ 1.598 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -4517,8 +4597,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 55 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 55 para o ritmo).",
+     "status": "Faltam 53 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 53 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -4526,7 +4606,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 9,
+     "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -4536,7 +4616,7 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-43% de primeiras avaliações sobre o mês anterior",
+     "status": "-41% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 37 para +10%).",
      "alvo": {
       "n": 6
@@ -4547,10 +4627,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 146 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 608 (sem atendimento sem pagamento).",
+     "status": "R$ 143 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 680 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 608
+      "rs_at": 680
      }
     }
    },
@@ -4559,13 +4639,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 52
+   "posicao": 53
   },
   {
    "id": "SGT01",
    "nome": "Trindade",
    "gerencia": "Paulo",
-   "nota": 29.1,
+   "nota": 28.6,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4573,43 +4653,43 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "87% do ritmo do objetivo",
+     "status": "88% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 32045
+      "rs": 30408
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.1,
+     "pts": 18.6,
      "ok": false,
-     "status": "Abaixo: contratação 58,2% (objetivo 60%); ticket 93% do objetivo; pedida 96% do objetivo",
+     "status": "Abaixo: contratação 56,3% (objetivo 65%); ticket 99% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.7,
+       "pts": 8.7,
        "ok": false,
-       "status": "58,2% (objetivo 60%)",
+       "status": "56,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.5,
+       "pts": 7.0,
        "ok": false,
-       "status": "R$ 1.589 (objetivo R$ 1.715)",
+       "status": "R$ 1.610 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.9,
-       "ok": false,
-       "status": "R$ 5.012 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.946 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -4618,8 +4698,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 20 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 20 para o ritmo).",
+     "status": "Faltam 15 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 15 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -4637,8 +4717,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+0% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%).",
+     "status": "-5% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 12 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4648,10 +4728,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 224 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 452 (sem atendimento sem pagamento).",
+     "status": "R$ 227 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 477 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 452
+      "rs_at": 477
      }
     }
    },
@@ -4660,13 +4740,13 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
-   "posicao": 41
+   "posicao": 40
   },
   {
    "id": "GO008",
    "nome": "Vila Brasília",
    "gerencia": "Murilo",
-   "nota": 89.4,
+   "nota": 88.8,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4674,23 +4754,23 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "153% do ritmo do objetivo",
+     "status": "147% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.4,
+     "pts": 18.8,
      "ok": false,
-     "status": "Abaixo: contratação 56,4% (objetivo 60%)",
+     "status": "Abaixo: contratação 57,2% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.4,
+       "pts": 8.8,
        "ok": false,
-       "status": "56,4% (objetivo 60%)",
+       "status": "57,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4698,7 +4778,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 3.027 (objetivo R$ 1.715)",
+       "status": "R$ 2.900 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -4706,7 +4786,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.084 (objetivo R$ 5.197)",
+       "status": "R$ 5.983 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4716,8 +4796,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 73 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 73 para o ritmo).",
+     "status": "Faltam 72 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 72 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -4743,7 +4823,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 423 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 409 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
@@ -4752,13 +4832,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 4
+   "posicao": 6
   },
   {
    "id": "GO019",
    "nome": "Vila Concórdia",
    "gerencia": "Felipe",
-   "nota": 24.7,
+   "nota": 24.4,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4766,43 +4846,43 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "78% do ritmo do objetivo",
+     "status": "75% do ritmo do objetivo",
      "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
      "alvo": {
-      "rs": 26172
+      "rs": 29826
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 14.7,
+     "pts": 14.4,
      "ok": false,
-     "status": "Abaixo: contratação 56,7% (objetivo 60%); ticket 36% do objetivo; pedida 91% do objetivo",
+     "status": "Abaixo: contratação 56,7% (objetivo 65%); ticket 38% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.5,
+       "pts": 8.7,
        "ok": false,
-       "status": "56,7% (objetivo 60%)",
+       "status": "56,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.5,
+       "pts": 2.7,
        "ok": false,
-       "status": "R$ 616 (objetivo R$ 1.715)",
+       "status": "R$ 616 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.7,
-       "ok": false,
-       "status": "R$ 4.705 (objetivo R$ 5.197)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.705 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
       }
      ]
     },
@@ -4811,8 +4891,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 38 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 38 para o ritmo).",
+     "status": "Faltam 41 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 41 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -4841,10 +4921,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 207 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 486 (sem atendimento sem pagamento).",
+     "status": "R$ 208 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 525 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 486
+      "rs_at": 525
      }
     }
    },
@@ -4853,13 +4933,13 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
    },
-   "posicao": 51
+   "posicao": 52
   },
   {
    "id": "GO027",
    "nome": "Vila Nova",
    "gerencia": "Murilo",
-   "nota": 89.6,
+   "nota": 89.9,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4867,15 +4947,15 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "137% do ritmo do objetivo",
+     "status": "132% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.6,
+     "pts": 19.9,
      "ok": false,
-     "status": "Abaixo: ticket 94% do objetivo",
+     "status": "Abaixo: ticket 99% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
      "partes": [
       {
@@ -4883,15 +4963,15 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "66,7% (objetivo 60%)",
+       "status": "65,6% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.6,
+       "pts": 6.9,
        "ok": false,
-       "status": "R$ 1.615 (objetivo R$ 1.715)",
+       "status": "R$ 1.609 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
       },
       {
@@ -4899,7 +4979,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.822 (objetivo R$ 5.197)",
+       "status": "R$ 5.616 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4909,8 +4989,8 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 13 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 13 para o ritmo).",
+     "status": "Faltam 10 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 10 para o ritmo).",
      "alvo": {
       "n": 6
      }
@@ -4928,7 +5008,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+36% de primeiras avaliações sobre o mês anterior",
+     "status": "+42% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -4936,7 +5016,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 454 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 441 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
     }
    },
@@ -4945,13 +5025,13 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
    },
-   "posicao": 3
+   "posicao": 5
   },
   {
    "id": "GO002",
    "nome": "Águas Lindas",
    "gerencia": "Nathan",
-   "nota": 81.9,
+   "nota": 81.3,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4959,23 +5039,23 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "105% do ritmo do objetivo",
+     "status": "101% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.9,
+     "pts": 16.3,
      "ok": false,
-     "status": "Abaixo: contratação 41,1% (objetivo 60%)",
+     "status": "Abaixo: contratação 40,9% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.8,
+       "pts": 6.3,
        "ok": false,
-       "status": "41,1% (objetivo 60%)",
+       "status": "40,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4983,7 +5063,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.146 (objetivo R$ 1.715)",
+       "status": "R$ 2.091 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -4991,7 +5071,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.622 (objetivo R$ 5.197)",
+       "status": "R$ 5.487 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5017,7 +5097,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+23% de primeiras avaliações sobre o mês anterior",
+     "status": "+22% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -5025,10 +5105,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 247 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 406 (sem atendimento sem pagamento).",
+     "status": "R$ 246 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 431 (sem atendimento sem pagamento).",
      "alvo": {
-      "rs_at": 406
+      "rs_at": 431
      }
     }
    },
@@ -5037,7 +5117,7 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
-   "posicao": 8
+   "posicao": 10
   }
  ]
 }
