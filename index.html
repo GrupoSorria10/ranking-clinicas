@@ -348,7 +348,8 @@ const CAMPOS={
     ["devedores","Relatório de devedores e implante","rs"],["padrao_ouro","Padrão ouro de toda a performance","rs"],
     ["salas","Entrar nas salas e fazer melhorias e liquidação","rs"],["outros","Outros (o que não entrou acima)","rs"]],
   avaliacao:[["feitas","Avaliações feitas","n"],["fechadas","Avaliações fechadas","n"],["valor_fechado","Valor dos planos fechados (R$)","rs"],["valor_pedido","Valor total apresentado nas avaliações (R$)","rs"]],
-  google:[["n","Avaliações 5★ no Google","n"]],
+  // Google por quem colheu a avaliação 5★ (Willian, 22/12/2026); o total é a soma.
+  google:[["dentistas","Colhidas pelos dentistas","n"],["avaliadores","Colhidas pelos avaliadores","n"],["colaboradores","Colhidas pelos colaboradores","n"]],
   // Estratégias de cada canal (Willian, 22/12/2026): o 4º item é a dica que aparece embaixo do campo.
   crescimento:[["captacao","Captação","n","O importante é avaliar para o indicador subir. Se o paciente não quiser fechar, peça uma pequena entrada ou um boleto programado para aprovar."],
     ["faltaram","Disparo de vídeos e áudios para quem faltou à avaliação","n","Peça para o gerente, ou grave você mesmo, um vídeo que gere muita exclusividade para o paciente comparecer à clínica."],
@@ -396,15 +397,18 @@ const CALC={contratacao:["Contratação",g=>g("feitas")?[g("fechadas")/g("feitas
   ticket:["Ticket",g=>g("fechadas")?[g("valor_fechado")/g("fechadas"),1621,rs0]:null],
   pedida:["Pedida",g=>g("feitas")?[g("valor_pedido")/g("feitas"),4500,rs0]:null],
   faturamento:["Total faturado",(g,a,box)=>{const t=CAMPOS.faturamento.reduce((s,x)=>s+g(x[0]),0),m=box.dataset.modo,e=m?(m==="dissolver"?a.dia:a.hoje)*a.frac:null;return [t,e,rs0];}],
+  google:["Total de avaliações 5★",(g,a)=>[CAMPOS.google.reduce((s,x)=>s+g(x[0]),0),(a.n||0)*(a.frac||1),fmt]],
   pagantes:["Por atendimento",(g,a)=>g("atendimentos")?[g("recebido")/g("atendimentos"),(a&&a.rs_at)||300,rs0]:null]};
 function atualizaCalc(box){const k=box.dataset.k,c=CALC[k],el=box.querySelector("[data-calc]");if(!c||!el)return;
   const v={};box.querySelectorAll("input[data-f]").forEach(i=>v[i.dataset.f]=num(i.value));let a={};try{a=JSON.parse(box.dataset.alvo||"{}")}catch(e){} const r=c[1](x=>v[x]||0,a,box),b=el.querySelector("b");
   el.classList.remove("ok","no");if(!r){b.textContent="–";return;} b.textContent=r[2](r[0]);if(r[1]!=null&&(r[0]>0||k!=="faturamento"))el.classList.add(r[0]>=r[1]-1e-9?"ok":"no");}
+// (google: verde quando o total de 5★ do período chega ao objetivo do período)
 // Campos do item. Com quadro calculado (CALC): os 2 primeiros campos + o quadro numa linha de 3; os campos a mais embaixo, em 2 colunas.
 function camposHTML(it,v){
   const lab=([f,l,t,d])=>`<label${d?' class="comdica"':""}>${d?`<b>${esc(l)}</b><span class="dica">${esc(d)}</span>`:esc(l)}<input inputmode="${t==="rs"?"decimal":"numeric"}" data-f="${f}" value="${v[f]!==undefined?String(v[f]).replace(".",","):""}" placeholder="0"></label>`;
   const calc=CALC[it.k]?`<div class="calc" data-calc><span>${CALC[it.k][0]}</span><b>–</b></div>`:"";
   if(it.k==="faturamento")return `<div class="repcampos lista">${it.campos.map(lab).join("")}${calc}</div>`;
+  if(it.k==="google")return `<div class="repcampos tres">${it.campos.map(lab).join("")}</div><div class="repcampos lista">${calc}</div>`;
   if(!calc)return `<div class="repcampos">${it.campos.map(lab).join("")}</div>`;
   const a=it.campos.slice(0,2),b=it.campos.slice(2);
   return `<div class="repcampos tres">${a.map(lab).join("")}${calc}</div>${b.length?`<div class="repcampos">${b.map(lab).join("")}</div>`:""}`;}
@@ -427,7 +431,7 @@ function objetivoTxt(k,alvo,frac){
 function avaliar(k,alvo,v,frac,partes){const g=x=>+(v[x]||0);
   switch(k){
     case "faturamento": {const t=g("valor")+CAMPOS.faturamento.reduce((a,x)=>a+g(x[0]),0); if(!alvo.rs)return {ok:null,txt:`${rs0(t)} faturados`}; const e=alvo.rs*frac;return {ok:t>=e-0.5,txt:`${rs0(t)} de ${rs0(e)}`};}
-    case "google": {const e=alvo.n*frac;return {ok:g("n")>=e-1e-9,txt:`${fmt(g("n"))} de ${fmt(e)} avaliação(ões) 5★`};}
+    case "google": {const t=g("n")+CAMPOS.google.reduce((a,x)=>a+g(x[0]),0),e=alvo.n*frac;return {ok:t>=e-1e-9,txt:`${fmt(t)} de ${fmt(e)} avaliação(ões) 5★`};}
     case "crescimento": {const t=CAMPOS.crescimento.filter(x=>x[4]!=="nao_soma").reduce((a,x)=>a+g(x[0]),0),e=alvo.n*frac;return {ok:t>=e-1e-9,txt:`${fmt(t)} de ${fmt(e)} primeira(s) avaliação(ões)`};}
     case "pagantes": {const a=g("atendimentos");if(!a)return {ok:null,txt:"sem atendimentos informados"};const m=g("recebido")/a;return {ok:m>=alvo.rs_at-0.5,txt:`${rs0(m)} por atendimento (objetivo ${rs0(alvo.rs_at)})`};}
     case "reclamacoes": {const sit=Array.isArray(v.situacoes)?v.situacoes:[], res=sit.filter(x=>x&&x.s==="resolvida").length;
@@ -475,7 +479,7 @@ async function renderReport(c){
    <div class="reptabs">${["manha","tarde"].map(pp=>`<button class="btn2 repper${pp===per?" on":""}" data-p="${pp}">${NOME_P[pp]}<small>${chip(pp)}</small></button>`).join("")}</div>`;
   const ant=per==="tarde"&&rows.manha?rows.manha.itens||{}:{};
   for(const it of itens){const v=(r&&r.itens&&r.itens[it.k])||{};
-    h+=`<div class="repit" data-k="${it.k}"${it.k==="pagantes"?` data-alvo="${esc(JSON.stringify(it.alvo||{}))}"`:it.k==="faturamento"?` data-alvo="${esc(JSON.stringify({hoje:it.fat?it.fat.hoje:it.alvo.rs,dia:it.fat?it.fat.dia:it.alvo.rs,frac}))}"`:""}${it.fat&&modoFat(it,v,ant)?` data-modo="${modoFat(it,v,ant)}"`:""}><div class="ind-n">🔴 ${esc(it.nome)}${it.de?` <span class="ind-s">(${esc(it.de)})</span>`:""}${it.partes?` <span class="ind-s">(${it.partes.join(", ").toLowerCase()})</span>`:""}</div>
+    h+=`<div class="repit" data-k="${it.k}"${it.k==="pagantes"?` data-alvo="${esc(JSON.stringify(it.alvo||{}))}"`:it.k==="google"?` data-alvo="${esc(JSON.stringify({n:(it.alvo||{}).n||0,frac}))}"`:it.k==="faturamento"?` data-alvo="${esc(JSON.stringify({hoje:it.fat?it.fat.hoje:it.alvo.rs,dia:it.fat?it.fat.dia:it.alvo.rs,frac}))}"`:""}${it.fat&&modoFat(it,v,ant)?` data-modo="${modoFat(it,v,ant)}"`:""}><div class="ind-n">🔴 ${esc(it.nome)}${it.de?` <span class="ind-s">(${esc(it.de)})</span>`:""}${it.partes?` <span class="ind-s">(${it.partes.join(", ").toLowerCase()})</span>`:""}</div>
       ${it.fat?fatOpcoes(it,modoFat(it,v,ant),frac):""}
       <div class="ind-s" data-obj>Objetivo ${per==="manha"?"até 13:00":"do dia"}: ${esc(it.fat&&!modoFat(it,v,ant)?"escolha acima: virar hoje ou dissolver nos dias restantes":objetivoTxt(it.k,alvoFat(it,modoFat(it,v,ant)),frac))}${per==="tarde"&&ant[it.k]?` · manhã: ${esc(avaliar(it.k,it.alvo,ant[it.k],1,it.partes).txt)}`:""}</div>
       ${SUBT[it.k]?`<div class="ind-s" style="margin-top:4px">${SUBT[it.k]}</div>`:""}
