@@ -82,6 +82,7 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 .repit{border-top:1px solid var(--line);padding:10px 0;margin-top:10px}.repcampos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
 .repcampos label{font-size:.85rem;color:var(--mut);display:flex;flex-direction:column;gap:3px}.repcampos label.comdica{grid-column:1/-1;background:var(--accbg);border-radius:10px;padding:10px}.repcampos label.comdica b{color:var(--fg);font-size:.92rem}.repcampos .dica{font-size:.84rem;line-height:1.35}
 .reclit{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;margin-top:8px;padding:10px;border-radius:10px;background:var(--accbg)}.reclit b{font-size:.9rem}.reclit select{padding:8px;font-size:.95rem}.reclit input{grid-column:1/-1;padding:9px;font-size:.95rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+.repcampos.tres{grid-template-columns:1fr 1fr 1fr;align-items:end}.calc{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:44px;padding:6px 10px;border-radius:8px;border:1px dashed var(--line);background:var(--bg);font-size:.85rem;color:var(--mut)}.calc b{font-size:1.1rem;color:var(--fg)}.calc.ok{border:1px solid var(--ok);background:var(--okbg)}.calc.ok b{color:var(--ok)}.calc.no{border:1px solid var(--no);background:var(--nobg)}.calc.no b{color:var(--no)}
 .fatops{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.fatop{display:flex;flex-direction:column;gap:2px;text-align:left;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:400 .85rem/1.3 inherit;cursor:pointer}.fatop b{font-size:.95rem}.fatop small{color:var(--mut)}.fatop[aria-pressed=true]{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);background:var(--okbg)}.fatop .sug{font-size:.7rem;font-weight:800;color:#fff;background:var(--acc);border-radius:6px;padding:1px 6px;align-self:flex-start}.repcampos input{padding:10px;font-size:1rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);width:100%}
 .rst{font-size:.88rem}.rst.nao{color:var(--warn);font-weight:700}.rst.fora{color:var(--no);font-weight:600}.rst.ok{color:var(--ok)}.rst.esp{color:var(--mut)}
 .lks{margin-top:12px;font-size:.9rem;text-align:center;line-height:1.9}.lks span{color:var(--acc);text-decoration:underline;cursor:pointer}
@@ -377,6 +378,13 @@ function situacoesHTML(n,sv){const op=[["","Situação…"],["resolvida","✅ Re
   for(let i=0;i<n;i++){const x=sv[i]||{};
     h+=`<div class="reclit"><b>Paciente ${i+1}</b><select data-s="${i}">${op.map(([v,t])=>`<option value="${v}"${x.s===v?" selected":""}>${t}</option>`).join("")}</select><input data-o="${i}" placeholder="O que foi feito e próximo passo" value="${esc(x.obs||"")}"></div>`;}
   return h;}
+// Resultado na hora (Willian, 22/12/2026): 3º retângulo com contratação, ticket ou pedida do que foi digitado no período.
+const CALC={contratacao:["Contratação",g=>g("feitas")?[g("fechadas")/g("feitas")*100,0.65*100,x=>fmt(x)+"%"]:null],
+  ticket:["Ticket",g=>g("fechadas")?[g("valor_fechado")/g("fechadas"),1621,rs0]:null],
+  pedida:["Pedida",g=>g("feitas")?[g("valor_pedido")/g("feitas"),4500,rs0]:null]};
+function atualizaCalc(box){const k=box.dataset.k,c=CALC[k],el=box.querySelector("[data-calc]");if(!c||!el)return;
+  const v={};box.querySelectorAll("input[data-f]").forEach(i=>v[i.dataset.f]=num(i.value));const r=c[1](x=>v[x]||0),b=el.querySelector("b");
+  el.classList.remove("ok","no");if(!r){b.textContent="–";return;} b.textContent=r[2](r[0]);el.classList.add(r[0]>=r[1]-1e-9?"ok":"no");}
 function modoFat(it,v,ant){return v.modo||((ant||{}).faturamento||{}).modo||null;}
 function alvoFat(it,modo){if(!it.fat)return it.alvo;return {rs:modo==="dissolver"?it.fat.dia:it.fat.hoje,rs_hoje:it.fat.hoje,rs_dia:it.fat.dia,modo:modo||null};}
 function fatOpcoes(it,modo,frac){const f=it.fat,x=v=>f.media?` · ${fmt(v/f.media)}× a média do dia`:"",alto=f.media&&f.hoje>2*f.media;
@@ -448,13 +456,14 @@ async function renderReport(c){
       <div class="ind-s" data-obj>Objetivo ${per==="manha"?"até 13:00":"do dia"}: ${esc(it.fat&&!modoFat(it,v,ant)?"escolha acima: virar hoje ou dissolver nos dias restantes":objetivoTxt(it.k,alvoFat(it,modoFat(it,v,ant)),frac))}${per==="tarde"&&ant[it.k]?` · manhã: ${esc(avaliar(it.k,it.alvo,ant[it.k],1,it.partes).txt)}`:""}</div>
       ${SUBT[it.k]?`<div class="ind-s" style="margin-top:4px">${SUBT[it.k]}</div>`:""}
       ${it.recl?situacoesHTML(it.recl,(v.situacoes||(ant.reclamacoes||{}).situacoes||[])):""}
-      <div class="repcampos">${it.campos.map(([f,l,t,d])=>`<label${d?' class="comdica"':""}>${d?`<b>${esc(l)}</b><span class="dica">${esc(d)}</span>`:esc(l)}<input inputmode="${t==="rs"?"decimal":"numeric"}" data-f="${f}" value="${v[f]!==undefined?String(v[f]).replace(".",","):""}" placeholder="0"></label>`).join("")}</div></div>`;}
+      <div class="repcampos${CALC[it.k]?" tres":""}">${it.campos.map(([f,l,t,d])=>`<label${d?' class="comdica"':""}>${d?`<b>${esc(l)}</b><span class="dica">${esc(d)}</span>`:esc(l)}<input inputmode="${t==="rs"?"decimal":"numeric"}" data-f="${f}" value="${v[f]!==undefined?String(v[f]).replace(".",","):""}" placeholder="0"></label>`).join("")}${CALC[it.k]?`<div class="calc" data-calc><span>${CALC[it.k][0]}</span><b>–</b></div>`:""}</div></div>`;}
   h+=`<button class="btn" id="repenviar">${r?"Atualizar":"Enviar"} acompanhamento da ${per==="manha"?"manhã":"tarde"}</button><div class="erro" id="repmsg"></div>`;
   const res=resultado(per,rows);
   if(res){h+=`<div class="sec">Resultado ${per==="manha"?"da manhã (até 13:00)":"do dia (manhã + tarde)"}</div>`+res.map(x=>`<div class="m-sub"><span class="dot ${x.ok===false?"no":x.ok?"ok":""}" ${x.ok===null?'style="background:#9aa3b2"':""}></span><b>${esc(x.nome)}</b>: ${esc(x.txt)}</div>`).join("");
     if(r)h+=`<div class="em">Enviado por ${esc(r.autor_email||"")} · ${horaSP(r.atualizado_em)}</div>`;}
   h+=`</div>`; el.innerHTML=h;
   el.querySelectorAll(".repper").forEach(b=>b.onclick=()=>{repPer=b.dataset.p;renderReport(c);});
+  el.querySelectorAll(".repit").forEach(box=>{if(!CALC[box.dataset.k])return;atualizaCalc(box);box.querySelectorAll("input[data-f]").forEach(i=>i.addEventListener("input",()=>atualizaCalc(box)));});
   el.querySelectorAll(".fatop").forEach(b=>b.onclick=()=>{const box=b.closest(".repit"),it=itens.find(x=>x.k==="faturamento");box.dataset.modo=b.dataset.m;
     box.querySelectorAll(".fatop").forEach(x=>x.setAttribute("aria-pressed",x===b));
     box.querySelector("[data-obj]").textContent=`Objetivo ${per==="manha"?"até 13:00":"do dia"}: ${objetivoTxt("faturamento",alvoFat(it,b.dataset.m),frac)}`;});
