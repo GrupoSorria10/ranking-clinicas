@@ -82,6 +82,7 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 .repit{border-top:1px solid var(--line);padding:10px 0;margin-top:10px}.repcampos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
 .repcampos label{font-size:.85rem;color:var(--mut);display:flex;flex-direction:column;gap:3px}.repcampos label.comdica{grid-column:1/-1;background:var(--accbg);border-radius:10px;padding:10px}.repcampos label.comdica b{color:var(--fg);font-size:.92rem}.repcampos .dica{font-size:.84rem;line-height:1.35}
 .reclit{display:grid;grid-template-columns:1fr;gap:6px 8px;align-items:center;margin-top:8px;padding:10px;border-radius:10px;background:var(--accbg)}.reclit b{font-size:.9rem;display:flex;flex-direction:column}.reclit b small{font-weight:400;color:var(--mut);font-size:.78rem}.reclit select{padding:8px;font-size:.95rem}.reclit input{grid-column:1/-1;padding:9px;font-size:.95rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+.snl{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.88rem;line-height:1.3;padding:6px 0;border-bottom:1px dashed var(--line)}.snb{flex:none;display:flex;gap:6px}.snb button{min-width:58px;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:600 .9rem inherit;cursor:pointer}.snb button[data-v=sim][aria-pressed=true]{background:var(--okbg);border-color:var(--ok);color:var(--ok)}.snb button[data-v=nao][aria-pressed=true]{background:var(--nobg);border-color:var(--no);color:var(--no)}
 .repcampos.lista{grid-template-columns:1fr}.repcampos.lista label{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;color:var(--fg);font-size:.88rem;line-height:1.3;padding:6px 0;border-bottom:1px dashed var(--line)}.repcampos.lista input{flex:none;width:130px}.repcampos.lista .calc{margin-top:6px;flex-direction:row;justify-content:space-between;align-items:center}
 .repcampos.tres{grid-template-columns:1fr 1fr 1fr;align-items:end}.calc{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:44px;padding:6px 10px;border-radius:8px;border:1px dashed var(--line);background:var(--bg);font-size:.85rem;color:var(--mut)}.calc b{font-size:1.1rem;color:var(--fg)}.calc.ok{border:1px solid var(--ok);background:var(--okbg)}.calc.ok b{color:var(--ok)}.calc.no{border:1px solid var(--no);background:var(--nobg)}.calc.no b{color:var(--no)}
 .fatops{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.fatop{display:flex;flex-direction:column;gap:2px;text-align:left;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:400 .85rem/1.3 inherit;cursor:pointer}.fatop b{font-size:.95rem}.fatop small{color:var(--mut)}.fatop[aria-pressed=true]{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);background:var(--okbg)}.fatop .sug{font-size:.7rem;font-weight:800;color:#fff;background:var(--acc);border-radius:6px;padding:1px 6px;align-self:flex-start}.repcampos input{padding:10px;font-size:1rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);width:100%}
@@ -341,11 +342,11 @@ const rs0=v=>"R$ "+Math.round(v||0).toLocaleString("pt-BR");
 const num=v=>{const x=parseFloat(String(v??"").replace(/\./g,"").replace(",","."));return isFinite(x)?x:0;};
 const CAMPOS={
   // Faturamento por estratégia (Willian, 22/12/2026): o parceiro informa quanto faturou em cada uma; o total é a soma.
-  faturamento:[["financeiras","Consultar todas as financeiras e consignado","rs"],
+  faturamento:[["financeiras","Consultar todas as financeiras e consignado","sn"],
     ["gerente_coach","Antes do paciente ir embora, ligar para o gerente ou mandar mensagem no Sorria Coach para propostas atrativas","rs"],
-    ["clinicos","Pedir ajuda aos clínicos e especialistas para melhorias e liquidação","rs"],
+    ["clinicos","Pedir ajuda aos clínicos e especialistas para melhorias e liquidação","sn"],
     ["captacao","Captação","rs"],["acompanhante","Acompanhante","rs"],["lead_quente","Lead quente","rs"],["follow_up","Follow up","rs"],["indicacao","Indicação","rs"],
-    ["devedores","Relatório de devedores e implante","rs"],["padrao_ouro","Padrão ouro de toda a performance","rs"],
+    ["devedores","Relatório de devedores e implante","rs"],["padrao_ouro","Padrão ouro de toda a performance","sn"],
     ["salas","Entrar nas salas e fazer melhorias e liquidação","rs"],["outros","Outros (o que não entrou acima)","rs"]],
   avaliacao:[["feitas","Avaliações feitas","n"],["fechadas","Avaliações fechadas","n"],["valor_fechado","Valor dos planos fechados (R$)","rs"],["valor_pedido","Valor total apresentado nas avaliações (R$)","rs"]],
   // Google por quem colheu a avaliação 5★ (Willian, 22/12/2026); o total é a soma.
@@ -396,7 +397,7 @@ function situacoesHTML(n,sv,lista){lista=lista||[];const op=[["","Situação…"
 const CALC={contratacao:["Contratação",g=>g("feitas")?[g("fechadas")/g("feitas")*100,0.65*100,x=>fmt(x)+"%"]:null],
   ticket:["Ticket",g=>g("fechadas")?[g("valor_fechado")/g("fechadas"),1621,rs0]:null],
   pedida:["Pedida",g=>g("feitas")?[g("valor_pedido")/g("feitas"),4500,rs0]:null],
-  faturamento:["Total faturado",(g,a,box)=>{const t=CAMPOS.faturamento.reduce((s,x)=>s+g(x[0]),0),m=box.dataset.modo,e=m?(m==="dissolver"?a.dia:a.hoje)*a.frac:null;return [t,e,rs0];}],
+  faturamento:["Total faturado",(g,a,box)=>{const t=CAMPOS.faturamento.filter(x=>x[2]!=="sn").reduce((s,x)=>s+g(x[0]),0),m=box.dataset.modo,e=m?(m==="dissolver"?a.dia:a.hoje)*a.frac:null;return [t,e,rs0];}],
   google:["Total de avaliações 5★",(g,a)=>[CAMPOS.google.reduce((s,x)=>s+g(x[0]),0),(a.n||0)*(a.frac||1),fmt]],
   pagantes:["Por atendimento",(g,a)=>g("atendimentos")?[g("recebido")/g("atendimentos"),(a&&a.rs_at)||300,rs0]:null]};
 function atualizaCalc(box){const k=box.dataset.k,c=CALC[k],el=box.querySelector("[data-calc]");if(!c||!el)return;
@@ -405,7 +406,7 @@ function atualizaCalc(box){const k=box.dataset.k,c=CALC[k],el=box.querySelector(
 // (google: verde quando o total de 5★ do período chega ao objetivo do período)
 // Campos do item. Com quadro calculado (CALC): os 2 primeiros campos + o quadro numa linha de 3; os campos a mais embaixo, em 2 colunas.
 function camposHTML(it,v){
-  const lab=([f,l,t,d])=>`<label${d?' class="comdica"':""}>${d?`<b>${esc(l)}</b><span class="dica">${esc(d)}</span>`:esc(l)}<input inputmode="${t==="rs"?"decimal":"numeric"}" data-f="${f}" value="${v[f]!==undefined?String(v[f]).replace(".",","):""}" placeholder="0"></label>`;
+  const lab=([f,l,t,d])=>t==="sn"?`<div class="snl"><span>${esc(l)}</span><span class="snb" data-sn="${f}"${v[f]?` data-v="${v[f]}"`:""}><button type="button" data-v="sim" aria-pressed="${v[f]==="sim"}">Sim</button><button type="button" data-v="nao" aria-pressed="${v[f]==="nao"}">Não</button></span></div>`:`<label${d?' class="comdica"':""}>${d?`<b>${esc(l)}</b><span class="dica">${esc(d)}</span>`:esc(l)}<input inputmode="${t==="rs"?"decimal":"numeric"}" data-f="${f}" value="${v[f]!==undefined?String(v[f]).replace(".",","):""}" placeholder="0"></label>`;
   const calc=CALC[it.k]?`<div class="calc" data-calc><span>${CALC[it.k][0]}</span><b>–</b></div>`:"";
   if(it.k==="faturamento")return `<div class="repcampos lista">${it.campos.map(lab).join("")}${calc}</div>`;
   if(it.k==="google")return `<div class="repcampos tres">${it.campos.map(lab).join("")}</div><div class="repcampos lista">${calc}</div>`;
@@ -430,7 +431,7 @@ function objetivoTxt(k,alvo,frac){
   return "contratação 65% · ticket R$ 1.621 · pedida R$ 4.500";}
 function avaliar(k,alvo,v,frac,partes){const g=x=>+(v[x]||0);
   switch(k){
-    case "faturamento": {const t=g("valor")+CAMPOS.faturamento.reduce((a,x)=>a+g(x[0]),0); if(!alvo.rs)return {ok:null,txt:`${rs0(t)} faturados`}; const e=alvo.rs*frac;return {ok:t>=e-0.5,txt:`${rs0(t)} de ${rs0(e)}`};}
+    case "faturamento": {const t=g("valor")+CAMPOS.faturamento.filter(x=>x[2]!=="sn").reduce((a,x)=>a+g(x[0]),0); if(!alvo.rs)return {ok:null,txt:`${rs0(t)} faturados`}; const e=alvo.rs*frac;return {ok:t>=e-0.5,txt:`${rs0(t)} de ${rs0(e)}`};}
     case "google": {const t=g("n")+CAMPOS.google.reduce((a,x)=>a+g(x[0]),0),e=alvo.n*frac;return {ok:t>=e-1e-9,txt:`${fmt(t)} de ${fmt(e)} avaliação(ões) 5★`};}
     case "crescimento": {const t=CAMPOS.crescimento.filter(x=>x[4]!=="nao_soma").reduce((a,x)=>a+g(x[0]),0),e=alvo.n*frac;return {ok:t>=e-1e-9,txt:`${fmt(t)} de ${fmt(e)} primeira(s) avaliação(ões)`};}
     case "pagantes": {const a=g("atendimentos");if(!a)return {ok:null,txt:"sem atendimentos informados"};const m=g("recebido")/a;return {ok:m>=alvo.rs_at-0.5,txt:`${rs0(m)} por atendimento (objetivo ${rs0(alvo.rs_at)})`};}
@@ -491,6 +492,7 @@ async function renderReport(c){
     if(r)h+=`<div class="em">Enviado por ${esc(r.autor_email||"")} · ${horaSP(r.atualizado_em)}</div>`;}
   h+=`</div>`; el.innerHTML=h;
   el.querySelectorAll(".repper").forEach(b=>b.onclick=()=>{repPer=b.dataset.p;renderReport(c);});
+  el.querySelectorAll(".snb button").forEach(b=>b.onclick=()=>{const g=b.parentElement;g.dataset.v=b.dataset.v;g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));});
   el.querySelectorAll(".repit").forEach(box=>{if(!CALC[box.dataset.k])return;atualizaCalc(box);box.querySelectorAll("input[data-f]").forEach(i=>i.addEventListener("input",()=>atualizaCalc(box)));});
   el.querySelectorAll(".fatop").forEach(b=>b.onclick=()=>{const box=b.closest(".repit"),it=itens.find(x=>x.k==="faturamento");box.dataset.modo=b.dataset.m;
     box.querySelectorAll(".fatop").forEach(x=>x.setAttribute("aria-pressed",x===b));
@@ -501,6 +503,8 @@ async function renderReport(c){
     if(fi&&fi.fat&&!fb.dataset.modo){m.textContent="No faturamento, escolha antes: virar hoje ou dissolver nos dias restantes.";b.disabled=false;fb.scrollIntoView({block:"center"});return;}
     for(const it of itens){const box=el.querySelector(`.repit[data-k="${it.k}"]`), o={nome:it.nome,alvo:it.alvo}; if(it.partes)o.partes=it.partes;
       if(it.fat){o.modo=box.dataset.modo;o.alvo=alvoFat(it,o.modo);}
+      const sn=[...box.querySelectorAll("[data-sn]")]; sn.forEach(g=>o[g.dataset.sn]=g.dataset.v||null);
+      if(sn.some(g=>!g.dataset.v)){m.textContent=`Em ${it.nome}, responda Sim ou Não em cada pergunta.`;b.disabled=false;box.scrollIntoView({block:"center"});return;}
       if(it.k==="reclamacoes"&&box.querySelector("[data-s]")){o.situacoes=[...box.querySelectorAll("[data-s]")].map(x=>{const pr=x.closest(".reclit").dataset.p,y={s:x.value,obs:(box.querySelector(`[data-o="${x.dataset.s}"]`)||{}).value||""};if(pr)y.protocolo=pr;return y;});
         if(o.situacoes.some(x=>!x.s)){m.textContent="Em Reclamações, escolha a situação de cada paciente que reclamou.";b.disabled=false;box.scrollIntoView({block:"center"});return;}}
       box.querySelectorAll("input[data-f]").forEach(i=>o[i.dataset.f]=num(i.value)); out[it.k]=o;}
