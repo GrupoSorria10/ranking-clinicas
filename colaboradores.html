@@ -40,6 +40,13 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 -apple-system,
 .sl .vl{display:flex;justify-content:space-between;font-size:.92rem;gap:8px}
 .sl .vl b{color:var(--acc)}
 .okl{font-size:.92rem;padding:8px 0;border-top:1px solid var(--line)}
+.ops{display:grid;gap:8px;margin-top:12px}
+.op{display:flex;flex-direction:column;gap:3px;text-align:left;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);font:400 .9rem/1.35 inherit;cursor:pointer}
+.op b{font-size:.98rem}.op span{color:var(--mut)}.op span b{color:var(--fg);font-size:inherit}
+.op[aria-pressed=true]{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);background:var(--okbg)}
+.rec{font-style:normal;display:inline-block;font-size:.72rem;font-weight:800;color:#fff!important;background:var(--acc);border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:middle}
+.alerta{margin-top:8px;font-size:.88rem;background:var(--ourobg);border-radius:10px;padding:8px 10px}
+.op0{margin-top:8px;background:none;border:0;color:var(--mut);text-decoration:underline;font:.85rem inherit;cursor:pointer;padding:0}
 .btnz{margin-top:12px;width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:600 .95rem inherit;cursor:pointer}
 .tab{padding:10px 6px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:600 .92rem inherit;cursor:pointer;line-height:1.2}
 .tab[aria-selected=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);color:var(--acc)}
@@ -269,8 +276,19 @@ function itensSim(c) {
       it.push({k: pt.nome.toLowerCase(), ic, t, ds: `${d} Chegando ao padrão, a clínica ganha ${pt.max} pontos.`,
         max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No padrão! ✅' : `${v}% do caminho`, dia: false, old: 0, pts: v => v >= 100 ? pt.max : 0}); });
   }
-  const fa = I.faturamento;
-  if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Voltando ao ritmo, a clínica ganha ' + fa.max + ' pontos.',
+  // Faturamento em R$ (Willian, 22/12/2026): virar hoje ou dissolver a diferença nos dias que faltam.
+  const fa = I.faturamento, sf = S.fat;
+  if (fa && !fa.ok && sf) {
+    const xv = v => sf.media ? (v / sf.media).toFixed(1).replace('.', ',') + ' vez(es) a média do dia' : '';
+    const alto = sf.media && sf.hoje > 2 * sf.media;
+    it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: `Voltando ao ritmo, a clínica ganha ${fa.max} pontos. Escolha como a equipe vai fazer:`,
+      opcoes: [
+        ['🚀 Virar hoje', `Faturar <b>${rs(sf.hoje)}</b> hoje (${xv(sf.hoje)}). Os ${fa.max} pontos entram já no ranking de amanhã; depois, manter a média.`],
+        ['📆 Dissolver nos dias que faltam', `Faturar <b>${rs(sf.dia)} por dia</b> nos ${R} dia(s) que faltam (${xv(sf.dia)}). A clínica volta ao ritmo aos poucos e os ${fa.max} pontos entram no fechamento do mês.`]],
+      rec: alto ? 1 : 0, alerta: alto ? `Virar hoje pede ${xv(sf.hoje)}: um movimento muito grande. Dissolvendo, fica ${rs(sf.dia)} por dia.` : '',
+      max: 1, step: 1, ini: 0, un: v => v === 1 ? 'Plano: virar hoje ✅' : v === 2 ? 'Plano: dissolver nos dias que faltam ✅' : 'Escolha uma opção acima', dia: false,
+      pts: v => v > 0 ? fa.max : 0});
+  } else if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Voltando ao ritmo, a clínica ganha ' + fa.max + ' pontos.',
     max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No ritmo! ✅' : `${v}% do caminho`, dia: false, old: fa.pts, pts: v => v >= 100 ? fa.max : 0});
   const pg = I.pagantes;
   if (pg && !pg.ok) it.push({k: 'pag', ic: '💳', t: 'Pagamento registrado em todo atendimento', ds: 'Nenhum paciente sai sem o pagamento registrado. Chegando ao padrão, a clínica ganha ' + pg.max + ' pontos.',
@@ -304,7 +322,8 @@ function simulador() {
   it.forEach((i, n) => {
     h += `<div class="sl" id="sl${n}"><div class="tt"><b>${i.ic} ${i.t}</b><span class="ganho" id="sg${n}">+0</span></div>
       <div class="ds">${i.ds}</div>
-      <input type="range" min="0" max="${i.max}" step="${i.step}" value="${i.ini}" oninput="mexe(${n},this.value)" aria-label="${esc(i.t)}">
+      ${i.opcoes ? `<div class="ops">${i.opcoes.map((o, k) => `<button class="op" data-v="${k + 1}" aria-pressed="false" onclick="mexe(${n},${k + 1})"><div><b>${o[0]}</b>${k === i.rec ? ' <i class="rec">sugerido</i>' : ''}</div><span>${o[1]}</span></button>`).join('')}</div>${i.alerta ? `<div class="alerta">⚠️ ${i.alerta}</div>` : ''}<button class="op0" onclick="mexe(${n},0)">Limpar escolha</button>`
+        : `<input type="range" min="0" max="${i.max}" step="${i.step}" value="${i.ini}" oninput="mexe(${n},this.value)" aria-label="${esc(i.t)}">`}
       <div class="vl"><span id="sv${n}"></span><span id="sd${n}"></span></div></div>`;
   });
   if (!it.length) h += `<div class="card"><div class="aviso">Tudo o que dá para simular já está no padrão. O desafio agora é manter!</div></div>`;
@@ -320,6 +339,7 @@ function mexe(n, val, quieto) {
   const S = SIM, i = S.it[n]; val = +val; S.vals[n] = val;
   const R = D.dias_mes - D.dia_trabalhado, ganho = i.pts(val) - i.old;
   $('sv' + n).innerHTML = `<b>${i.un(val)}</b>`;
+  if (i.opcoes) $('sl' + n).querySelectorAll('.op').forEach(b => b.setAttribute('aria-pressed', +b.dataset.v === val));
   $('sd' + n).textContent = i.sub ? i.sub(val) : (i.dia && val > 0 ? `≈ ${Math.ceil(val / R)} por dia` : '');
   $('sg' + n).textContent = (ganho > 0 ? '+' : '') + f1(ganho).replace(',0', '') + ' pts';
   $('sg' + n).classList.toggle('on', ganho > 0);
