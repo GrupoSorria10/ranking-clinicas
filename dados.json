@@ -17,7 +17,7 @@
    "id": "SGA01",
    "nome": "Anápolis 01",
    "gerencia": "Jéssica",
-   "nota": 43.0,
+   "nota": 35.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -76,7 +76,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -119,7 +119,7 @@
      "anterior": 83
     }
    },
-   "posicao": 27
+   "posicao": 29
   },
   {
    "id": "SGA02",
@@ -230,8 +230,8 @@
    "id": "GO030",
    "nome": "Barreiras",
    "gerencia": "Nathan",
-   "nota": 64.5,
-   "atencao": false,
+   "nota": 50.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -294,7 +294,7 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 14.5,
+     "pts": 0,
      "ok": false,
      "status": "+10% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
@@ -332,7 +332,7 @@
      "anterior": 93
     }
    },
-   "posicao": 15
+   "posicao": 21
   },
   {
    "id": "PB002",
@@ -440,13 +440,13 @@
      "anterior": 108
     }
    },
-   "posicao": 18
+   "posicao": 16
   },
   {
    "id": "GO022",
    "nome": "Canaã",
    "gerencia": "Felipe",
-   "nota": 11.0,
+   "nota": 3.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -508,7 +508,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -668,7 +668,7 @@
      "anterior": 33
     }
    },
-   "posicao": 47
+   "posicao": 45
   },
   {
    "id": "GO028",
@@ -782,7 +782,7 @@
      "anterior": 29
     }
    },
-   "posicao": 34
+   "posicao": 32
   },
   {
    "id": "GO024",
@@ -893,7 +893,7 @@
      "anterior": 79
     }
    },
-   "posicao": 40
+   "posicao": 35
   },
   {
    "id": "GO010",
@@ -1004,13 +1004,13 @@
      "anterior": 71
     }
    },
-   "posicao": 38
+   "posicao": 33
   },
   {
    "id": "GO009",
    "nome": "Garavelo",
    "gerencia": "Jéssica",
-   "nota": 11.0,
+   "nota": 3.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1072,7 +1072,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -1226,7 +1226,7 @@
      "anterior": 56
     }
    },
-   "posicao": 24
+   "posicao": 22
   },
   {
    "id": "GO018",
@@ -1337,13 +1337,13 @@
      "anterior": 75
     }
    },
-   "posicao": 42
+   "posicao": 37
   },
   {
    "id": "GO006",
    "nome": "Goiânia 01",
    "gerencia": "Murilo",
-   "nota": 26.0,
+   "nota": 18.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1405,7 +1405,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -1448,7 +1448,7 @@
      "anterior": 88
     }
    },
-   "posicao": 37
+   "posicao": 44
   },
   {
    "id": "GO007",
@@ -1559,13 +1559,13 @@
      "anterior": 94
     }
    },
-   "posicao": 39
+   "posicao": 34
   },
   {
    "id": "SGG03",
    "nome": "Goiânia 03",
    "gerencia": "Paulo",
-   "nota": 84.0,
+   "nota": 80.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -1621,7 +1621,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 4,
+     "pts": 0,
      "ok": false,
      "status": "3 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -1661,13 +1661,13 @@
      "anterior": 143
     }
    },
-   "posicao": 3
+   "posicao": 4
   },
   {
    "id": "GO016",
    "nome": "Independência",
    "gerencia": "Paulo",
-   "nota": 54.6,
+   "nota": 43.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1734,7 +1734,7 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 11.6,
+     "pts": 0,
      "ok": false,
      "status": "+8% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
@@ -1772,7 +1772,7 @@
      "anterior": 116
     }
    },
-   "posicao": 19
+   "posicao": 26
   },
   {
    "id": "SGI01",
@@ -1886,7 +1886,7 @@
      "anterior": 60
     }
    },
-   "posicao": 33
+   "posicao": 31
   },
   {
    "id": "GO014",
@@ -2000,7 +2000,7 @@
      "anterior": 68
     }
    },
-   "posicao": 45
+   "posicao": 43
   },
   {
    "id": "MT002",
@@ -2114,7 +2114,7 @@
      "anterior": 34
     }
    },
-   "posicao": 49
+   "posicao": 48
   },
   {
    "id": "GO020",
@@ -2225,7 +2225,7 @@
      "anterior": 88
     }
    },
-   "posicao": 22
+   "posicao": 20
   },
   {
    "id": "GO011",
@@ -2333,14 +2333,14 @@
      "anterior": 87
     }
    },
-   "posicao": 16
+   "posicao": 14
   },
   {
    "id": "PB001",
    "nome": "João Pessoa",
    "gerencia": "Luiz",
-   "nota": 66.0,
-   "atencao": false,
+   "nota": 58.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -2395,7 +2395,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2438,13 +2438,13 @@
      "anterior": 116
     }
    },
-   "posicao": 13
+   "posicao": 17
   },
   {
    "id": "SGL01",
    "nome": "Luziânia",
    "gerencia": "Mattheus",
-   "nota": 49.0,
+   "nota": 43.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2503,7 +2503,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 6,
+     "pts": 0,
      "ok": false,
      "status": "2 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2555,7 +2555,7 @@
    "id": "GO003",
    "nome": "Madre Germana",
    "gerencia": "Jéssica",
-   "nota": 23.0,
+   "nota": 15.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2617,7 +2617,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2660,7 +2660,7 @@
      "anterior": 42
     }
    },
-   "posicao": 41
+   "posicao": 46
   },
   {
    "id": "GO015",
@@ -2771,7 +2771,7 @@
      "anterior": 70
     }
    },
-   "posicao": 31
+   "posicao": 30
   },
   {
    "id": "SGM01",
@@ -2885,13 +2885,13 @@
      "anterior": 92
     }
    },
-   "posicao": 44
+   "posicao": 41
   },
   {
    "id": "GO021",
    "nome": "Morrinhos",
    "gerencia": "Alex",
-   "nota": 18.0,
+   "nota": 10.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2953,7 +2953,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -2999,7 +2999,7 @@
      "anterior": 51
     }
    },
-   "posicao": 46
+   "posicao": 50
   },
   {
    "id": "GO012",
@@ -3110,7 +3110,7 @@
      "anterior": 90
     }
    },
-   "posicao": 25
+   "posicao": 24
   },
   {
    "id": "DF003",
@@ -3218,7 +3218,7 @@
      "anterior": 86
     }
    },
-   "posicao": 14
+   "posicao": 13
   },
   {
    "id": "GO036",
@@ -3508,7 +3508,7 @@
      "anterior": 94
     }
    },
-   "posicao": 20
+   "posicao": 18
   },
   {
    "id": "DF001",
@@ -3616,7 +3616,7 @@
      "anterior": 101
     }
    },
-   "posicao": 30
+   "posicao": 28
   },
   {
    "id": "GO023",
@@ -4147,7 +4147,7 @@
    "id": "GO017",
    "nome": "Quirinópolis",
    "gerencia": "Alex",
-   "nota": 31.0,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4206,7 +4206,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -4252,7 +4252,7 @@
      "anterior": 47
     }
    },
-   "posicao": 32
+   "posicao": 38
   },
   {
    "id": "SGRV1",
@@ -4363,7 +4363,7 @@
      "anterior": 67
     }
    },
-   "posicao": 28
+   "posicao": 27
   },
   {
    "id": "MT001",
@@ -4477,7 +4477,7 @@
      "anterior": 97
     }
    },
-   "posicao": 50
+   "posicao": 49
   },
   {
    "id": "GO004",
@@ -4588,7 +4588,7 @@
      "anterior": 83
     }
    },
-   "posicao": 26
+   "posicao": 25
   },
   {
    "id": "PE004",
@@ -4696,13 +4696,13 @@
      "anterior": 80
     }
    },
-   "posicao": 21
+   "posicao": 19
   },
   {
    "id": "GO001",
    "nome": "Santo Antônio",
    "gerencia": "Nathan",
-   "nota": 28.2,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4769,7 +4769,7 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 5.2,
+     "pts": 0,
      "ok": false,
      "status": "+3% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia.",
@@ -4807,13 +4807,13 @@
      "anterior": 58
     }
    },
-   "posicao": 35
+   "posicao": 39
   },
   {
    "id": "GO031",
    "nome": "Santo Hilário",
    "gerencia": "Felipe",
-   "nota": 28.0,
+   "nota": 20.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4875,7 +4875,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -4921,7 +4921,7 @@
      "anterior": 59
     }
    },
-   "posicao": 36
+   "posicao": 42
   },
   {
    "id": "GSC01",
@@ -5029,13 +5029,13 @@
      "anterior": 100
     }
    },
-   "posicao": 17
+   "posicao": 15
   },
   {
    "id": "GO013",
    "nome": "Studio OralGold",
    "gerencia": "Jéssica",
-   "nota": 35.5,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5102,7 +5102,7 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 12.5,
+     "pts": 0,
      "ok": false,
      "status": "+8% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
@@ -5140,13 +5140,13 @@
      "anterior": 36
     }
    },
-   "posicao": 29
+   "posicao": 36
   },
   {
    "id": "DF002",
    "nome": "Taguatinga",
    "gerencia": "Nathan",
-   "nota": 8.0,
+   "nota": 0.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5208,7 +5208,7 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 0,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
      "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
@@ -5368,7 +5368,7 @@
      "anterior": 80
     }
    },
-   "posicao": 43
+   "posicao": 40
   },
   {
    "id": "GO008",
@@ -5473,7 +5473,7 @@
      "anterior": 130
     }
    },
-   "posicao": 4
+   "posicao": 3
   },
   {
    "id": "GO019",
@@ -5587,7 +5587,7 @@
      "anterior": 35
     }
    },
-   "posicao": 48
+   "posicao": 47
   },
   {
    "id": "GO027",
@@ -5806,8 +5806,8 @@
    "notas": {
     "GO023": 90.0,
     "GO034": 88.9,
-    "SGG03": 84.0,
     "GO008": 80.0,
+    "SGG03": 80.0,
     "GO005": 78.0,
     "GO036": 77.8,
     "GO026": 75.0,
@@ -5816,53 +5816,53 @@
     "GO002": 75.0,
     "GO027": 73.0,
     "RO001": 68.0,
-    "PB001": 66.0,
     "DF003": 65.0,
-    "GO030": 64.5,
     "GO011": 63.0,
     "GSC01": 62.0,
     "PB002": 60.0,
-    "GO016": 54.6,
+    "PB001": 58.0,
     "GO029": 53.0,
     "PE004": 53.0,
     "GO020": 50.0,
-    "SGL01": 49.0,
+    "GO030": 50.0,
     "PE002": 45.0,
+    "SGL01": 43.0,
     "GO012": 43.0,
     "GO004": 43.0,
-    "SGA01": 43.0,
+    "GO016": 43.0,
     "SGRV1": 40.0,
-    "GO013": 35.5,
     "DF001": 35.0,
+    "SGA01": 35.0,
     "GO015": 35.0,
-    "GO017": 31.0,
     "SGI01": 30.0,
     "GO028": 30.0,
-    "GO001": 28.2,
-    "GO031": 28.0,
-    "GO006": 26.0,
     "GO010": 25.0,
     "GO007": 25.0,
     "GO024": 23.0,
-    "GO003": 23.0,
+    "GO013": 23.0,
     "GO018": 23.0,
+    "GO017": 23.0,
+    "GO001": 23.0,
     "SGT01": 20.0,
     "SGM01": 20.0,
+    "GO031": 20.0,
     "GO014": 20.0,
-    "GO021": 18.0,
+    "GO006": 18.0,
     "GO025": 17.0,
+    "GO003": 15.0,
     "GO019": 13.0,
     "MT002": 13.0,
     "MT001": 13.0,
-    "GO009": 11.0,
-    "GO022": 11.0,
-    "DF002": 8.0
+    "GO021": 10.0,
+    "GO009": 3.0,
+    "GO022": 3.0,
+    "DF002": 0.0
    },
    "nomes": {
     "GO023": "Parque Anhanguera",
     "GO034": "Palmeiras de Goiás",
-    "SGG03": "Goiânia 03",
     "GO008": "Vila Brasília",
+    "SGG03": "Goiânia 03",
     "GO005": "Planaltina",
     "GO036": "Núcleo Band. II",
     "GO026": "Plano Piloto",
@@ -5871,44 +5871,44 @@
     "GO002": "Águas Lindas",
     "GO027": "Vila Nova",
     "RO001": "Porto Velho",
-    "PB001": "João Pessoa",
     "DF003": "Núcleo Band.",
-    "GO030": "Barreiras",
     "GO011": "Jataí",
     "GSC01": "Sen. Canedo",
     "PB002": "Campina Grande",
-    "GO016": "Independência",
+    "PB001": "João Pessoa",
     "GO029": "Paracatu",
     "PE004": "Santo Antão",
     "GO020": "Jardim Ingá",
-    "SGL01": "Luziânia",
+    "GO030": "Barreiras",
     "PE002": "Goiana",
+    "SGL01": "Luziânia",
     "GO012": "Novo Gama",
     "GO004": "Santa Rita",
-    "SGA01": "Anápolis 01",
+    "GO016": "Independência",
     "SGRV1": "Rio Verde 03",
-    "GO013": "Studio OralGold",
     "DF001": "Paranoá",
+    "SGA01": "Anápolis 01",
     "GO015": "Mangalô",
-    "GO017": "Quirinópolis",
     "SGI01": "Inhumas",
     "GO028": "Catalão",
-    "GO001": "Santo Antônio",
-    "GO031": "Santo Hilário",
-    "GO006": "Goiânia 01",
     "GO010": "Formosa",
     "GO007": "Goiânia 02",
     "GO024": "Ceilândia",
-    "GO003": "Madre Germana",
+    "GO013": "Studio OralGold",
     "GO018": "Goianira",
+    "GO017": "Quirinópolis",
+    "GO001": "Santo Antônio",
     "SGT01": "Trindade",
     "SGM01": "Maysa",
+    "GO031": "Santo Hilário",
     "GO014": "Itumbiara",
-    "GO021": "Morrinhos",
+    "GO006": "Goiânia 01",
     "GO025": "Castelo Branco",
+    "GO003": "Madre Germana",
     "GO019": "Vila Concórdia",
     "MT002": "Jaciara",
     "MT001": "Rondonópolis",
+    "GO021": "Morrinhos",
     "GO009": "Garavelo",
     "GO022": "Canaã",
     "DF002": "Taguatinga"
