@@ -292,6 +292,9 @@ function itensSim(c) {
     const xv = v => sf.media ? (v / sf.media).toFixed(1).replace('.', ',') + ' vez(es) a média do dia' : '';
     const alto = sf.media && sf.hoje > 2 * sf.media;
     it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: `Voltando ao ritmo, a clínica ganha ${fa.max} pontos. Escolha como a equipe vai fazer:`,
+      dicas: [['Consultar todas as financeiras e consignado'], ['Antes do paciente ir embora, ligar para o gerente ou mandar mensagem no Sorria Coach para propostas atrativas'],
+        ['Pedir ajuda aos clínicos e especialistas para melhorias e liquidação'], ['Captação, acompanhante, lead quente, follow up e indicação'],
+        ['Relatório de devedores e implante'], ['Padrão ouro de toda a performance'], ['Entrar nas salas e fazer melhorias e liquidação']],
       opcoes: [
         ['🚀 Virar hoje', `Faturar <b>${rs(sf.hoje)}</b> hoje (${xv(sf.hoje)}). Os ${fa.max} pontos entram já no ranking de amanhã; depois, manter a média.`],
         ['📆 Dissolver nos dias que faltam', `Faturar <b>${rs(sf.dia)} por dia</b> nos ${R} dia(s) que faltam (${xv(sf.dia)}). A clínica volta ao ritmo aos poucos e os ${fa.max} pontos entram no fechamento do mês.`]],
@@ -331,7 +334,7 @@ function simulador() {
     <div class="mut" style="margin-top:10px">Faltam <b>${R} dia(s) trabalhado(s)</b> em ${nomeMes(D.data.slice(0, 7))}. Mostre o que a equipe vai fazer até o fim do mês e veja até onde a clínica chega.</div>`;
   it.forEach((i, n) => {
     h += `<div class="sl" id="sl${n}"><div class="tt"><b>${i.ic} ${i.t}</b><span class="ganho" id="sg${n}">+0</span></div>
-      <div class="ds">${i.ds}</div>${i.dicas ? `<ul class="dicas">${i.dicas.map(d => `<li><b>${d[0]}:</b> ${d[1]}</li>`).join('')}</ul>` : ''}
+      <div class="ds">${i.ds}</div>${i.dicas ? `<ul class="dicas">${i.dicas.map(d => d[1] ? `<li><b>${d[0]}:</b> ${d[1]}</li>` : `<li>${d[0]}</li>`).join('')}</ul>` : ''}
       ${i.opcoes ? `<div class="ops">${i.opcoes.map((o, k) => `<button class="op" data-v="${k + 1}" aria-pressed="false" onclick="mexe(${n},${k + 1})"><div><b>${o[0]}</b>${k === i.rec ? ' <i class="rec">sugerido</i>' : ''}</div><span>${o[1]}</span></button>`).join('')}</div>${i.alerta ? `<div class="alerta">⚠️ ${i.alerta}</div>` : ''}<button class="op0" onclick="mexe(${n},0)">Limpar escolha</button>`
         : `<input type="range" min="0" max="${i.max}" step="${i.step}" value="${i.ini}" oninput="mexe(${n},this.value)" aria-label="${esc(i.t)}">`}
       <div class="vl"><span id="sv${n}"></span><span id="sd${n}"></span></div></div>`;
