@@ -4,6 +4,12 @@
  "mes": "dezembro",
  "dia_trabalhado": 18,
  "dias_mes": 24,
+ "obj": {
+  "contr": 65,
+  "ticket": 1621,
+  "pedida": 4500,
+  "pag": 300
+ },
  "total_clinicas": 53,
  "reclamacoes_disponivel": true,
  "clinicas": [
@@ -100,6 +106,19 @@
     "nome": "Faturamento",
     "texto": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 56,
+     "contr": 44.6
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 56,
+     "anterior": 83
+    }
+   },
    "posicao": 29
   },
   {
@@ -191,6 +210,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia."
+   },
+   "sim": {
+    "aval": {
+     "n": 45,
+     "contr": 62.2
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 45,
+     "anterior": 46
+    }
    },
    "posicao": 7
   },
@@ -287,6 +319,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
    },
+   "sim": {
+    "aval": {
+     "n": 102,
+     "contr": 64.7
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 102,
+     "anterior": 93
+    }
+   },
    "posicao": 13
   },
   {
@@ -381,6 +426,19 @@
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
     "texto": "Hoje: cada atendimento precisa render R$ 327 (sem atendimento sem pagamento)."
+   },
+   "sim": {
+    "aval": {
+     "n": 100,
+     "contr": 66.0
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 100,
+     "anterior": 108
+    }
    },
    "posicao": 18
   },
@@ -483,6 +541,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%)."
    },
+   "sim": {
+    "aval": {
+     "n": 86,
+     "contr": 53.5
+    },
+    "google": {
+     "falta": 7
+    },
+    "cre": {
+     "atual": 86,
+     "anterior": 87
+    }
+   },
    "posicao": 52
   },
   {
@@ -583,6 +654,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%)."
+   },
+   "sim": {
+    "aval": {
+     "n": 30,
+     "contr": 40.0
+    },
+    "google": {
+     "falta": 17
+    },
+    "cre": {
+     "atual": 30,
+     "anterior": 33
+    }
    },
    "posicao": 47
   },
@@ -685,6 +769,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia."
    },
+   "sim": {
+    "aval": {
+     "n": 28,
+     "contr": 78.6
+    },
+    "google": {
+     "falta": 24
+    },
+    "cre": {
+     "atual": 28,
+     "anterior": 29
+    }
+   },
    "posicao": 41
   },
   {
@@ -783,6 +880,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 57,
+     "contr": 57.9
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 57,
+     "anterior": 79
+    }
+   },
    "posicao": 38
   },
   {
@@ -880,6 +990,19 @@
     "indicador": "faturamento",
     "nome": "Faturamento",
     "texto": "Faturar hoje 2,4 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "sim": {
+    "aval": {
+     "n": 80,
+     "contr": 47.5
+    },
+    "google": {
+     "falta": 1
+    },
+    "cre": {
+     "atual": 80,
+     "anterior": 71
+    }
    },
    "posicao": 36
   },
@@ -982,6 +1105,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 162,
+     "contr": 51.2
+    },
+    "google": {
+     "falta": 106
+    },
+    "cre": {
+     "atual": 162,
+     "anterior": 191
+    }
+   },
    "posicao": 50
   },
   {
@@ -1076,6 +1212,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia."
+   },
+   "sim": {
+    "aval": {
+     "n": 56,
+     "contr": 73.2
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 56,
+     "anterior": 56
+    }
    },
    "posicao": 28
   },
@@ -1175,6 +1324,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 74,
+     "contr": 45.9
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 74,
+     "anterior": 75
+    }
+   },
    "posicao": 39
   },
   {
@@ -1272,6 +1434,19 @@
     "indicador": "faturamento",
     "nome": "Faturamento",
     "texto": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "sim": {
+    "aval": {
+     "n": 79,
+     "contr": 60.8
+    },
+    "google": {
+     "falta": 74
+    },
+    "cre": {
+     "atual": 79,
+     "anterior": 88
+    }
    },
    "posicao": 33
   },
@@ -1371,6 +1546,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 106,
+     "contr": 53.8
+    },
+    "google": {
+     "falta": 4
+    },
+    "cre": {
+     "atual": 106,
+     "anterior": 94
+    }
+   },
    "posicao": 32
   },
   {
@@ -1459,6 +1647,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 159,
+     "contr": 56.6
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 159,
+     "anterior": 143
+    }
    },
    "posicao": 4
   },
@@ -1557,6 +1758,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
+   },
+   "sim": {
+    "aval": {
+     "n": 125,
+     "contr": 54.4
+    },
+    "google": {
+     "falta": 4
+    },
+    "cre": {
+     "atual": 125,
+     "anterior": 116
+    }
    },
    "posicao": 20
   },
@@ -1659,6 +1873,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 44,
+     "contr": 72.7
+    },
+    "google": {
+     "falta": 86
+    },
+    "cre": {
+     "atual": 44,
+     "anterior": 60
+    }
+   },
    "posicao": 40
   },
   {
@@ -1759,6 +1986,19 @@
     "indicador": "faturamento",
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+   },
+   "sim": {
+    "aval": {
+     "n": 53,
+     "contr": 54.7
+    },
+    "google": {
+     "falta": 32
+    },
+    "cre": {
+     "atual": 53,
+     "anterior": 68
+    }
    },
    "posicao": 43
   },
@@ -1861,6 +2101,19 @@
     "nome": "Avaliação do Google",
     "texto": "Hoje: 2 avaliação(ões) 5★ no Google."
    },
+   "sim": {
+    "aval": {
+     "n": 31,
+     "contr": 41.9
+    },
+    "google": {
+     "falta": 2
+    },
+    "cre": {
+     "atual": 31,
+     "anterior": 34
+    }
+   },
    "posicao": 49
   },
   {
@@ -1959,6 +2212,19 @@
     "nome": "Pagamento por atendimento",
     "texto": "Hoje: cada atendimento precisa render R$ 365 (sem atendimento sem pagamento)."
    },
+   "sim": {
+    "aval": {
+     "n": 61,
+     "contr": 60.7
+    },
+    "google": {
+     "falta": 38
+    },
+    "cre": {
+     "atual": 61,
+     "anterior": 88
+    }
+   },
    "posicao": 22
   },
   {
@@ -2054,6 +2320,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
    },
+   "sim": {
+    "aval": {
+     "n": 72,
+     "contr": 79.2
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 72,
+     "anterior": 87
+    }
+   },
    "posicao": 17
   },
   {
@@ -2145,6 +2424,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 113,
+     "contr": 64.6
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 113,
+     "anterior": 116
+    }
    },
    "posicao": 11
   },
@@ -2244,6 +2536,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
    },
+   "sim": {
+    "aval": {
+     "n": 54,
+     "contr": 77.8
+    },
+    "google": {
+     "falta": 12
+    },
+    "cre": {
+     "atual": 54,
+     "anterior": 67
+    }
+   },
    "posicao": 27
   },
   {
@@ -2342,6 +2647,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 53,
+     "contr": 58.5
+    },
+    "google": {
+     "falta": 52
+    },
+    "cre": {
+     "atual": 53,
+     "anterior": 42
+    }
+   },
    "posicao": 35
   },
   {
@@ -2439,6 +2757,19 @@
     "indicador": "faturamento",
     "nome": "Faturamento",
     "texto": "Faturar hoje 2,8 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "sim": {
+    "aval": {
+     "n": 63,
+     "contr": 54.0
+    },
+    "google": {
+     "falta": 33
+    },
+    "cre": {
+     "atual": 63,
+     "anterior": 70
+    }
    },
    "posicao": 31
   },
@@ -2541,6 +2872,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 75,
+     "contr": 81.3
+    },
+    "google": {
+     "falta": 7
+    },
+    "cre": {
+     "atual": 75,
+     "anterior": 92
+    }
+   },
    "posicao": 46
   },
   {
@@ -2642,6 +2986,19 @@
     "nome": "Faturamento",
     "texto": "Faturar hoje 1,5 vez(es) a média diária da clínica para voltar ao ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 41,
+     "contr": 61.0
+    },
+    "google": {
+     "falta": 5
+    },
+    "cre": {
+     "atual": 41,
+     "anterior": 51
+    }
+   },
    "posicao": 45
   },
   {
@@ -2740,6 +3097,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 11 para +10%)."
    },
+   "sim": {
+    "aval": {
+     "n": 88,
+     "contr": 58.0
+    },
+    "google": {
+     "falta": 39
+    },
+    "cre": {
+     "atual": 88,
+     "anterior": 90
+    }
+   },
    "posicao": 23
   },
   {
@@ -2835,6 +3205,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
+   "sim": {
+    "aval": {
+     "n": 76,
+     "contr": 61.8
+    },
+    "google": {
+     "falta": 35
+    },
+    "cre": {
+     "atual": 76,
+     "anterior": 86
+    }
+   },
    "posicao": 15
   },
   {
@@ -2916,6 +3299,16 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
+   "sim": {
+    "aval": {
+     "n": 65,
+     "contr": 52.3
+    },
+    "cre": {
+     "atual": 65,
+     "anterior": 53
+    }
+   },
    "posicao": 3
   },
   {
@@ -2996,6 +3389,16 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 104,
+     "contr": 53.8
+    },
+    "cre": {
+     "atual": 104,
+     "anterior": 0
+    }
    },
    "posicao": 2
   },
@@ -3092,6 +3495,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
+   "sim": {
+    "aval": {
+     "n": 79,
+     "contr": 59.5
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 79,
+     "anterior": 94
+    }
+   },
    "posicao": 21
   },
   {
@@ -3187,6 +3603,19 @@
     "nome": "Faturamento",
     "texto": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 113,
+     "contr": 63.7
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 113,
+     "anterior": 101
+    }
+   },
    "posicao": 26
   },
   {
@@ -3275,6 +3704,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 67,
+     "contr": 55.2
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 67,
+     "anterior": 49
+    }
    },
    "posicao": 1
   },
@@ -3367,6 +3809,19 @@
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
     "texto": "Hoje: cada atendimento precisa render R$ 318 (sem atendimento sem pagamento)."
+   },
+   "sim": {
+    "aval": {
+     "n": 49,
+     "contr": 73.5
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 49,
+     "anterior": 30
+    }
    },
    "posicao": 9
   },
@@ -3463,6 +3918,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%)."
    },
+   "sim": {
+    "aval": {
+     "n": 19,
+     "contr": 84.2
+    },
+    "google": {
+     "falta": 115
+    },
+    "cre": {
+     "atual": 19,
+     "anterior": 30
+    }
+   },
    "posicao": 14
   },
   {
@@ -3555,6 +4023,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
+   "sim": {
+    "aval": {
+     "n": 94,
+     "contr": 61.7
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 94,
+     "anterior": 83
+    }
+   },
    "posicao": 10
   },
   {
@@ -3646,6 +4127,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 65,
+     "contr": 61.5
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 65,
+     "anterior": 72
+    }
    },
    "posicao": 8
   },
@@ -3745,6 +4239,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%)."
    },
+   "sim": {
+    "aval": {
+     "n": 45,
+     "contr": 66.7
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 45,
+     "anterior": 47
+    }
+   },
    "posicao": 37
   },
   {
@@ -3842,6 +4349,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 38,
+     "contr": 52.6
+    },
+    "google": {
+     "falta": 112
+    },
+    "cre": {
+     "atual": 38,
+     "anterior": 67
+    }
    },
    "posicao": 25
   },
@@ -3944,6 +4464,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 68,
+     "contr": 42.6
+    },
+    "google": {
+     "falta": 19
+    },
+    "cre": {
+     "atual": 68,
+     "anterior": 97
+    }
+   },
    "posicao": 48
   },
   {
@@ -4042,6 +4575,19 @@
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%)."
    },
+   "sim": {
+    "aval": {
+     "n": 83,
+     "contr": 59.0
+    },
+    "google": {
+     "falta": 6
+    },
+    "cre": {
+     "atual": 83,
+     "anterior": 83
+    }
+   },
    "posicao": 24
   },
   {
@@ -4136,6 +4682,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%)."
+   },
+   "sim": {
+    "aval": {
+     "n": 80,
+     "contr": 63.7
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 80,
+     "anterior": 80
+    }
    },
    "posicao": 19
   },
@@ -4234,6 +4793,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia."
+   },
+   "sim": {
+    "aval": {
+     "n": 60,
+     "contr": 60.0
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 60,
+     "anterior": 58
+    }
    },
    "posicao": 34
   },
@@ -4336,6 +4908,19 @@
     "nome": "Avaliação do Google",
     "texto": "Hoje: pedir avaliação 5★ a todo paciente satisfeito para a nota voltar a 5,0."
    },
+   "sim": {
+    "aval": {
+     "n": 49,
+     "contr": 67.3
+    },
+    "google": {
+     "falta": -12
+    },
+    "cre": {
+     "atual": 49,
+     "anterior": 59
+    }
+   },
    "posicao": 44
   },
   {
@@ -4430,6 +5015,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 122,
+     "contr": 53.3
+    },
+    "google": {
+     "falta": 7
+    },
+    "cre": {
+     "atual": 122,
+     "anterior": 100
+    }
    },
    "posicao": 16
   },
@@ -4528,6 +5126,19 @@
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
     "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
+   },
+   "sim": {
+    "aval": {
+     "n": 39,
+     "contr": 41.0
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 39,
+     "anterior": 36
+    }
    },
    "posicao": 30
   },
@@ -4630,6 +5241,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
+   "sim": {
+    "aval": {
+     "n": 48,
+     "contr": 56.3
+    },
+    "google": {
+     "falta": 61
+    },
+    "cre": {
+     "atual": 48,
+     "anterior": 72
+    }
+   },
    "posicao": 53
   },
   {
@@ -4731,6 +5355,19 @@
     "nome": "Faturamento",
     "texto": "Faturar hoje 1,6 vez(es) a média diária da clínica para voltar ao ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 76,
+     "contr": 55.3
+    },
+    "google": {
+     "falta": 18
+    },
+    "cre": {
+     "atual": 76,
+     "anterior": 80
+    }
+   },
    "posicao": 42
   },
   {
@@ -4822,6 +5459,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 157,
+     "contr": 56.7
+    },
+    "google": {
+     "falta": 78
+    },
+    "cre": {
+     "atual": 157,
+     "anterior": 130
+    }
    },
    "posicao": 6
   },
@@ -4924,6 +5574,19 @@
     "nome": "Faturamento",
     "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
    },
+   "sim": {
+    "aval": {
+     "n": 31,
+     "contr": 54.8
+    },
+    "google": {
+     "falta": 41
+    },
+    "cre": {
+     "atual": 31,
+     "anterior": 35
+    }
+   },
    "posicao": 51
   },
   {
@@ -5016,6 +5679,19 @@
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
+   "sim": {
+    "aval": {
+     "n": 67,
+     "contr": 62.7
+    },
+    "google": {
+     "falta": 11
+    },
+    "cre": {
+     "atual": 67,
+     "anterior": 49
+    }
+   },
    "posicao": 5
   },
   {
@@ -5107,6 +5783,19 @@
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
     "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 97,
+     "contr": 42.3
+    },
+    "google": {
+     "falta": 0
+    },
+    "cre": {
+     "atual": 97,
+     "anterior": 80
+    }
    },
    "posicao": 12
   }
