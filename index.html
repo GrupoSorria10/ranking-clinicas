@@ -357,7 +357,7 @@ const CAMPOS={
   // Performance de avaliação em três itens separados no acompanhamento (Willian, 22/12/2026).
   pedida:[["feitas","Avaliações feitas","n"],["valor_pedido","Valor total apresentado nas avaliações (R$)","rs"]],
   contratacao:[["feitas","Avaliações feitas","n"],["fechadas","Avaliações fechadas","n"]],
-  ticket:[["fechadas","Planos fechados de primeira avaliação","n"],["valor_fechado","Valor dos planos fechados (R$)","rs"]],
+  ticket:[["fechadas","Pacientes fechados","n"],["valor_fechado","Valor recebido de primeira avaliação (R$)","rs"]],
   pagantes:[["atendimentos","Pacientes totais atendidos na clínica","n"],["recebido","Valor do mapa (R$)","rs"]],
   reclamacoes:[["n","Reclamações novas hoje","n"]]};
 const SUBT={crescimento:"Primeiras avaliações conseguidas por canal não convencional:"};
@@ -411,7 +411,7 @@ function objetivoTxt(k,alvo,frac){
   if(k==="reclamacoes")return "nenhuma reclamação nova e a situação de cada paciente que reclamou atualizada";
   if(k==="pedida")return "R$ 4.500 apresentados por avaliação";
   if(k==="contratacao")return "fechar 65% das avaliações";
-  if(k==="ticket")return "R$ 1.621 por plano fechado";
+  if(k==="ticket")return "R$ 1.621 por paciente fechado";
   return "contratação 65% · ticket R$ 1.621 · pedida R$ 4.500";}
 function avaliar(k,alvo,v,frac,partes){const g=x=>+(v[x]||0);
   switch(k){
@@ -424,7 +424,7 @@ function avaliar(k,alvo,v,frac,partes){const g=x=>+(v[x]||0);
       return {ok:g("n")===0&&res===sit.length,txt:t.join(" · ")};}
     case "pedida": {const f=g("feitas");return f?{ok:g("valor_pedido")/f>=4500,txt:`pedida ${rs0(g("valor_pedido")/f)} (padrão R$ 4.500)`}:{ok:null,txt:"sem avaliações"};}
     case "contratacao": {const f=g("feitas");return f?{ok:g("fechadas")/f>=0.65,txt:`contratação ${fmt(g("fechadas")/f*100)}% (padrão 65%)`}:{ok:null,txt:"sem avaliações"};}
-    case "ticket": {const fe=g("fechadas");return fe?{ok:g("valor_fechado")/fe>=1621,txt:`ticket ${rs0(g("valor_fechado")/fe)} (padrão R$ 1.621)`}:{ok:null,txt:"nenhum plano fechado"};}
+    case "ticket": {const fe=g("fechadas");return fe?{ok:g("valor_fechado")/fe>=1621,txt:`ticket ${rs0(g("valor_fechado")/fe)} (padrão R$ 1.621)`}:{ok:null,txt:"nenhum paciente fechado"};}
     case "avaliacao": {const f=g("feitas"),fe=g("fechadas"),R=[];
       for(const p of partes||[]){
         if(p==="Contratação")R.push(f?[fe/f>=0.65,`contratação ${fmt(fe/f*100)}% (padrão 65%)`]:[null,"contratação: sem avaliações"]);
