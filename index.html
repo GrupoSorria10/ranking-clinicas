@@ -81,6 +81,7 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 .repper{display:flex;flex-direction:column;align-items:center;gap:2px}.repper small{font-weight:500;color:var(--mut);font-size:.78rem}.repper.on{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
 .repit{border-top:1px solid var(--line);padding:10px 0;margin-top:10px}.repcampos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
 .repcampos label{font-size:.85rem;color:var(--mut);display:flex;flex-direction:column;gap:3px}.repcampos label.comdica{grid-column:1/-1;background:var(--accbg);border-radius:10px;padding:10px}.repcampos label.comdica b{color:var(--fg);font-size:.92rem}.repcampos .dica{font-size:.84rem;line-height:1.35}
+.reclit{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;margin-top:8px;padding:10px;border-radius:10px;background:var(--accbg)}.reclit b{font-size:.9rem}.reclit select{padding:8px;font-size:.95rem}.reclit input{grid-column:1/-1;padding:9px;font-size:.95rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
 .fatops{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.fatop{display:flex;flex-direction:column;gap:2px;text-align:left;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:400 .85rem/1.3 inherit;cursor:pointer}.fatop b{font-size:.95rem}.fatop small{color:var(--mut)}.fatop[aria-pressed=true]{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok);background:var(--okbg)}.fatop .sug{font-size:.7rem;font-weight:800;color:#fff;background:var(--acc);border-radius:6px;padding:1px 6px;align-self:flex-start}.repcampos input{padding:10px;font-size:1rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);width:100%}
 .rst{font-size:.88rem}.rst.nao{color:var(--warn);font-weight:700}.rst.fora{color:var(--no);font-weight:600}.rst.ok{color:var(--ok)}.rst.esp{color:var(--mut)}
 .lks{margin-top:12px;font-size:.9rem;text-align:center;line-height:1.9}.lks span{color:var(--acc);text-decoration:underline;cursor:pointer}
@@ -345,8 +346,12 @@ const CAMPOS={
     ["faltaram","Disparo de vídeos e áudios para quem faltou à avaliação","n","Peça para o gerente, ou grave você mesmo, um vídeo que gere muita exclusividade para o paciente comparecer à clínica."],
     ["antecipar","Antecipar avaliações dos dias seguintes","n","Dispare um vídeo dizendo, com exclusividade, que o dono está na clínica hoje e faz questão de oferecer o bônus para o paciente."],
     ["acompanhante","Acompanhante","n"],["video","Vídeo no grupo da família","n"],["indicacao","Indicação","n"]],
+  // Performance de avaliação em três itens separados no acompanhamento (Willian, 22/12/2026).
+  pedida:[["feitas","Avaliações feitas","n"],["valor_pedido","Valor total apresentado nas avaliações (R$)","rs"]],
+  contratacao:[["feitas","Avaliações feitas","n"],["fechadas","Avaliações fechadas","n"]],
+  ticket:[["fechadas","Planos fechados","n"],["valor_fechado","Valor dos planos fechados (R$)","rs"]],
   pagantes:[["atendimentos","Pacientes atendidos","n"],["recebido","Valor recebido (R$)","rs"]],
-  reclamacoes:[["n","Reclamações de pacientes","n"]]};
+  reclamacoes:[["n","Reclamações novas hoje","n"]]};
 const SUBT={crescimento:"Primeiras avaliações conseguidas por canal não convencional:"};
 const CAMPOS_PARTE={"Contratação":["feitas","fechadas"],"Ticket":["fechadas","valor_fechado"],"Pedida":["feitas","valor_pedido"]};
 function alvoDe(k,i){
@@ -357,25 +362,36 @@ function alvoDe(k,i){
 // Itens do acompanhamento da clínica = todos os indicadores fora do padrão (pedido do Willian), com o número do dia guardado junto.
 function itensReport(c){const L=[];
   for(const k of ORDEM){const i=c.indicadores[k]; if(!i||i.ok)continue;
-    if(k==="avaliacao"){const partes=(i.partes||[]).filter(p=>!p.ok).map(p=>p.nome); if(!partes.length)continue;
-      const cs=new Set(partes.flatMap(p=>CAMPOS_PARTE[p]||[])); L.push({k,nome:i.nome,alvo:{},partes,campos:CAMPOS.avaliacao.filter(x=>cs.has(x[0]))});}
+    if(k==="avaliacao"){const fora=new Set((i.partes||[]).filter(p=>!p.ok).map(p=>p.nome));
+      for(const [pk,pn] of [["pedida","Pedida"],["contratacao","Contratação"],["ticket","Ticket"]]) if(fora.has(pn))L.push({k:pk,nome:pn,de:i.nome,alvo:{},campos:CAMPOS[pk]});}
+    else if(k==="reclamacoes"){const sr=(c.sim||{}).recl, m=String(i.status||"").match(/(\d+)/), n=sr!=null?sr:(m?+m[1]:0);
+      L.push({k,nome:i.nome,alvo:{},campos:CAMPOS[k],recl:n});}
     else if(k==="faturamento"){const a=alvoDe(k,i),sf=(c.sim||{}).fat;
       // Virar hoje ou dissolver nos dias restantes (Willian, 22/12/2026): o parceiro escolhe clicando.
       L.push({k,nome:i.nome,alvo:a,campos:CAMPOS[k],fat:a.rs&&sf&&sf.dia?{hoje:a.rs,dia:sf.dia,media:sf.media}:null});}
     else L.push({k,nome:i.nome,alvo:alvoDe(k,i),campos:CAMPOS[k]});}
   return L;}
+// Reclamações (Willian, 22/12/2026): quando a clínica tem reclamação no mês, o parceiro informa a situação de cada paciente que reclamou.
+function situacoesHTML(n,sv){const op=[["","Situação…"],["resolvida","✅ Resolvida"],["andamento","🟡 Em andamento"],["sem_retorno","🔴 Paciente sem retorno"]];
+  let h=`<div class="ind-s" style="margin-top:6px">A clínica tem ${n} reclamação(ões) no mês. Como está a situação de cada paciente?</div>`;
+  for(let i=0;i<n;i++){const x=sv[i]||{};
+    h+=`<div class="reclit"><b>Paciente ${i+1}</b><select data-s="${i}">${op.map(([v,t])=>`<option value="${v}"${x.s===v?" selected":""}>${t}</option>`).join("")}</select><input data-o="${i}" placeholder="O que foi feito e próximo passo" value="${esc(x.obs||"")}"></div>`;}
+  return h;}
 function modoFat(it,v,ant){return v.modo||((ant||{}).faturamento||{}).modo||null;}
 function alvoFat(it,modo){if(!it.fat)return it.alvo;return {rs:modo==="dissolver"?it.fat.dia:it.fat.hoje,rs_hoje:it.fat.hoje,rs_dia:it.fat.dia,modo:modo||null};}
 function fatOpcoes(it,modo,frac){const f=it.fat,x=v=>f.media?` · ${fmt(v/f.media)}× a média do dia`:"",alto=f.media&&f.hoje>2*f.media;
   const b=(m,t,v,d,sug)=>`<button type="button" class="fatop" data-m="${m}" aria-pressed="${modo===m}">${sug?'<span class="sug">sugerido</span>':""}<b>${t}</b><span>${rs0(v)}${d}</span><small>${x(v).slice(3)}</small></button>`;
   return `<div class="ind-s" style="margin-top:4px">Como a clínica vai voltar ao ritmo? Toque numa opção:</div><div class="fatops">${b("hoje","🚀 Virar hoje",f.hoje," hoje","")}${b("dissolver","📆 Dissolver nos dias restantes",f.dia," por dia",alto)}</div>`;}
-function somar(a,b){const r={};for(const o of [a||{},b||{}])for(const[x,v]of Object.entries(o))if(typeof v==="number")r[x]=(r[x]||0)+v;return r;}
+function somar(a,b){const r={};for(const o of [a||{},b||{}])for(const[x,v]of Object.entries(o)){if(typeof v==="number")r[x]=(r[x]||0)+v;else if(v!=null&&x!=="alvo"&&x!=="nome")r[x]=v;}return r;}
 function objetivoTxt(k,alvo,frac){
   if(k==="faturamento")return alvo.rs?rs0(alvo.rs*frac)+" faturados":"o valor em reais aparece a partir da próxima atualização do site";
   if(k==="google")return `${fmt(alvo.n*frac)} avaliação(ões) 5★`;
   if(k==="crescimento")return `${fmt(alvo.n*frac)} primeira(s) avaliação(ões)`;
   if(k==="pagantes")return `${rs0(alvo.rs_at)} por atendimento`;
-  if(k==="reclamacoes")return "nenhuma reclamação";
+  if(k==="reclamacoes")return "nenhuma reclamação nova e a situação de cada paciente que reclamou atualizada";
+  if(k==="pedida")return "R$ 4.500 apresentados por avaliação";
+  if(k==="contratacao")return "fechar 65% das avaliações";
+  if(k==="ticket")return "R$ 1.621 por plano fechado";
   return "contratação 65% · ticket R$ 1.621 · pedida R$ 4.500";}
 function avaliar(k,alvo,v,frac,partes){const g=x=>+(v[x]||0);
   switch(k){
@@ -383,7 +399,12 @@ function avaliar(k,alvo,v,frac,partes){const g=x=>+(v[x]||0);
     case "google": {const e=alvo.n*frac;return {ok:g("n")>=e-1e-9,txt:`${fmt(g("n"))} de ${fmt(e)} avaliação(ões) 5★`};}
     case "crescimento": {const t=CAMPOS.crescimento.reduce((a,x)=>a+g(x[0]),0),e=alvo.n*frac;return {ok:t>=e-1e-9,txt:`${fmt(t)} de ${fmt(e)} primeira(s) avaliação(ões)`};}
     case "pagantes": {const a=g("atendimentos");if(!a)return {ok:null,txt:"sem atendimentos informados"};const m=g("recebido")/a;return {ok:m>=alvo.rs_at-0.5,txt:`${rs0(m)} por atendimento (objetivo ${rs0(alvo.rs_at)})`};}
-    case "reclamacoes": return {ok:g("n")===0,txt:g("n")?`${fmt(g("n"))} reclamação(ões)`:"nenhuma reclamação"};
+    case "reclamacoes": {const sit=Array.isArray(v.situacoes)?v.situacoes:[], res=sit.filter(x=>x&&x.s==="resolvida").length;
+      const t=[g("n")?`${fmt(g("n"))} reclamação(ões) nova(s)`:"nenhuma reclamação nova"]; if(sit.length)t.push(`${res} de ${sit.length} paciente(s) com a reclamação resolvida`);
+      return {ok:g("n")===0&&res===sit.length,txt:t.join(" · ")};}
+    case "pedida": {const f=g("feitas");return f?{ok:g("valor_pedido")/f>=4500,txt:`pedida ${rs0(g("valor_pedido")/f)} (padrão R$ 4.500)`}:{ok:null,txt:"sem avaliações"};}
+    case "contratacao": {const f=g("feitas");return f?{ok:g("fechadas")/f>=0.65,txt:`contratação ${fmt(g("fechadas")/f*100)}% (padrão 65%)`}:{ok:null,txt:"sem avaliações"};}
+    case "ticket": {const fe=g("fechadas");return fe?{ok:g("valor_fechado")/fe>=1621,txt:`ticket ${rs0(g("valor_fechado")/fe)} (padrão R$ 1.621)`}:{ok:null,txt:"nenhum plano fechado"};}
     case "avaliacao": {const f=g("feitas"),fe=g("fechadas"),R=[];
       for(const p of partes||[]){
         if(p==="Contratação")R.push(f?[fe/f>=0.65,`contratação ${fmt(fe/f*100)}% (padrão 65%)`]:[null,"contratação: sem avaliações"]);
@@ -422,10 +443,11 @@ async function renderReport(c){
    <div class="reptabs">${["manha","tarde"].map(pp=>`<button class="btn2 repper${pp===per?" on":""}" data-p="${pp}">${NOME_P[pp]}<small>${chip(pp)}</small></button>`).join("")}</div>`;
   const ant=per==="tarde"&&rows.manha?rows.manha.itens||{}:{};
   for(const it of itens){const v=(r&&r.itens&&r.itens[it.k])||{};
-    h+=`<div class="repit" data-k="${it.k}"${it.fat&&modoFat(it,v,ant)?` data-modo="${modoFat(it,v,ant)}"`:""}><div class="ind-n">🔴 ${esc(it.nome)}${it.partes?` <span class="ind-s">(${it.partes.join(", ").toLowerCase()})</span>`:""}</div>
+    h+=`<div class="repit" data-k="${it.k}"${it.fat&&modoFat(it,v,ant)?` data-modo="${modoFat(it,v,ant)}"`:""}><div class="ind-n">🔴 ${esc(it.nome)}${it.de?` <span class="ind-s">(${esc(it.de)})</span>`:""}${it.partes?` <span class="ind-s">(${it.partes.join(", ").toLowerCase()})</span>`:""}</div>
       ${it.fat?fatOpcoes(it,modoFat(it,v,ant),frac):""}
       <div class="ind-s" data-obj>Objetivo ${per==="manha"?"até 13:00":"do dia"}: ${esc(it.fat&&!modoFat(it,v,ant)?"escolha acima: virar hoje ou dissolver nos dias restantes":objetivoTxt(it.k,alvoFat(it,modoFat(it,v,ant)),frac))}${per==="tarde"&&ant[it.k]?` · manhã: ${esc(avaliar(it.k,it.alvo,ant[it.k],1,it.partes).txt)}`:""}</div>
       ${SUBT[it.k]?`<div class="ind-s" style="margin-top:4px">${SUBT[it.k]}</div>`:""}
+      ${it.recl?situacoesHTML(it.recl,(v.situacoes||(ant.reclamacoes||{}).situacoes||[])):""}
       <div class="repcampos">${it.campos.map(([f,l,t,d])=>`<label${d?' class="comdica"':""}>${d?`<b>${esc(l)}</b><span class="dica">${esc(d)}</span>`:esc(l)}<input inputmode="${t==="rs"?"decimal":"numeric"}" data-f="${f}" value="${v[f]!==undefined?String(v[f]).replace(".",","):""}" placeholder="0"></label>`).join("")}</div></div>`;}
   h+=`<button class="btn" id="repenviar">${r?"Atualizar":"Enviar"} acompanhamento da ${per==="manha"?"manhã":"tarde"}</button><div class="erro" id="repmsg"></div>`;
   const res=resultado(per,rows);
@@ -442,7 +464,9 @@ async function renderReport(c){
     if(fi&&fi.fat&&!fb.dataset.modo){m.textContent="No faturamento, escolha antes: virar hoje ou dissolver nos dias restantes.";b.disabled=false;fb.scrollIntoView({block:"center"});return;}
     for(const it of itens){const box=el.querySelector(`.repit[data-k="${it.k}"]`), o={nome:it.nome,alvo:it.alvo}; if(it.partes)o.partes=it.partes;
       if(it.fat){o.modo=box.dataset.modo;o.alvo=alvoFat(it,o.modo);}
-      box.querySelectorAll("input").forEach(i=>o[i.dataset.f]=num(i.value)); out[it.k]=o;}
+      if(it.recl){o.situacoes=[...box.querySelectorAll("[data-s]")].map(x=>({s:x.value,obs:(box.querySelector(`[data-o="${x.dataset.s}"]`)||{}).value||""}));
+        if(o.situacoes.some(x=>!x.s)){m.textContent="Em Reclamações, escolha a situação de cada paciente que reclamou.";b.disabled=false;box.scrollIntoView({block:"center"});return;}}
+      box.querySelectorAll("input[data-f]").forEach(i=>o[i.dataset.f]=num(i.value)); out[it.k]=o;}
     try{const x=await api("/rest/v1/reportes?on_conflict=data,periodo,clinica",{method:"POST",headers:{Prefer:"resolution=merge-duplicates,return=minimal"},
         body:JSON.stringify({data:ag.data,periodo:per,clinica:c.id,itens:out})});
       if(!x.ok){let j={};try{j=await x.json()}catch(e){} m.textContent="Não foi possível enviar: "+(j.message||("erro "+x.status));b.disabled=false;return;}
