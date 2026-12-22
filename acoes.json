@@ -54,10 +54,11 @@
  "pagantes": {
   "titulo": "Como aumentar o pagamento por atendimento",
   "acoes": [
-   "Todo atendimento com pagamento registrado: nada de procedimento sem lançamento.",
-   "Confirmar antes do atendimento que o paciente está com as parcelas em dia.",
-   "Paciente que só faz manutenção: apresentar o próximo passo do tratamento.",
-   "Oferecer as financeiras para quem quer adiantar o tratamento."
+   "Liquidações feitas pelos avaliadores.",
+   "Melhorias feitas pelos avaliadores.",
+   "Liquidações feitas pelos clínicos/especialistas.",
+   "Melhorias feitas pelos clínicos/especialistas.",
+   "Quanto maior o % de contratação, maior este indicador."
   ]
  },
  "manter": {
