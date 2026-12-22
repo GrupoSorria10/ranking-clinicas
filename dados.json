@@ -98,7 +98,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 313 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -209,7 +209,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 328 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -1250,7 +1250,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 304 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -1484,7 +1484,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 340 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -1709,7 +1709,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 346 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -2508,7 +2508,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 305 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -2849,7 +2849,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 399 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -3315,7 +3315,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 342 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -3410,7 +3410,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 300 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -3502,7 +3502,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 729 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -3825,7 +3825,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 331 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -4040,7 +4040,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 666 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -4252,7 +4252,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 501 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -5631,7 +5631,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 382 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -5857,7 +5857,7 @@
      "pts": 15,
      "ok": true,
      "status": "R$ 416 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter: todo atendimento com pagamento registrado, pelo menos R$ 300 por atendimento."
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
