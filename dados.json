@@ -79,7 +79,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -190,7 +190,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -270,7 +270,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 750 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -296,7 +296,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -315,7 +315,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 198 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 607 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 607.",
      "alvo": {
       "rs_at": 607
      }
@@ -363,7 +363,7 @@
      "pts": 10,
      "ok": false,
      "status": "Abaixo: ticket 76% do objetivo; pedida 86% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -379,7 +379,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.234 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -405,7 +405,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -424,7 +424,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 291 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 327 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 327.",
      "alvo": {
       "rs_at": 327
      }
@@ -433,7 +433,7 @@
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 327 (sem atendimento sem pagamento)."
+    "texto": "Hoje: cada atendimento precisa render R$ 327."
    },
    "sim": {
     "aval": {
@@ -464,7 +464,7 @@
      "pts": 0,
      "ok": false,
      "status": "56% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 83390
      }
@@ -491,7 +491,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 625 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -509,7 +509,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 7 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 7 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -520,7 +520,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -539,7 +539,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 179 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 663 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 663.",
      "alvo": {
       "rs_at": 663
      }
@@ -584,7 +584,7 @@
      "pts": 0,
      "ok": false,
      "status": "45% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 70477
      }
@@ -629,7 +629,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 17 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 17 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -640,7 +640,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -659,7 +659,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 248 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 455 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 455.",
      "alvo": {
       "rs_at": 455
      }
@@ -704,7 +704,7 @@
      "pts": 0,
      "ok": false,
      "status": "58% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 55331
      }
@@ -749,7 +749,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 24 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 24 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -760,7 +760,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -779,7 +779,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 278 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 366 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 366.",
      "alvo": {
       "rs_at": 366
      }
@@ -824,7 +824,7 @@
      "pts": 0,
      "ok": false,
      "status": "57% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 75222
      }
@@ -851,7 +851,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.034 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -877,7 +877,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -896,7 +896,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 202 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 595 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 595.",
      "alvo": {
       "rs_at": 595
      }
@@ -905,7 +905,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -968,7 +968,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.122 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -997,7 +997,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1013,7 +1013,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 207 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 579 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 579.",
      "alvo": {
       "rs_at": 579
      }
@@ -1058,7 +1058,7 @@
      "pts": 0,
      "ok": false,
      "status": "90% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 42563
      }
@@ -1085,7 +1085,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.311 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -1103,7 +1103,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 106 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 106 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -1114,7 +1114,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1133,7 +1133,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 209 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 574 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 574.",
      "alvo": {
       "rs_at": 574
      }
@@ -1142,7 +1142,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -1178,7 +1178,7 @@
      "pts": 0,
      "ok": false,
      "status": "78% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 25539
      }
@@ -1189,7 +1189,7 @@
      "pts": 10,
      "ok": false,
      "status": "Abaixo: ticket 87% do objetivo; pedida 55% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -1205,7 +1205,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.410 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -1231,7 +1231,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1292,7 +1292,7 @@
      "pts": 0,
      "ok": false,
      "status": "81% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 29546
      }
@@ -1319,7 +1319,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.380 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -1345,7 +1345,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1364,7 +1364,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 159 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 723 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 723.",
      "alvo": {
       "rs_at": 723
      }
@@ -1373,7 +1373,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -1436,7 +1436,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.562 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -1454,7 +1454,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 74 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 74 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -1465,7 +1465,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1526,7 +1526,7 @@
      "pts": 0,
      "ok": false,
      "status": "81% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 57348
      }
@@ -1553,7 +1553,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.512 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -1582,7 +1582,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1598,7 +1598,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 252 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 445 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 445.",
      "alvo": {
       "rs_at": 445
      }
@@ -1607,7 +1607,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -1693,7 +1693,7 @@
      "pts": 4,
      "ok": false,
      "status": "3 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 3 reclamações do mês com os pacientes para poder tirá-las."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1770,7 +1770,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 922 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -1799,7 +1799,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1818,7 +1818,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 215 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 555 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 555.",
      "alvo": {
       "rs_at": 555
      }
@@ -1858,7 +1858,7 @@
      "pts": 0,
      "ok": false,
      "status": "78% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 49520
      }
@@ -1903,7 +1903,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 86 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 86 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -1914,7 +1914,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -1933,7 +1933,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 248 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 457 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 457.",
      "alvo": {
       "rs_at": 457
      }
@@ -1942,7 +1942,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -1978,7 +1978,7 @@
      "pts": 0,
      "ok": false,
      "status": "74% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 43470
      }
@@ -2023,7 +2023,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 32 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 32 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -2034,7 +2034,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2053,7 +2053,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 227 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 519 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 519.",
      "alvo": {
       "rs_at": 519
      }
@@ -2062,7 +2062,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -2098,7 +2098,7 @@
      "pts": 0,
      "ok": false,
      "status": "38% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 64286
      }
@@ -2125,7 +2125,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.199 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -2154,7 +2154,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2173,7 +2173,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 147 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 760 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 760.",
      "alvo": {
       "rs_at": 760
      }
@@ -2260,7 +2260,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 38 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 38 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -2271,7 +2271,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2290,7 +2290,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 278 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 365 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 365.",
      "alvo": {
       "rs_at": 365
      }
@@ -2299,7 +2299,7 @@
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 365 (sem atendimento sem pagamento)."
+    "texto": "Hoje: cada atendimento precisa render R$ 365."
    },
    "sim": {
     "aval": {
@@ -2338,7 +2338,7 @@
      "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 88% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -2354,7 +2354,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.428 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -2380,7 +2380,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2399,7 +2399,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 213 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 562 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 562.",
      "alvo": {
       "rs_at": 562
      }
@@ -2408,7 +2408,7 @@
    "missao": {
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
-    "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
+    "texto": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
    },
    "sim": {
     "aval": {
@@ -2463,7 +2463,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.361 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -2489,7 +2489,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2553,7 +2553,7 @@
      "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 52% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -2569,7 +2569,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 850 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -2587,7 +2587,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 12 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 12 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -2598,7 +2598,7 @@
      "pts": 6,
      "ok": false,
      "status": "2 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 2 reclamações do mês com os pacientes para poder tirá-las."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2617,7 +2617,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 231 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 508 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 508.",
      "alvo": {
       "rs_at": 508
      }
@@ -2626,7 +2626,7 @@
    "missao": {
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
-    "texto": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket."
+    "texto": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
    },
    "sim": {
     "aval": {
@@ -2657,7 +2657,7 @@
      "pts": 0,
      "ok": false,
      "status": "89% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 14984
      }
@@ -2684,7 +2684,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.150 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -2702,7 +2702,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 52 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 52 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -2713,7 +2713,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2729,7 +2729,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 225 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 524 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 524.",
      "alvo": {
       "rs_at": 524
      }
@@ -2738,7 +2738,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -2819,7 +2819,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 33 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 33 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -2830,7 +2830,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2891,7 +2891,7 @@
      "pts": 0,
      "ok": false,
      "status": "79% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 44076
      }
@@ -2902,7 +2902,7 @@
      "pts": 10,
      "ok": false,
      "status": "Abaixo: ticket 63% do objetivo; pedida 81% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -2918,7 +2918,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.016 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -2936,7 +2936,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 7 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 7 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -2947,7 +2947,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -2966,7 +2966,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 175 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 676 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 676.",
      "alvo": {
       "rs_at": 676
      }
@@ -2975,7 +2975,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -3067,7 +3067,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3086,7 +3086,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 278 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 367 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 367.",
      "alvo": {
       "rs_at": 367
      }
@@ -3155,7 +3155,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.549 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -3173,7 +3173,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 39 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 39 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -3184,7 +3184,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3203,7 +3203,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 218 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 545 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 545.",
      "alvo": {
       "rs_at": 545
      }
@@ -3285,7 +3285,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 35 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 35 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -3296,7 +3296,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3376,7 +3376,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.041 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -3394,7 +3394,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3486,7 +3486,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3560,7 +3560,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 966 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -3586,7 +3586,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3605,7 +3605,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 240 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 481 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 481.",
      "alvo": {
       "rs_at": 481
      }
@@ -3672,7 +3672,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.278 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -3698,7 +3698,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3714,7 +3714,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 275 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 376 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 376.",
      "alvo": {
       "rs_at": 376
      }
@@ -3809,7 +3809,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3870,7 +3870,7 @@
      "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 69% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -3886,7 +3886,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.119 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -3912,7 +3912,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3928,7 +3928,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 294 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 318 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 318.",
      "alvo": {
       "rs_at": 318
      }
@@ -3937,7 +3937,7 @@
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 318 (sem atendimento sem pagamento)."
+    "texto": "Hoje: cada atendimento precisa render R$ 318."
    },
    "sim": {
     "aval": {
@@ -4010,7 +4010,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 115 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 115 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -4021,7 +4021,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4101,7 +4101,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.149 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4127,7 +4127,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4143,7 +4143,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 197 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 610 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 610.",
      "alvo": {
       "rs_at": 610
      }
@@ -4233,7 +4233,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4289,7 +4289,7 @@
      "pts": 0,
      "ok": false,
      "status": "61% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 73561
      }
@@ -4300,7 +4300,7 @@
      "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 86% do objetivo",
-     "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
@@ -4316,7 +4316,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.392 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4342,7 +4342,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4361,7 +4361,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 221 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 538 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 538.",
      "alvo": {
       "rs_at": 538
      }
@@ -4430,7 +4430,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.084 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4448,7 +4448,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 112 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 112 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -4459,7 +4459,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4478,7 +4478,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 181 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 656 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 656.",
      "alvo": {
       "rs_at": 656
      }
@@ -4518,7 +4518,7 @@
      "pts": 0,
      "ok": false,
      "status": "80% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 41282
      }
@@ -4545,7 +4545,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.306 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4563,7 +4563,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 19 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 19 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -4574,7 +4574,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4593,7 +4593,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 221 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 537 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 537.",
      "alvo": {
       "rs_at": 537
      }
@@ -4602,7 +4602,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -4662,7 +4662,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.001 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4691,7 +4691,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4710,7 +4710,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 202 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 593 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 593.",
      "alvo": {
       "rs_at": 593
      }
@@ -4774,7 +4774,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.166 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4800,7 +4800,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4819,7 +4819,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 263 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 411 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 411.",
      "alvo": {
       "rs_at": 411
      }
@@ -4859,7 +4859,7 @@
      "pts": 0,
      "ok": false,
      "status": "74% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 48611
      }
@@ -4886,7 +4886,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 843 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -4912,7 +4912,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -4931,7 +4931,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 143 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 770 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 770.",
      "alvo": {
       "rs_at": 770
      }
@@ -4976,7 +4976,7 @@
      "pts": 0,
      "ok": false,
      "status": "65% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 62514
      }
@@ -5032,7 +5032,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5051,7 +5051,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 298 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 306 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 306.",
      "alvo": {
       "rs_at": 306
      }
@@ -5138,7 +5138,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 7 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 7 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -5149,7 +5149,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5165,7 +5165,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 226 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 522 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 522.",
      "alvo": {
       "rs_at": 522
      }
@@ -5205,7 +5205,7 @@
      "pts": 0,
      "ok": false,
      "status": "48% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 95801
      }
@@ -5232,7 +5232,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.550 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -5258,7 +5258,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5277,7 +5277,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 246 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 462 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 462.",
      "alvo": {
       "rs_at": 462
      }
@@ -5322,7 +5322,7 @@
      "pts": 0,
      "ok": false,
      "status": "46% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 94174
      }
@@ -5349,7 +5349,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 606 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -5367,7 +5367,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 61 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 61 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -5378,7 +5378,7 @@
      "pts": 8,
      "ok": false,
      "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5397,7 +5397,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 158 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 725 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 725.",
      "alvo": {
       "rs_at": 725
      }
@@ -5487,7 +5487,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 18 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 18 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -5498,7 +5498,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5517,7 +5517,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 249 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 454 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 454.",
      "alvo": {
       "rs_at": 454
      }
@@ -5604,7 +5604,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 78 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 78 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -5615,7 +5615,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5668,7 +5668,7 @@
      "pts": 0,
      "ok": false,
      "status": "74% do ritmo do objetivo",
-     "hoje": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo.",
+     "hoje": "",
      "alvo": {
       "rs": 32449
      }
@@ -5695,7 +5695,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 616 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -5713,7 +5713,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 41 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 41 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -5724,7 +5724,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5743,7 +5743,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 211 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 566 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 566.",
      "alvo": {
       "rs_at": 566
      }
@@ -5752,7 +5752,7 @@
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Hoje o foco é contratar e receber: cada plano fechado aproxima a clínica do ritmo."
+    "texto": ""
    },
    "sim": {
     "aval": {
@@ -5812,7 +5812,7 @@
        "pts": 0,
        "ok": false,
        "status": "R$ 1.570 (objetivo R$ 1.621)",
-       "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
@@ -5830,7 +5830,7 @@
      "pts": 0,
      "ok": false,
      "status": "Faltam 11 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google (faltam 11 para o ritmo).",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
      }
@@ -5841,7 +5841,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5944,7 +5944,7 @@
      "pts": 10,
      "ok": true,
      "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação. Resolver na hora qualquer insatisfação antes de o paciente sair."
+     "hoje": "Hoje: nenhuma reclamação."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -5960,7 +5960,7 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 254 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 439 (sem atendimento sem pagamento).",
+     "hoje": "Hoje: cada atendimento precisa render R$ 439.",
      "alvo": {
       "rs_at": 439
      }

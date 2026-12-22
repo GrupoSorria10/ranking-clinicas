@@ -801,8 +801,8 @@ function missaoHTML(c,o={}){
     h+=`<div class="ind">${fora.length} indicador${fora.length>1?"es":""} fora do padrão</div>${alvo?`<div class="m-meta">🚀 Objetivo de hoje: recuperar ${esc(lista)}. Assim a clínica sobe ${alvo.r.sobe} posiç${alvo.r.sobe>1?"ões":"ão"}, de ${alvo.r.de}º para ${alvo.r.para}º${alvo.r.saiAtencao?", e sai da zona de atenção":""}.</div>`:""}</div><div class="m-corpo">`;
     fora.forEach(([k,i],n)=>{const a=A[k];
       h+=`<div class="m-item">${prior.has(k)?'<div class="prio">⭐ Prioridade de hoje</div>':""}<div class="m-n">🔴 ${esc(i.nome)} <span class="chip">${fmt(i.pts)} de ${i.max}</span></div>`;
-      if(i.partes){for(const p of i.partes)h+=p.ok?`<div class="m-sub ok"><span class="dot ok"></span>${esc(p.nome)}: ${esc(p.status)}</div>`:`<div class="m-sub"><span class="dot no"></span><b>${esc(p.nome)}</b>: ${esc(p.status)}</div><div class="m-hoje">👉 ${esc(p.hoje)}</div>`;}
-      else h+=`<div class="m-hoje">👉 ${esc(i.hoje)}</div>`;
+      if(i.partes){for(const p of i.partes)h+=p.ok?`<div class="m-sub ok"><span class="dot ok"></span>${esc(p.nome)}: ${esc(p.status)}</div>`:`<div class="m-sub"><span class="dot no"></span><b>${esc(p.nome)}</b>: ${esc(p.status)}</div>${p.hoje?`<div class="m-hoje">👉 ${esc(p.hoje)}</div>`:""}`;}
+      else h+=`${i.hoje?`<div class="m-hoje">👉 ${esc(i.hoje)}</div>`:""}`;
       if(k!=="reclamacoes"){const r=simula(c,i.max-i.pts); h+=`<div class="sobe">${txtSobe(r)}</div>`;}
       if(a)h+=`<details${n===0&&o.abrir!==false?" open":""}><summary>${esc(a.titulo)}</summary><ul>${a.acoes.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></details>`;
       h+=`</div>`;});
@@ -823,7 +823,7 @@ function clinica(id){
   for(const k of ORDEM){const i=c.indicadores[k]; if(!i)continue;
     h+=`<div class="indt ${i.ok?"ok":"no"}"><div class="indt-top"><div class="ind-n">${i.ok?"🟢":"🔴"} ${esc(i.nome)}</div><div class="pill ${i.ok?"ok":"no"}">${fmt(i.pts)} / ${i.max}</div></div>`;
     if(i.partes)h+=i.partes.map(p=>`<div class="indt-p"><div><span class="dot ${p.ok?"ok":"no"}"></span><b>${esc(p.nome)}</b><div class="ind-s">${esc(p.status)}</div></div><div class="pill ${p.ok?"ok":"no"}">${fmt(p.pts)} / ${p.max}</div></div>`).join("");
-    else h+=`<div class="ind-s">${esc(i.status)}</div><div class="ind-h">${esc(i.hoje)}</div>`;
+    else h+=`<div class="ind-s">${esc(i.status)}</div>${i.hoje?`<div class="ind-h">${esc(i.hoje)}</div>`:""}`;
     h+=`</div>`;}
   if(!D.reclamacoes_disponivel)h+=`<div class="indt"><div class="ind-s">Reclamações: em breve.</div></div>`;
   h+=`</div></div>`;
