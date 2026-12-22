@@ -165,7 +165,7 @@ function tabelaTri(ms, r) {
 function comoTri(ms) {
   const [a, b, c] = ms.map(m => nomeMes(m));
   return `<div class="card"><h2>Como é calculada a nota do trimestre</h2><ul class="reg">
-    <li>Todo mês a clínica tem uma nota de 0 a 100 no ranking geral, somando os 6 indicadores (veja em "Prêmios e regras"). Cada indicador é tudo ou nada: no padrão ganha os pontos, fora fica com zero.</li>
+    <li>Todo mês a clínica tem uma nota de 0 a 100 no ranking geral, somando os 6 indicadores (veja em "Prêmios e regras"). Cada indicador é tudo ou nada (no padrão ganha os pontos, fora fica com zero), menos Reclamações, em que cada reclamação tira 2 pontos.</li>
     <li>A nota do mês que conta é a do <b>último dia trabalhado</b> do mês (a nota de fechamento).</li>
     <li>A nota do trimestre é a <b>média das três notas de fechamento</b>, todas com o mesmo peso.</li>
     <li>Enquanto o mês não termina, ele entra com a nota do dia, que ainda pode subir ou cair.</li>
@@ -211,13 +211,13 @@ function regras() {
       <li>Empate: vence a clínica com a maior nota no último mês do trimestre.</li>
       <li>Durante o mês a nota é parcial e muda a cada dia. A nota que conta é a do último dia trabalhado do mês.</li>
     </ul></div>
-    <div class="card"><h2>Como é calculada a nota da clínica</h2><div class="mut">Cada indicador é tudo ou nada: no padrão a clínica ganha os pontos todos, fora do padrão fica com zero.</div><ul class="reg">
+    <div class="card"><h2>Como é calculada a nota da clínica</h2><div class="mut">Cada indicador é tudo ou nada: no padrão a clínica ganha os pontos todos, fora do padrão fica com zero. A exceção é Reclamações, em que cada reclamação tira 2 pontos.</div><ul class="reg">
       <li><b>Faturamento</b> (até 30 pontos): a clínica no ritmo do objetivo do mês.</li>
       <li><b>Performance de avaliação</b> (até 20): contratação (10), ticket (7) e pedida (3). Cada parte vale tudo ou nada: no padrão ganha os pontos todos, abaixo fica com zero.</li>
       <li><b>Crescimento de avaliação</b> (até 15): crescer 10% ou mais nas primeiras avaliações em relação ao mês anterior.</li>
       <li><b>Pagamento por atendimento</b> (até 15): valor recebido por paciente atendido.</li>
       <li><b>Avaliação do Google</b> (até 10): avaliações 5★ no ritmo do plano.</li>
-      <li><b>Reclamações</b> (até 10): nenhuma reclamação no mês vale 10; com qualquer reclamação, zero.</li>
+      <li><b>Reclamações</b> (até 10): cada reclamação no mês tira 2 pontos.</li>
     </ul><div class="mut" style="margin-top:8px">Cada pessoa da equipe ajuda: atender bem, pedir a avaliação 5★, registrar todo pagamento e evitar reclamação somam pontos para a clínica.</div></div>`;
 }
 
@@ -293,7 +293,7 @@ function simulador() {
   });
   if (!it.length) h += `<div class="card"><div class="aviso">Tudo o que dá para simular já está no padrão. O desafio agora é manter!</div></div>`;
   h += `<div class="card"><h2>✅ Já no padrão: manter</h2>${ok.length ? ok.map(i => `<div class="okl">${esc(i.nome)}</div>`).join('') : '<div class="mut">Nenhum indicador no padrão ainda.</div>'}
-    <div class="okl">😊 Uma reclamação no mês tira os 10 pontos de Reclamações: resolver na hora qualquer insatisfação.</div></div>
+    <div class="okl">😊 Cada reclamação nova tira 2 pontos: resolver na hora qualquer insatisfação.</div></div>
     ${it.length ? '<button class="btnz" onclick="simulador()">Recomeçar a simulação</button>' : ''}
     <div class="mut" style="margin-top:10px">A conta considera as outras clínicas paradas, com a nota de hoje. É uma estimativa para a equipe se organizar: o resultado de verdade sai no ranking de cada dia.</div>`;
   v.innerHTML = h;
