@@ -239,7 +239,7 @@ function regras() {
       <li><b>Pagamento por atendimento</b> (até 15): valor recebido por paciente atendido.</li>
       <li><b>Avaliação do Google</b> (até 10): avaliações 5★ no ritmo do plano.</li>
       <li><b>Reclamações</b> (até 10): cada reclamação no mês tira 2 pontos.</li>
-    </ul><div class="mut" style="margin-top:8px">Cada pessoa da equipe ajuda: atender bem, pedir a avaliação 5★, registrar todo pagamento e evitar reclamação somam pontos para a clínica.</div></div>`;
+    </ul><div class="mut" style="margin-top:8px">Cada pessoa da equipe ajuda: atender bem, pedir a avaliação 5★, fazer liquidações e melhorias e evitar reclamação somam pontos para a clínica.</div></div>`;
 }
 
 function preencheSelect() {
@@ -310,7 +310,7 @@ function itensSim(c) {
   } else if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Voltando ao ritmo, a clínica ganha ' + fa.max + ' pontos.',
     max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No ritmo! ✅' : `${v}% do caminho`, dia: false, old: fa.pts, pts: v => v >= 100 ? fa.max : 0});
   const pg = I.pagantes;
-  if (pg && !pg.ok) it.push({k: 'pag', ic: '💳', t: 'Pagamento registrado em todo atendimento', ds: 'Nenhum paciente sai sem o pagamento registrado. Chegando ao padrão, a clínica ganha ' + pg.max + ' pontos.',
+  if (pg && !pg.ok) it.push({k: 'pag', ic: '💳', t: 'Pagamento por atendimento', ds: 'É o valor médio que os pacientes que passaram na clínica pagaram. Liquidações, melhorias e mais contratação aumentam esse valor. Chegando ao padrão, a clínica ganha ' + pg.max + ' pontos.',
     max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No padrão! ✅' : `${v}% do caminho`, dia: false, old: pg.pts, pts: v => v >= 100 ? pg.max : 0});
   it.forEach(i => i.old = i.pts(i.ini));  // ponto de partida = barra na posição de hoje (nota de hoje)
   return it;
