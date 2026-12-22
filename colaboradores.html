@@ -49,6 +49,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 -apple-system,
 .op0{margin-top:8px;background:none;border:0;color:var(--mut);text-decoration:underline;font:.85rem inherit;cursor:pointer;padding:0}
 .voltar[hidden]{display:none}
 .voltar{display:inline-flex;align-items:center;gap:4px;margin:2px 0 10px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--acc);font-weight:600;font-size:.92rem;text-decoration:none}
+.dicas{margin:10px 0 0;padding:10px 12px 10px 28px;background:var(--accbg);border-radius:10px;font-size:.88rem}.dicas li{margin:4px 0}
 .btnz{margin-top:12px;width:100%;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:600 .95rem inherit;cursor:pointer}
 .tab{padding:10px 6px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:600 .92rem inherit;cursor:pointer;line-height:1.2}
 .tab[aria-selected=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);color:var(--acc)}
@@ -258,6 +259,10 @@ function itensSim(c) {
   if (cr && !cr.ok && sc && sc.anterior > 0) {
     const need = Math.max(1, Math.ceil(sc.anterior * 1.1 - sc.atual));
     it.push({k: 'cre', ic: '🙋', t: 'Primeiras avaliações a mais', ds: `Cada paciente novo avaliado conta. ${need} a mais até o fim do mês garante os ${cr.max} pontos.`,
+      // Estratégias (Willian, 22/12/2026), as mesmas do acompanhamento do parceiro.
+      dicas: [['Captação', 'O importante é avaliar para o indicador subir. Se o paciente não quiser fechar, peça uma pequena entrada ou um boleto programado para aprovar.'],
+        ['Vídeos e áudios para quem faltou', 'Peça para o gerente, ou grave você mesmo, um vídeo que gere muita exclusividade para o paciente comparecer à clínica.'],
+        ['Antecipar as avaliações dos próximos dias', 'Dispare um vídeo dizendo, com exclusividade, que o dono está na clínica hoje e faz questão de oferecer o bônus para o paciente.']],
       max: need, step: 1, ini: 0, un: v => `${v} primeira(s) avaliação(ões) a mais`, dia: true, old: cr.pts,
       pts: v => (sc.atual + v) >= need + sc.atual ? cr.max : 0});
   }
@@ -326,7 +331,7 @@ function simulador() {
     <div class="mut" style="margin-top:10px">Faltam <b>${R} dia(s) trabalhado(s)</b> em ${nomeMes(D.data.slice(0, 7))}. Mostre o que a equipe vai fazer até o fim do mês e veja até onde a clínica chega.</div>`;
   it.forEach((i, n) => {
     h += `<div class="sl" id="sl${n}"><div class="tt"><b>${i.ic} ${i.t}</b><span class="ganho" id="sg${n}">+0</span></div>
-      <div class="ds">${i.ds}</div>
+      <div class="ds">${i.ds}</div>${i.dicas ? `<ul class="dicas">${i.dicas.map(d => `<li><b>${d[0]}:</b> ${d[1]}</li>`).join('')}</ul>` : ''}
       ${i.opcoes ? `<div class="ops">${i.opcoes.map((o, k) => `<button class="op" data-v="${k + 1}" aria-pressed="false" onclick="mexe(${n},${k + 1})"><div><b>${o[0]}</b>${k === i.rec ? ' <i class="rec">sugerido</i>' : ''}</div><span>${o[1]}</span></button>`).join('')}</div>${i.alerta ? `<div class="alerta">⚠️ ${i.alerta}</div>` : ''}<button class="op0" onclick="mexe(${n},0)">Limpar escolha</button>`
         : `<input type="range" min="0" max="${i.max}" step="${i.step}" value="${i.ini}" oninput="mexe(${n},this.value)" aria-label="${esc(i.t)}">`}
       <div class="vl"><span id="sv${n}"></span><span id="sd${n}"></span></div></div>`;
