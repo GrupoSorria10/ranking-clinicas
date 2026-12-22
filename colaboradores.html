@@ -249,9 +249,14 @@ function itensSim(c) {
   const av = I.avaliacao, sa = S.aval;
   if (av && sa && av.partes && !av.partes[0].ok && R > 0 && sa.n > 0) {
     const p0 = av.partes[0], F = sa.n / N * R, hoje = Math.max(0, Math.min(10, Math.round(sa.contr / 10)));
-    it.push({k: 'contr', ic: '🤝', t: 'Fechar as avaliações', ds: `Hoje a clínica fecha cerca de ${hoje} de cada 10 avaliações. Chegando a ${CT}% no mês, ganha ${p0.max} pontos. Quantas vão fechar daqui até o fim do mês?`,
+    // Contratação é tudo ou nada: mostra quantas de cada 10 fechar daqui para frente. Sem texto sobre o objetivo do mês
+    // (Willian, 22/12/2026); se nem 10 de cada 10 dá os pontos com os dias que faltam, a barra não aparece.
+    const pcDe = v => (sa.contr * sa.n + v * 10 * F) / (sa.n + F);
+    let need = null; for (let v = 0; v <= 10; v++) if (pcDe(v) >= CT) { need = v; break; }
+    if (need != null) it.push({k: 'contr', ic: '🤝', t: 'Fechar as avaliações',
+      ds: `Hoje a clínica fecha cerca de ${hoje} de cada 10 avaliações. Fechando <b>${need} de cada 10</b> daqui para frente, a clínica ganha ${p0.max} pontos.`,
       max: 10, step: 1, ini: hoje, un: v => `${v} de cada 10 fechadas`, dia: false, old: av.pts,
-      pts: v => { const pc = (sa.contr * sa.n + v * 10 * F) / (sa.n + F); return Math.round((av.pts - p0.pts + (pc >= CT ? p0.max : 0)) * 10) / 10; }});
+      pts: v => Math.round((av.pts - p0.pts + (pcDe(v) >= CT ? p0.max : 0)) * 10) / 10});
   }
   const fa = I.faturamento;
   if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Chegando ao ritmo do mês, a clínica ganha ' + fa.max + ' pontos.',
@@ -304,7 +309,7 @@ function mexe(n, val, quieto) {
   const S = SIM, i = S.it[n]; val = +val; S.vals[n] = val;
   const R = D.dias_mes - D.dia_trabalhado, ganho = i.pts(val) - i.old;
   $('sv' + n).innerHTML = `<b>${i.un(val)}</b>`;
-  $('sd' + n).textContent = i.dia && val > 0 ? `≈ ${Math.ceil(val / R)} por dia` : '';
+  $('sd' + n).textContent = i.sub ? i.sub(val) : (i.dia && val > 0 ? `≈ ${Math.ceil(val / R)} por dia` : '');
   $('sg' + n).textContent = (ganho > 0 ? '+' : '') + f1(ganho).replace(',0', '') + ' pts';
   $('sg' + n).classList.toggle('on', ganho > 0);
   $('sl' + n).classList.toggle('feito', val >= i.max && ganho > 0);
