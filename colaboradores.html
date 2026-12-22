@@ -213,7 +213,10 @@ function regras() {
     </ul></div>
     <div class="card"><h2>Como é calculada a nota da clínica</h2><div class="mut">Cada indicador é tudo ou nada: no padrão a clínica ganha os pontos todos, fora do padrão fica com zero. A exceção é Reclamações, em que cada reclamação tira 2 pontos.</div><ul class="reg">
       <li><b>Faturamento</b> (até 30 pontos): a clínica no ritmo do objetivo do mês.</li>
-      <li><b>Performance de avaliação</b> (até 20): contratação (10), ticket (7) e pedida (3). Cada parte vale tudo ou nada: no padrão ganha os pontos todos, abaixo fica com zero.</li>
+      <li><b>Performance de avaliação</b> (até 20), em três partes separadas:<ul>
+        <li><b>Contratação</b> (até 10): fechar as avaliações.</li>
+        <li><b>Ticket</b> (até 7): apresentar o plano completo, sem cortar tratamento.</li>
+        <li><b>Pedida</b> (até 3): pedir o tratamento ideal em toda avaliação.</li></ul></li>
       <li><b>Crescimento de avaliação</b> (até 15): crescer 10% ou mais nas primeiras avaliações em relação ao mês anterior.</li>
       <li><b>Pagamento por atendimento</b> (até 15): valor recebido por paciente atendido.</li>
       <li><b>Avaliação do Google</b> (até 10): avaliações 5★ no ritmo do plano.</li>
@@ -258,11 +261,19 @@ function itensSim(c) {
       max: 10, step: 1, ini: hoje, un: v => `${v} de cada 10 fechadas`, dia: false, old: av.pts,
       pts: v => Math.round((av.pts - p0.pts + (pcDe(v) >= CT ? p0.max : 0)) * 10) / 10});
   }
+  // Ticket e pedida separados (Willian, 22/12/2026): tudo ou nada, em "% do caminho" (sem reais na página).
+  if (av && av.partes && R > 0) {
+    const tx = {Ticket: ['💎', 'Ticket: apresentar o plano completo', 'Apresentar o tratamento ideal completo, sem cortar etapas.'],
+                Pedida: ['📋', 'Pedida: pedir o tratamento ideal', 'Mostrar fotos e o antes e depois em toda avaliação para o paciente entender o valor do plano.']};
+    av.partes.slice(1).forEach(pt => { if (pt.ok || !tx[pt.nome]) return; const [ic, t, d] = tx[pt.nome];
+      it.push({k: pt.nome.toLowerCase(), ic, t, ds: `${d} Chegando ao padrão, a clínica ganha ${pt.max} pontos.`,
+        max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No padrão! ✅' : `${v}% do caminho`, dia: false, old: 0, pts: v => v >= 100 ? pt.max : 0}); });
+  }
   const fa = I.faturamento;
-  if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Chegando ao ritmo do mês, a clínica ganha ' + fa.max + ' pontos.',
+  if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Voltando ao ritmo, a clínica ganha ' + fa.max + ' pontos.',
     max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No ritmo! ✅' : `${v}% do caminho`, dia: false, old: fa.pts, pts: v => v >= 100 ? fa.max : 0});
   const pg = I.pagantes;
-  if (pg && !pg.ok) it.push({k: 'pag', ic: '💳', t: 'Pagamento registrado em todo atendimento', ds: 'Nenhum paciente sai sem o pagamento registrado. Chegando ao padrão do mês, a clínica ganha ' + pg.max + ' pontos.',
+  if (pg && !pg.ok) it.push({k: 'pag', ic: '💳', t: 'Pagamento registrado em todo atendimento', ds: 'Nenhum paciente sai sem o pagamento registrado. Chegando ao padrão, a clínica ganha ' + pg.max + ' pontos.',
     max: 100, step: 10, ini: 0, un: v => v >= 100 ? 'No padrão! ✅' : `${v}% do caminho`, dia: false, old: pg.pts, pts: v => v >= 100 ? pg.max : 0});
   it.forEach(i => i.old = i.pts(i.ini));  // ponto de partida = barra na posição de hoje (nota de hoje)
   return it;
@@ -281,7 +292,7 @@ function simulador() {
   if (!c) { v.innerHTML = `<div class="card"><h2>🚀 Suba no ranking</h2><div class="aviso">Escolha a sua clínica no campo acima para simular quantas posições a equipe pode subir.</div></div>`; return; }
   const R = D.dias_mes - D.dia_trabalhado;
   if (R <= 0) { v.innerHTML = `<div class="card"><h2>🚀 Suba no ranking</h2><div class="aviso">O mês de ${nomeMes(D.data.slice(0, 7))} já fechou. O simulador volta com os primeiros dados do mês novo.</div></div>`; return; }
-  const it = itensSim(c), ok = Object.values(c.indicadores).filter(i => i.ok), pos0 = posDe(c.nota, c.id);
+  const it = itensSim(c), ok = Object.values(c.indicadores).flatMap(i => i.partes ? i.partes.filter(p => p.ok).map(p => p.nome + ' (Performance de avaliação)') : (i.ok ? [i.nome] : [])), pos0 = posDe(c.nota, c.id);
   const soma = Object.values(c.indicadores).reduce((a, i) => a + i.pts, 0), mx = Object.values(c.indicadores).reduce((a, i) => a + i.max, 0);
   SIM = {c, it, vals: it.map(i => i.ini), pos0, soma, mx, posAtual: pos0};
   let h = `<div class="placar"><div class="lin">
@@ -297,7 +308,7 @@ function simulador() {
       <div class="vl"><span id="sv${n}"></span><span id="sd${n}"></span></div></div>`;
   });
   if (!it.length) h += `<div class="card"><div class="aviso">Tudo o que dá para simular já está no padrão. O desafio agora é manter!</div></div>`;
-  h += `<div class="card"><h2>✅ Já no padrão: manter</h2>${ok.length ? ok.map(i => `<div class="okl">${esc(i.nome)}</div>`).join('') : '<div class="mut">Nenhum indicador no padrão ainda.</div>'}
+  h += `<div class="card"><h2>✅ Já no padrão: manter</h2>${ok.length ? ok.map(n => `<div class="okl">${esc(n)}</div>`).join('') : '<div class="mut">Nenhum indicador no padrão ainda.</div>'}
     <div class="okl">😊 Cada reclamação nova tira 2 pontos: resolver na hora qualquer insatisfação.</div></div>
     ${it.length ? '<button class="btnz" onclick="simulador()">Recomeçar a simulação</button>' : ''}
     <div class="mut" style="margin-top:10px">A conta considera as outras clínicas paradas, com a nota de hoje. É uma estimativa para a equipe se organizar: o resultado de verdade sai no ranking de cada dia.</div>`;
