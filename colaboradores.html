@@ -213,7 +213,7 @@ function regras() {
     </ul></div>
     <div class="card"><h2>Como é calculada a nota da clínica</h2><ul class="reg">
       <li><b>Faturamento</b> (até 30 pontos): a clínica no ritmo do objetivo do mês.</li>
-      <li><b>Performance de avaliação</b> (até 20): contratação, ticket e pedida das avaliações.</li>
+      <li><b>Performance de avaliação</b> (até 20): contratação (10), ticket (7) e pedida (3). Cada parte vale tudo ou nada: no padrão ganha os pontos todos, abaixo fica com zero.</li>
       <li><b>Crescimento de avaliação</b> (até 15): mais primeiras avaliações que no mês anterior.</li>
       <li><b>Pagamento por atendimento</b> (até 15): valor recebido por paciente atendido.</li>
       <li><b>Avaliação do Google</b> (até 10): avaliações 5★ no ritmo do plano.</li>
@@ -249,9 +249,9 @@ function itensSim(c) {
   const av = I.avaliacao, sa = S.aval;
   if (av && sa && av.partes && !av.partes[0].ok && R > 0 && sa.n > 0) {
     const p0 = av.partes[0], F = sa.n / N * R, hoje = Math.max(0, Math.min(10, Math.round(sa.contr / 10)));
-    it.push({k: 'contr', ic: '🤝', t: 'Fechar as avaliações', ds: `Hoje a clínica fecha cerca de ${hoje} de cada 10 avaliações. Quantas vão fechar daqui até o fim do mês?`,
+    it.push({k: 'contr', ic: '🤝', t: 'Fechar as avaliações', ds: `Hoje a clínica fecha cerca de ${hoje} de cada 10 avaliações. Chegando a ${CT}% no mês, ganha ${p0.max} pontos. Quantas vão fechar daqui até o fim do mês?`,
       max: 10, step: 1, ini: hoje, un: v => `${v} de cada 10 fechadas`, dia: false, old: av.pts,
-      pts: v => { const pc = (sa.contr * sa.n + v * 10 * F) / (sa.n + F); return Math.round((av.pts - p0.pts + p0.max * Math.min(1, pc / CT)) * 10) / 10; }});
+      pts: v => { const pc = (sa.contr * sa.n + v * 10 * F) / (sa.n + F); return Math.round((av.pts - p0.pts + (pc >= CT ? p0.max : 0)) * 10) / 10; }});
   }
   const fa = I.faturamento;
   if (fa && !fa.ok) it.push({k: 'fat', ic: '💰', t: 'Faturamento: voltar ao ritmo', ds: 'Contratar e começar os tratamentos aprovados. Chegando ao ritmo do mês, a clínica ganha ' + fa.max + ' pontos.',

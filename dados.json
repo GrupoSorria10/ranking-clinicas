@@ -17,7 +17,7 @@
    "id": "SGA01",
    "nome": "Anápolis 01",
    "gerencia": "Jéssica",
-   "nota": 49.9,
+   "nota": 43.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -34,7 +34,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.9,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 44,6% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -42,7 +42,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.9,
+       "pts": 0,
        "ok": false,
        "status": "44,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -119,13 +119,13 @@
      "anterior": 83
     }
    },
-   "posicao": 29
+   "posicao": 27
   },
   {
    "id": "SGA02",
    "nome": "Anápolis 02",
    "gerencia": "Jéssica",
-   "nota": 84.6,
+   "nota": 75.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -139,7 +139,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.6,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 62,2% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -147,7 +147,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.6,
+       "pts": 0,
        "ok": false,
        "status": "62,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -224,13 +224,13 @@
      "anterior": 46
     }
    },
-   "posicao": 7
+   "posicao": 8
   },
   {
    "id": "GO030",
    "nome": "Barreiras",
    "gerencia": "Nathan",
-   "nota": 79.9,
+   "nota": 64.5,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -244,7 +244,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.4,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 64,7% (objetivo 65%); ticket 46% do objetivo; pedida 75% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -252,7 +252,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10.0,
+       "pts": 0,
        "ok": false,
        "status": "64,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -260,7 +260,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.2,
+       "pts": 0,
        "ok": false,
        "status": "R$ 750 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -268,7 +268,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.2,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.360 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -332,13 +332,13 @@
      "anterior": 93
     }
    },
-   "posicao": 13
+   "posicao": 15
   },
   {
    "id": "PB002",
    "nome": "Campina Grande",
    "gerencia": "Luiz",
-   "nota": 67.9,
+   "nota": 60.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -352,7 +352,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.9,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: ticket 76% do objetivo; pedida 86% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -368,7 +368,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.3,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.234 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -376,7 +376,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.889 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -446,7 +446,7 @@
    "id": "GO022",
    "nome": "Canaã",
    "gerencia": "Felipe",
-   "nota": 21.9,
+   "nota": 11.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -463,7 +463,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 13.9,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 53,5% (objetivo 65%); ticket 39% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -471,7 +471,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.2,
+       "pts": 0,
        "ok": false,
        "status": "53,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -479,7 +479,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 625 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -560,7 +560,7 @@
    "id": "GO025",
    "nome": "Castelo Branco",
    "gerencia": "Alef",
-   "nota": 25.9,
+   "nota": 17.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -577,7 +577,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.9,
+     "pts": 7,
      "ok": false,
      "status": "Abaixo: contratação 40,0% (objetivo 65%); pedida 90% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -585,7 +585,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.2,
+       "pts": 0,
        "ok": false,
        "status": "40,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -601,7 +601,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 4.067 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -782,13 +782,13 @@
      "anterior": 29
     }
    },
-   "posicao": 41
+   "posicao": 34
   },
   {
    "id": "GO024",
    "nome": "Ceilândia",
    "gerencia": "Mattheus",
-   "nota": 36.4,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -805,7 +805,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.4,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 57,9% (objetivo 65%); ticket 64% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -813,7 +813,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.9,
+       "pts": 0,
        "ok": false,
        "status": "57,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -821,7 +821,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.5,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.034 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -893,13 +893,13 @@
      "anterior": 79
     }
    },
-   "posicao": 38
+   "posicao": 40
   },
   {
    "id": "GO010",
    "nome": "Formosa",
    "gerencia": "Mattheus",
-   "nota": 39.5,
+   "nota": 25.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -916,7 +916,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 14.5,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 47,5% (objetivo 65%); ticket 69% do objetivo; pedida 78% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -924,7 +924,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.3,
+       "pts": 0,
        "ok": false,
        "status": "47,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -932,7 +932,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.8,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.122 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -940,7 +940,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.3,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.518 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -1004,13 +1004,13 @@
      "anterior": 71
     }
    },
-   "posicao": 36
+   "posicao": 38
   },
   {
    "id": "GO009",
    "nome": "Garavelo",
    "gerencia": "Jéssica",
-   "nota": 24.5,
+   "nota": 11.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1027,7 +1027,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.5,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 51,2% (objetivo 65%); ticket 81% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1035,7 +1035,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.9,
+       "pts": 0,
        "ok": false,
        "status": "51,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -1043,7 +1043,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.311 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -1118,13 +1118,13 @@
      "anterior": 191
     }
    },
-   "posicao": 50
+   "posicao": 51
   },
   {
    "id": "PE002",
    "nome": "Goiana",
    "gerencia": "Luiz",
-   "nota": 52.7,
+   "nota": 45.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1141,7 +1141,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.7,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: ticket 87% do objetivo; pedida 55% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -1157,7 +1157,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.1,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.410 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -1165,7 +1165,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 1.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 2.458 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -1226,13 +1226,13 @@
      "anterior": 56
     }
    },
-   "posicao": 28
+   "posicao": 24
   },
   {
    "id": "GO018",
    "nome": "Goianira",
    "gerencia": "Alef",
-   "nota": 36.0,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1249,7 +1249,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.0,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 45,9% (objetivo 65%); ticket 85% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1257,7 +1257,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 7.1,
+       "pts": 0,
        "ok": false,
        "status": "45,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -1265,7 +1265,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.0,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.380 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -1337,13 +1337,13 @@
      "anterior": 75
     }
    },
-   "posicao": 39
+   "posicao": 42
   },
   {
    "id": "GO006",
    "nome": "Goiânia 01",
    "gerencia": "Murilo",
-   "nota": 42.1,
+   "nota": 26.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1360,7 +1360,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.1,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 60,8% (objetivo 65%); ticket 96% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1368,7 +1368,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.4,
+       "pts": 0,
        "ok": false,
        "status": "60,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -1376,7 +1376,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.562 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -1448,13 +1448,13 @@
      "anterior": 88
     }
    },
-   "posicao": 33
+   "posicao": 37
   },
   {
    "id": "GO007",
    "nome": "Goiânia 02",
    "gerencia": "Murilo",
-   "nota": 42.4,
+   "nota": 25.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1471,7 +1471,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.4,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 53,8% (objetivo 65%); ticket 93% do objetivo; pedida 87% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1479,7 +1479,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.3,
+       "pts": 0,
        "ok": false,
        "status": "53,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -1487,7 +1487,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.5,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.512 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -1495,7 +1495,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.929 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -1559,13 +1559,13 @@
      "anterior": 94
     }
    },
-   "posicao": 32
+   "posicao": 39
   },
   {
    "id": "SGG03",
    "nome": "Goiânia 03",
    "gerencia": "Paulo",
-   "nota": 92.7,
+   "nota": 84.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -1579,7 +1579,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.7,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 56,6% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1587,7 +1587,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.7,
+       "pts": 0,
        "ok": false,
        "status": "56,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -1661,14 +1661,14 @@
      "anterior": 143
     }
    },
-   "posicao": 4
+   "posicao": 3
   },
   {
    "id": "GO016",
    "nome": "Independência",
    "gerencia": "Paulo",
-   "nota": 66.9,
-   "atencao": false,
+   "nota": 54.6,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -1681,7 +1681,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.3,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 54,4% (objetivo 65%); ticket 57% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1689,7 +1689,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.4,
+       "pts": 0,
        "ok": false,
        "status": "54,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -1697,7 +1697,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.0,
+       "pts": 0,
        "ok": false,
        "status": "R$ 922 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -1772,7 +1772,7 @@
      "anterior": 116
     }
    },
-   "posicao": 20
+   "posicao": 19
   },
   {
    "id": "SGI01",
@@ -1886,13 +1886,13 @@
      "anterior": 60
     }
    },
-   "posicao": 40
+   "posicao": 33
   },
   {
    "id": "GO014",
    "nome": "Itumbiara",
    "gerencia": "Alex",
-   "nota": 28.4,
+   "nota": 20.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1909,7 +1909,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.4,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 54,7% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -1917,7 +1917,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.4,
+       "pts": 0,
        "ok": false,
        "status": "54,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2000,13 +2000,13 @@
      "anterior": 68
     }
    },
-   "posicao": 43
+   "posicao": 45
   },
   {
    "id": "MT002",
    "nome": "Jaciara",
    "gerencia": "Felipe",
-   "nota": 24.6,
+   "nota": 13.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2023,7 +2023,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 14.6,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 41,9% (objetivo 65%); ticket 74% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -2031,7 +2031,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.4,
+       "pts": 0,
        "ok": false,
        "status": "41,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2039,7 +2039,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.2,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.199 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -2120,7 +2120,7 @@
    "id": "GO020",
    "nome": "Jardim Ingá",
    "gerencia": "Mattheus",
-   "nota": 59.3,
+   "nota": 50.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2134,7 +2134,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.3,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 60,7% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -2142,7 +2142,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.3,
+       "pts": 0,
        "ok": false,
        "status": "60,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2231,7 +2231,7 @@
    "id": "GO011",
    "nome": "Jataí",
    "gerencia": "Alex",
-   "nota": 69.2,
+   "nota": 63.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2245,7 +2245,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.2,
+     "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 88% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -2261,7 +2261,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.2,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.428 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -2333,13 +2333,13 @@
      "anterior": 87
     }
    },
-   "posicao": 17
+   "posicao": 16
   },
   {
    "id": "PB001",
    "nome": "João Pessoa",
    "gerencia": "Luiz",
-   "nota": 81.8,
+   "nota": 66.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -2353,7 +2353,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.8,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 64,6% (objetivo 65%); ticket 84% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -2361,7 +2361,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.9,
+       "pts": 0,
        "ok": false,
        "status": "64,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2369,7 +2369,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.9,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.361 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -2438,13 +2438,13 @@
      "anterior": 116
     }
    },
-   "posicao": 11
+   "posicao": 13
   },
   {
    "id": "SGL01",
    "nome": "Luziânia",
    "gerencia": "Mattheus",
-   "nota": 52.7,
+   "nota": 49.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2458,7 +2458,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.7,
+     "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 52% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -2474,7 +2474,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 850 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -2549,13 +2549,13 @@
      "anterior": 67
     }
    },
-   "posicao": 27
+   "posicao": 23
   },
   {
    "id": "GO003",
    "nome": "Madre Germana",
    "gerencia": "Jéssica",
-   "nota": 39.7,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2572,7 +2572,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.7,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 58,5% (objetivo 65%); ticket 71% do objetivo; pedida 93% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -2580,7 +2580,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.0,
+       "pts": 0,
        "ok": false,
        "status": "58,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2588,7 +2588,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.0,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.150 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -2596,7 +2596,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.8,
+       "pts": 0,
        "ok": false,
        "status": "R$ 4.175 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -2660,13 +2660,13 @@
      "anterior": 42
     }
    },
-   "posicao": 35
+   "posicao": 41
   },
   {
    "id": "GO015",
    "nome": "Mangalô",
    "gerencia": "Alef",
-   "nota": 43.3,
+   "nota": 35.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2683,7 +2683,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.3,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 54,0% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -2691,7 +2691,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.3,
+       "pts": 0,
        "ok": false,
        "status": "54,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2777,7 +2777,7 @@
    "id": "SGM01",
    "nome": "Maysa",
    "gerencia": "Paulo",
-   "nota": 26.8,
+   "nota": 20.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2794,7 +2794,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.8,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: ticket 63% do objetivo; pedida 81% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -2810,7 +2810,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.4,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.016 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -2818,7 +2818,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.4,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.628 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -2885,13 +2885,13 @@
      "anterior": 92
     }
    },
-   "posicao": 46
+   "posicao": 44
   },
   {
    "id": "GO021",
    "nome": "Morrinhos",
    "gerencia": "Alex",
-   "nota": 27.4,
+   "nota": 18.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -2908,7 +2908,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.4,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 61,0% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -2916,7 +2916,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.4,
+       "pts": 0,
        "ok": false,
        "status": "61,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -2999,13 +2999,13 @@
      "anterior": 51
     }
    },
-   "posicao": 45
+   "posicao": 46
   },
   {
    "id": "GO012",
    "nome": "Novo Gama",
    "gerencia": "Mattheus",
-   "nota": 58.6,
+   "nota": 43.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3019,7 +3019,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.6,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 58,0% (objetivo 65%); ticket 96% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3027,7 +3027,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.9,
+       "pts": 0,
        "ok": false,
        "status": "58,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3035,7 +3035,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.549 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -3110,13 +3110,13 @@
      "anterior": 90
     }
    },
-   "posicao": 23
+   "posicao": 25
   },
   {
    "id": "DF003",
    "nome": "Núcleo Band.",
    "gerencia": "Mattheus",
-   "nota": 74.5,
+   "nota": 65.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3130,7 +3130,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.5,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 61,8% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3138,7 +3138,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.5,
+       "pts": 0,
        "ok": false,
        "status": "61,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3218,13 +3218,13 @@
      "anterior": 86
     }
    },
-   "posicao": 15
+   "posicao": 14
   },
   {
    "id": "GO036",
    "nome": "Núcleo Band. II",
    "gerencia": "Mattheus",
-   "nota": 94.3,
+   "nota": 77.8,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3238,7 +3238,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 14.9,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 52,3% (objetivo 65%); ticket 64% do objetivo; pedida 77% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3246,7 +3246,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.0,
+       "pts": 0,
        "ok": false,
        "status": "52,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3254,7 +3254,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.5,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.041 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -3262,7 +3262,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.3,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.473 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -3309,13 +3309,13 @@
      "anterior": 53
     }
    },
-   "posicao": 3
+   "posicao": 6
   },
   {
    "id": "GO034",
    "nome": "Palmeiras de Goiás",
    "gerencia": "Alex",
-   "nota": 98.1,
+   "nota": 88.9,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3329,7 +3329,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.3,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 53,8% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3337,7 +3337,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.3,
+       "pts": 0,
        "ok": false,
        "status": "53,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3406,8 +3406,8 @@
    "id": "GO029",
    "nome": "Paracatu",
    "gerencia": "Nathan",
-   "nota": 66.3,
-   "atencao": false,
+   "nota": 53.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -3420,7 +3420,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.3,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 59,5% (objetivo 65%); ticket 60% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3428,7 +3428,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.2,
+       "pts": 0,
        "ok": false,
        "status": "59,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3436,7 +3436,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.2,
+       "pts": 0,
        "ok": false,
        "status": "R$ 966 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -3508,13 +3508,13 @@
      "anterior": 94
     }
    },
-   "posicao": 21
+   "posicao": 20
   },
   {
    "id": "DF001",
    "nome": "Paranoá",
    "gerencia": "Mattheus",
-   "nota": 53.0,
+   "nota": 35.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3531,7 +3531,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.0,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 63,7% (objetivo 65%); ticket 79% do objetivo; pedida 91% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3539,7 +3539,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.8,
+       "pts": 0,
        "ok": false,
        "status": "63,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3547,7 +3547,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.5,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.278 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -3555,7 +3555,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 4.080 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -3616,13 +3616,13 @@
      "anterior": 101
     }
    },
-   "posicao": 26
+   "posicao": 30
   },
   {
    "id": "GO023",
    "nome": "Parque Anhanguera",
    "gerencia": "Felipe",
-   "nota": 98.5,
+   "nota": 90.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3636,7 +3636,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.5,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 55,2% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3644,7 +3644,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.5,
+       "pts": 0,
        "ok": false,
        "status": "55,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3724,7 +3724,7 @@
    "id": "GO005",
    "nome": "Planaltina",
    "gerencia": "Mattheus",
-   "nota": 82.8,
+   "nota": 78.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3738,7 +3738,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.8,
+     "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 69% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -3754,7 +3754,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.8,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.119 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -3823,7 +3823,7 @@
      "anterior": 30
     }
    },
-   "posicao": 9
+   "posicao": 5
   },
   {
    "id": "GO026",
@@ -3931,13 +3931,13 @@
      "anterior": 30
     }
    },
-   "posicao": 14
+   "posicao": 7
   },
   {
    "id": "RO001",
    "nome": "Porto Velho",
    "gerencia": "Murilo",
-   "nota": 82.5,
+   "nota": 68.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -3951,7 +3951,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.5,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 61,7% (objetivo 65%); ticket 71% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -3959,7 +3959,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.5,
+       "pts": 0,
        "ok": false,
        "status": "61,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -3967,7 +3967,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.0,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.149 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4036,13 +4036,13 @@
      "anterior": 83
     }
    },
-   "posicao": 10
+   "posicao": 12
   },
   {
    "id": "GO032",
    "nome": "Praça A",
    "gerencia": "Alef",
-   "nota": 84.5,
+   "nota": 75.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4056,7 +4056,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.5,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 61,5% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4064,7 +4064,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.5,
+       "pts": 0,
        "ok": false,
        "status": "61,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4141,13 +4141,13 @@
      "anterior": 72
     }
    },
-   "posicao": 8
+   "posicao": 9
   },
   {
    "id": "GO017",
    "nome": "Quirinópolis",
    "gerencia": "Alex",
-   "nota": 37.0,
+   "nota": 31.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4164,7 +4164,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.0,
+     "pts": 13,
      "ok": false,
      "status": "Abaixo: ticket 86% do objetivo",
      "hoje": "Hoje: apresentar o plano completo (sem cortar tratamento) para subir o ticket.",
@@ -4180,7 +4180,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.0,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.392 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4252,13 +4252,13 @@
      "anterior": 47
     }
    },
-   "posicao": 37
+   "posicao": 32
   },
   {
    "id": "SGRV1",
    "nome": "Rio Verde 03",
    "gerencia": "Alex",
-   "nota": 55.3,
+   "nota": 40.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4272,7 +4272,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.3,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 52,6% (objetivo 65%); ticket 67% do objetivo; pedida 86% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4280,7 +4280,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.1,
+       "pts": 0,
        "ok": false,
        "status": "52,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4288,7 +4288,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.084 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4296,7 +4296,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.864 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -4363,13 +4363,13 @@
      "anterior": 67
     }
    },
-   "posicao": 25
+   "posicao": 28
   },
   {
    "id": "MT001",
    "nome": "Rondonópolis",
    "gerencia": "Alef",
-   "nota": 25.2,
+   "nota": 13.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4386,7 +4386,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.2,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 42,6% (objetivo 65%); ticket 81% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4394,7 +4394,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.6,
+       "pts": 0,
        "ok": false,
        "status": "42,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4402,7 +4402,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.306 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4477,13 +4477,13 @@
      "anterior": 97
     }
    },
-   "posicao": 48
+   "posicao": 50
   },
   {
    "id": "GO004",
    "nome": "Santa Rita",
    "gerencia": "Paulo",
-   "nota": 56.4,
+   "nota": 43.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4497,7 +4497,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.4,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 59,0% (objetivo 65%); ticket 62% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4505,7 +4505,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.1,
+       "pts": 0,
        "ok": false,
        "status": "59,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4513,7 +4513,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 4.3,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.001 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4588,14 +4588,14 @@
      "anterior": 83
     }
    },
-   "posicao": 24
+   "posicao": 26
   },
   {
    "id": "PE004",
    "nome": "Santo Antão",
    "gerencia": "Luiz",
-   "nota": 67.8,
-   "atencao": false,
+   "nota": 53.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -4608,7 +4608,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.8,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 63,7% (objetivo 65%); ticket 72% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4616,7 +4616,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.8,
+       "pts": 0,
        "ok": false,
        "status": "63,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4624,7 +4624,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 5.0,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.166 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4696,13 +4696,13 @@
      "anterior": 80
     }
    },
-   "posicao": 19
+   "posicao": 21
   },
   {
    "id": "GO001",
    "nome": "Santo Antônio",
    "gerencia": "Nathan",
-   "nota": 41.1,
+   "nota": 28.2,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4719,7 +4719,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 15.9,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 60,0% (objetivo 65%); ticket 52% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4727,7 +4727,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.2,
+       "pts": 0,
        "ok": false,
        "status": "60,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4735,7 +4735,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 3.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 843 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -4807,7 +4807,7 @@
      "anterior": 58
     }
    },
-   "posicao": 34
+   "posicao": 35
   },
   {
    "id": "GO031",
@@ -4921,13 +4921,13 @@
      "anterior": 59
     }
    },
-   "posicao": 44
+   "posicao": 36
   },
   {
    "id": "GSC01",
    "nome": "Sen. Canedo",
    "gerencia": "Felipe",
-   "nota": 72.6,
+   "nota": 62.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4941,7 +4941,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 17.6,
+     "pts": 7,
      "ok": false,
      "status": "Abaixo: contratação 53,3% (objetivo 65%); pedida 79% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -4949,7 +4949,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.2,
+       "pts": 0,
        "ok": false,
        "status": "53,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -4965,7 +4965,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.4,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.543 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -5029,13 +5029,13 @@
      "anterior": 100
     }
    },
-   "posicao": 16
+   "posicao": 17
   },
   {
    "id": "GO013",
    "nome": "Studio OralGold",
    "gerencia": "Jéssica",
-   "nota": 48.5,
+   "nota": 35.5,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5052,7 +5052,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.0,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 41,0% (objetivo 65%); ticket 96% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5060,7 +5060,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.3,
+       "pts": 0,
        "ok": false,
        "status": "41,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5068,7 +5068,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.550 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -5140,13 +5140,13 @@
      "anterior": 36
     }
    },
-   "posicao": 30
+   "posicao": 29
   },
   {
    "id": "DF002",
    "nome": "Taguatinga",
    "gerencia": "Nathan",
-   "nota": 21.8,
+   "nota": 8.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5163,7 +5163,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 13.8,
+     "pts": 0,
      "ok": false,
      "status": "Abaixo: contratação 56,3% (objetivo 65%); ticket 37% do objetivo; pedida 82% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5171,7 +5171,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.7,
+       "pts": 0,
        "ok": false,
        "status": "56,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5179,7 +5179,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.6,
+       "pts": 0,
        "ok": false,
        "status": "R$ 606 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -5187,7 +5187,7 @@
       {
        "nome": "Pedida",
        "max": 3,
-       "pts": 2.5,
+       "pts": 0,
        "ok": false,
        "status": "R$ 3.709 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
@@ -5260,7 +5260,7 @@
    "id": "SGT01",
    "nome": "Trindade",
    "gerencia": "Paulo",
-   "nota": 28.5,
+   "nota": 20.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5277,7 +5277,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.5,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 55,3% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5285,7 +5285,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.5,
+       "pts": 0,
        "ok": false,
        "status": "55,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5368,13 +5368,13 @@
      "anterior": 80
     }
    },
-   "posicao": 42
+   "posicao": 43
   },
   {
    "id": "GO008",
    "nome": "Vila Brasília",
    "gerencia": "Murilo",
-   "nota": 88.7,
+   "nota": 80.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -5388,7 +5388,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 18.7,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 56,7% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5396,7 +5396,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.7,
+       "pts": 0,
        "ok": false,
        "status": "56,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5473,13 +5473,13 @@
      "anterior": 130
     }
    },
-   "posicao": 6
+   "posicao": 4
   },
   {
    "id": "GO019",
    "nome": "Vila Concórdia",
    "gerencia": "Felipe",
-   "nota": 24.1,
+   "nota": 13.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5496,7 +5496,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 14.1,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 54,8% (objetivo 65%); ticket 38% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5504,7 +5504,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 8.4,
+       "pts": 0,
        "ok": false,
        "status": "54,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5512,7 +5512,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 2.7,
+       "pts": 0,
        "ok": false,
        "status": "R$ 616 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -5587,13 +5587,13 @@
      "anterior": 35
     }
    },
-   "posicao": 51
+   "posicao": 48
   },
   {
    "id": "GO027",
    "nome": "Vila Nova",
    "gerencia": "Murilo",
-   "nota": 89.4,
+   "nota": 73.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -5607,7 +5607,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 19.4,
+     "pts": 3,
      "ok": false,
      "status": "Abaixo: contratação 62,7% (objetivo 65%); ticket 97% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5615,7 +5615,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 9.6,
+       "pts": 0,
        "ok": false,
        "status": "62,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5623,7 +5623,7 @@
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 6.8,
+       "pts": 0,
        "ok": false,
        "status": "R$ 1.570 (objetivo R$ 1.621)",
        "hoje": "Hoje: apresentar o plano completo, sem cortar tratamento, para subir o ticket."
@@ -5692,13 +5692,13 @@
      "anterior": 49
     }
    },
-   "posicao": 5
+   "posicao": 11
   },
   {
    "id": "GO002",
    "nome": "Águas Lindas",
    "gerencia": "Nathan",
-   "nota": 81.5,
+   "nota": 75.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -5712,7 +5712,7 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 16.5,
+     "pts": 10,
      "ok": false,
      "status": "Abaixo: contratação 42,3% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
@@ -5720,7 +5720,7 @@
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 6.5,
+       "pts": 0,
        "ok": false,
        "status": "42,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
@@ -5797,119 +5797,119 @@
      "anterior": 80
     }
    },
-   "posicao": 12
+   "posicao": 10
   }
  ],
  "historico_meses": {
   "2026-12": {
    "data": "2026-12-21",
    "notas": {
-    "GO023": 98.5,
-    "GO034": 98.1,
-    "GO036": 94.3,
-    "SGG03": 92.7,
-    "GO027": 89.4,
-    "GO008": 88.7,
-    "SGA02": 84.6,
-    "GO032": 84.5,
-    "GO005": 82.8,
-    "RO001": 82.5,
-    "PB001": 81.8,
-    "GO002": 81.5,
-    "GO030": 79.9,
+    "GO023": 90.0,
+    "GO034": 88.9,
+    "SGG03": 84.0,
+    "GO008": 80.0,
+    "GO005": 78.0,
+    "GO036": 77.8,
     "GO026": 75.0,
-    "DF003": 74.5,
-    "GSC01": 72.6,
-    "GO011": 69.2,
-    "PB002": 67.9,
-    "PE004": 67.8,
-    "GO016": 66.9,
-    "GO029": 66.3,
-    "GO020": 59.3,
-    "GO012": 58.6,
-    "GO004": 56.4,
-    "SGRV1": 55.3,
-    "DF001": 53.0,
-    "SGL01": 52.7,
-    "PE002": 52.7,
-    "SGA01": 49.9,
-    "GO013": 48.5,
-    "GO015": 43.3,
-    "GO007": 42.4,
-    "GO006": 42.1,
-    "GO001": 41.1,
-    "GO003": 39.7,
-    "GO010": 39.5,
-    "GO017": 37.0,
-    "GO024": 36.4,
-    "GO018": 36.0,
+    "SGA02": 75.0,
+    "GO032": 75.0,
+    "GO002": 75.0,
+    "GO027": 73.0,
+    "RO001": 68.0,
+    "PB001": 66.0,
+    "DF003": 65.0,
+    "GO030": 64.5,
+    "GO011": 63.0,
+    "GSC01": 62.0,
+    "PB002": 60.0,
+    "GO016": 54.6,
+    "GO029": 53.0,
+    "PE004": 53.0,
+    "GO020": 50.0,
+    "SGL01": 49.0,
+    "PE002": 45.0,
+    "GO012": 43.0,
+    "GO004": 43.0,
+    "SGA01": 43.0,
+    "SGRV1": 40.0,
+    "GO013": 35.5,
+    "DF001": 35.0,
+    "GO015": 35.0,
+    "GO017": 31.0,
     "SGI01": 30.0,
     "GO028": 30.0,
-    "SGT01": 28.5,
-    "GO014": 28.4,
+    "GO001": 28.2,
     "GO031": 28.0,
-    "GO021": 27.4,
-    "SGM01": 26.8,
-    "GO025": 25.9,
-    "MT001": 25.2,
-    "MT002": 24.6,
-    "GO009": 24.5,
-    "GO019": 24.1,
-    "GO022": 21.9,
-    "DF002": 21.8
+    "GO006": 26.0,
+    "GO010": 25.0,
+    "GO007": 25.0,
+    "GO024": 23.0,
+    "GO003": 23.0,
+    "GO018": 23.0,
+    "SGT01": 20.0,
+    "SGM01": 20.0,
+    "GO014": 20.0,
+    "GO021": 18.0,
+    "GO025": 17.0,
+    "GO019": 13.0,
+    "MT002": 13.0,
+    "MT001": 13.0,
+    "GO009": 11.0,
+    "GO022": 11.0,
+    "DF002": 8.0
    },
    "nomes": {
     "GO023": "Parque Anhanguera",
     "GO034": "Palmeiras de Goiás",
-    "GO036": "Núcleo Band. II",
     "SGG03": "Goiânia 03",
-    "GO027": "Vila Nova",
     "GO008": "Vila Brasília",
+    "GO005": "Planaltina",
+    "GO036": "Núcleo Band. II",
+    "GO026": "Plano Piloto",
     "SGA02": "Anápolis 02",
     "GO032": "Praça A",
-    "GO005": "Planaltina",
+    "GO002": "Águas Lindas",
+    "GO027": "Vila Nova",
     "RO001": "Porto Velho",
     "PB001": "João Pessoa",
-    "GO002": "Águas Lindas",
-    "GO030": "Barreiras",
-    "GO026": "Plano Piloto",
     "DF003": "Núcleo Band.",
-    "GSC01": "Sen. Canedo",
+    "GO030": "Barreiras",
     "GO011": "Jataí",
+    "GSC01": "Sen. Canedo",
     "PB002": "Campina Grande",
-    "PE004": "Santo Antão",
     "GO016": "Independência",
     "GO029": "Paracatu",
+    "PE004": "Santo Antão",
     "GO020": "Jardim Ingá",
-    "GO012": "Novo Gama",
-    "GO004": "Santa Rita",
-    "SGRV1": "Rio Verde 03",
-    "DF001": "Paranoá",
     "SGL01": "Luziânia",
     "PE002": "Goiana",
+    "GO012": "Novo Gama",
+    "GO004": "Santa Rita",
     "SGA01": "Anápolis 01",
+    "SGRV1": "Rio Verde 03",
     "GO013": "Studio OralGold",
+    "DF001": "Paranoá",
     "GO015": "Mangalô",
-    "GO007": "Goiânia 02",
-    "GO006": "Goiânia 01",
-    "GO001": "Santo Antônio",
-    "GO003": "Madre Germana",
-    "GO010": "Formosa",
     "GO017": "Quirinópolis",
-    "GO024": "Ceilândia",
-    "GO018": "Goianira",
     "SGI01": "Inhumas",
     "GO028": "Catalão",
-    "SGT01": "Trindade",
-    "GO014": "Itumbiara",
+    "GO001": "Santo Antônio",
     "GO031": "Santo Hilário",
-    "GO021": "Morrinhos",
+    "GO006": "Goiânia 01",
+    "GO010": "Formosa",
+    "GO007": "Goiânia 02",
+    "GO024": "Ceilândia",
+    "GO003": "Madre Germana",
+    "GO018": "Goianira",
+    "SGT01": "Trindade",
     "SGM01": "Maysa",
+    "GO014": "Itumbiara",
+    "GO021": "Morrinhos",
     "GO025": "Castelo Branco",
-    "MT001": "Rondonópolis",
-    "MT002": "Jaciara",
-    "GO009": "Garavelo",
     "GO019": "Vila Concórdia",
+    "MT002": "Jaciara",
+    "MT001": "Rondonópolis",
+    "GO009": "Garavelo",
     "GO022": "Canaã",
     "DF002": "Taguatinga"
    }
