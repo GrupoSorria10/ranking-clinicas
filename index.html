@@ -355,6 +355,7 @@ const CAMPOS={
   crescimento:[["captacao","Captação","n","O importante é avaliar para o indicador subir. Se o paciente não quiser fechar, peça uma pequena entrada ou um boleto programado para aprovar."],
     ["faltaram","Disparo de vídeos e áudios para quem faltou à avaliação","n","Peça para o gerente, ou grave você mesmo, um vídeo que gere muita exclusividade para o paciente comparecer à clínica."],
     ["antecipar","Antecipar avaliações dos dias seguintes","n","Dispare um vídeo dizendo, com exclusividade, que o dono está na clínica hoje e faz questão de oferecer o bônus para o paciente."],
+    ["colaboradores","Avaliação em colaboradores","n","Fazer as avaliações nos próprios colaboradores da clínica."],
     ["acompanhante","Acompanhante","n"],["video","Número de vídeos no grupo da família","n",null,"nao_soma"],["indicacao","Indicação","n"]],
   // Performance de avaliação em três itens separados no acompanhamento (Willian, 22/12/2026).
   pedida:[["feitas","Avaliações feitas","n"],["valor_pedido","Valor total apresentado nas avaliações (R$)","rs"]],
@@ -362,8 +363,8 @@ const CAMPOS={
   ticket:[["fechadas","Pacientes fechados","n"],["valor_fechado","Valor recebido de primeira avaliação (R$)","rs"]],
   pagantes:[["atendimentos","Pacientes totais atendidos na clínica","n"],["recebido","Valor do mapa (R$)","rs"],
     // Informativos (Willian, 22/12/2026): não entram na conta do valor por atendimento.
-    ["liq_aval","Liquidações feitas pelos avaliadores (R$)","rs"],["mel_aval","Melhorias feitas pelos avaliadores (R$)","rs"],
-    ["liq_clin","Liquidações feitas pelos clínicos/especialistas (R$)","rs"],["mel_clin","Melhorias feitas pelos clínicos/especialistas (R$)","rs"]],
+    ["liq_aval","Liquidações feitas pelos avaliadores (quantidade)","n"],["mel_aval","Melhorias feitas pelos avaliadores (quantidade)","n"],
+    ["liq_clin","Liquidações feitas pelos clínicos/especialistas (quantidade)","n"],["mel_clin","Melhorias feitas pelos clínicos/especialistas (quantidade)","n"]],
   reclamacoes:[["n","Reclamações novas hoje","n"]]};
 const SUBT={crescimento:"Primeiras avaliações conseguidas por canal não convencional:"};
 const CAMPOS_PARTE={"Contratação":["feitas","fechadas"],"Ticket":["fechadas","valor_fechado"],"Pedida":["feitas","valor_pedido"]};
@@ -390,7 +391,7 @@ function situacoesHTML(n,sv,lista){lista=lista||[];const op=[["","Situação…"
   if(lista.length)n=lista.length;
   let h=`<div class="ind-s" style="margin-top:6px">A clínica tem ${n} reclamação(ões) no mês. Como está a situação de cada paciente?</div>`;
   for(let i=0;i<n;i++){const l=lista[i], x=(l&&sv.find(y=>y&&y.protocolo===l.protocolo))||(l?{}:sv[i])||{};
-    const nome=l?`${esc(l.paciente||"Paciente")}<small>${esc(l.protocolo)}${l.data?" · "+l.data.slice(8,10)+"/"+l.data.slice(5,7):""}${l.situacao?" · no GRC: "+esc(l.situacao):""}</small>`:`Paciente ${i+1}`;
+    const nome=l?esc(l.paciente||`Paciente ${i+1}`):`Paciente ${i+1}`;  // só o nome do paciente (Willian, 22/12/2026)
     h+=`<div class="reclit"${l?` data-p="${esc(l.protocolo)}"`:""}><b>${nome}</b><select data-s="${i}">${op.map(([v,t])=>`<option value="${v}"${x.s===v?" selected":""}>${t}</option>`).join("")}</select><input data-o="${i}" placeholder="O que foi feito e próximo passo" value="${esc(x.obs||"")}"></div>`;}
   return h;}
 // Resultado na hora (Willian, 22/12/2026): 3º retângulo com contratação, ticket ou pedida do que foi digitado no período.

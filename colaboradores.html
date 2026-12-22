@@ -94,6 +94,10 @@ ul.reg{padding-left:20px;margin:8px 0 0}ul.reg li{margin:6px 0}
     <h1>🏆 Clínica Campeã do Trimestre</h1>
     <p>A clínica em 1º lugar no trimestre premia toda a equipe.</p>
   </div>
+  <div class="card" id="trava" hidden><h2>🔒 Página da campanha</h2><div class="mut">Digite a senha da campanha que você recebeu junto com o link.</div>
+    <form><input id="senha" type="password" autocomplete="current-password" placeholder="Senha" style="width:100%;padding:12px;font-size:1rem;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);margin-top:10px">
+    <button class="btnz" type="submit" style="background:var(--acc);color:#fff;border-color:var(--acc)">Entrar</button><div class="erro" id="senhaMsg" style="margin-top:8px"></div></form></div>
+  <div id="conteudo">
   <div class="sub" id="atual">Carregando…</div>
   <label class="mut" for="minha" style="display:block;margin-top:12px">Minha clínica</label>
   <select id="minha"><option value="">Escolha a sua clínica</option></select>
@@ -107,6 +111,7 @@ ul.reg{padding-left:20px;margin:8px 0 0}ul.reg li{margin:6px 0}
   <div id="v1" hidden></div>
   <div id="v2" hidden></div>
   <div id="v3" hidden></div>
+  </div>
   <div class="ft">Página só para consulta · atualiza de segunda a sábado pela manhã com os dados do último dia trabalhado.</div>
 </div>
 <script>
@@ -262,7 +267,8 @@ function itensSim(c) {
       // Estratégias (Willian, 22/12/2026), as mesmas do acompanhamento do parceiro.
       dicas: [['Captação', 'O importante é avaliar para o indicador subir. Se o paciente não quiser fechar, peça uma pequena entrada ou um boleto programado para aprovar.'],
         ['Vídeos e áudios para quem faltou', 'Peça para o gerente, ou grave você mesmo, um vídeo que gere muita exclusividade para o paciente comparecer à clínica.'],
-        ['Antecipar as avaliações dos próximos dias', 'Dispare um vídeo dizendo, com exclusividade, que o dono está na clínica hoje e faz questão de oferecer o bônus para o paciente.']],
+        ['Antecipar as avaliações dos próximos dias', 'Dispare um vídeo dizendo, com exclusividade, que o dono está na clínica hoje e faz questão de oferecer o bônus para o paciente.'],
+        ['Avaliação em colaboradores', 'Fazer as avaliações nos próprios colaboradores da clínica.']],
       max: need, step: 1, ini: 0, un: v => `${v} primeira(s) avaliação(ões) a mais`, dia: true, old: cr.pts,
       pts: v => (sc.atual + v) >= need + sc.atual ? cr.max : 0});
   }
@@ -370,11 +376,29 @@ function mexe(n, val, quieto) {
 
 function desenha() { simulador(); rankingMes(); rankingTri(); regras(); }
 
-fetch('dados.json?v=' + Date.now()).then(r => r.json()).then(d => {
-  D = d;
-  $('atual').textContent = 'Dados de ' + d.data_br + ' · ' + d.total_clinicas + ' clínicas';
-  preencheSelect(); desenha();
-}).catch(() => { $('atual').innerHTML = '<span class="erro">Não foi possível carregar o ranking agora. Tente de novo em alguns minutos.</span>'; });
+function carrega() {
+  fetch('dados.json?v=' + Date.now()).then(r => r.json()).then(d => {
+    D = d;
+    $('atual').textContent = 'Dados de ' + d.data_br + ' · ' + d.total_clinicas + ' clínicas';
+    preencheSelect(); desenha();
+  }).catch(() => { $('atual').innerHTML = '<span class="erro">Não foi possível carregar o ranking agora. Tente de novo em alguns minutos.</span>'; });
+}
+
+// Senha única da campanha (Willian, 22/12/2026). Só o hash fica no código. Quem já entrou no site dos parceiros neste aparelho não precisa digitar.
+const SENHA_HASH = 'b7c4904dc6d55e8108a2471b748b680e033e0bc3c8cb4ed4dfafb96b6e62c9c7';
+async function hash(t) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+function liberado() { try { return localStorage.getItem('colab_ok') === SENHA_HASH || !!localStorage.getItem('sess') || !!localStorage.getItem('adm'); } catch (e) { return false; } }
+if (liberado()) carrega();
+else {
+  $('trava').hidden = false; $('conteudo').hidden = true;
+  $('trava').querySelector('form').onsubmit = async ev => {
+    ev.preventDefault();
+    const h = await hash($('senha').value.trim().toLowerCase());
+    if (h !== SENHA_HASH) { $('senhaMsg').textContent = 'Senha incorreta. Confira com o seu gestor.'; return; }
+    try { localStorage.setItem('colab_ok', h); } catch (e) {}
+    $('trava').hidden = true; $('conteudo').hidden = false; carrega();
+  };
+}
 </script>
 </body>
 </html>

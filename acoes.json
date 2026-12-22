@@ -6,9 +6,9 @@
    "Consultar todas as financeiras e consignado.",
    "Antes do paciente ir embora, ligar para o gerente ou mandar mensagem no Sorria Coach para propostas atrativas.",
    "Pedir ajuda aos clínicos e especialistas para melhorias e liquidação.",
-   "Captação.",
+   "Captação na porta: abordar quem passa em frente à clínica e convidar para uma avaliação hoje.",
    "Acompanhante.",
-   "Lead quente.",
+   "Lead quente: trabalhar os indicadores, ligando primeiro para quem já mostrou interesse (avaliados que não fecharam, orçamentos em aberto e retornos) e agendando hoje.",
    "Follow up.",
    "Indicação.",
    "Relatório de devedores e implante.",
@@ -21,7 +21,7 @@
   "acoes": [
    "Não deixar o paciente ir embora antes de testar todos os meios de pagamento.",
    "Ir na cadência até a queixa principal. Se ele não quiser, ainda oferecer um benefício para ele abrir a ficha e deixar o desconto salvo.",
-   "Ferramentas de agregar valor.",
+   "Ferramentas de agregar valor: macromodelo, tour pela clínica, álbuns, drive, DIO e Dentai.",
    "Entender a objeção do paciente, ligando para o seu gerente ou mandando no Sorria Coach."
   ]
  },
@@ -41,10 +41,10 @@
  "crescimento": {
   "titulo": "Como trazer mais primeiras avaliações",
   "acoes": [
-   "Captação: fazer os contatos do dia (leads, retornos e pacientes antigos) e agendar avaliação.",
-   "Acompanhante: oferecer a avaliação a todo acompanhante que entrar na clínica hoje.",
-   "Vídeo no grupo da família: pedir ao paciente satisfeito para encaminhar o vídeo da clínica no grupo da família.",
-   "Indicação: pedir indicação a pelo menos 3 pacientes hoje, no momento de maior satisfação."
+   "Captação: o importante é avaliar para o indicador subir. Se o paciente não quiser fechar, peça uma pequena entrada ou um boleto programado para aprovar.",
+   "Vídeos e áudios para quem faltou à avaliação: peça para o gerente, ou grave você mesmo, um vídeo que gere muita exclusividade para o paciente comparecer à clínica.",
+   "Antecipar avaliações dos dias seguintes: dispare um vídeo dizendo, com exclusividade, que o dono está na clínica hoje e faz questão de oferecer o bônus para o paciente.",
+   "Avaliação em colaboradores: fazer as avaliações nos próprios colaboradores da clínica."
   ]
  },
  "pagantes": {
