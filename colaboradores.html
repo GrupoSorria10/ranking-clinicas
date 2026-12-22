@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Clínica Campeã · Grupo Sorria</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--fg:#14181f;--mut:#5f6673;--line:#e3e6eb;--ok:#0f8a5f;--okbg:#e8f6ef;--acc:#1d4ed8;--accbg:#eef3ff;--ouro:#b7791f;--ourobg:#fdf6e3}
+@media (prefers-color-scheme:dark){:root{--bg:#101318;--card:#181c23;--fg:#e9ecf1;--mut:#9aa3b2;--line:#2a303a;--okbg:#10291f;--accbg:#16213b;--ouro:#e0b354;--ourobg:#2a2312}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 -apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-left)) 40px max(16px,env(safe-area-inset-right))}
+.topo{background:var(--acc);color:#fff;border-radius:16px;padding:18px 16px;margin-top:4px}
+.topo .lab{font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.topo h1{font-size:1.5rem;margin:4px 0 4px;line-height:1.2}
+.topo p{margin:0;opacity:.92;font-size:.95rem}
+.sub{color:var(--mut);font-size:.88rem;margin-top:10px}
+.tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0 0}
+.tab{padding:10px 6px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);font:600 .92rem inherit;cursor:pointer;line-height:1.2}
+.tab[aria-selected=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+h2{font-size:1.1rem;margin:0 0 4px}
+.mut{color:var(--mut);font-size:.9rem}
+select{width:100%;padding:12px;font-size:1rem;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+th{font-size:.78rem;color:var(--mut);font-weight:600;text-align:left;padding:6px 6px}
+th.n,td.n{text-align:right;white-space:nowrap}
+td{padding:10px 6px;border-top:1px solid var(--line)}
+td.p{width:2.6em;font-weight:700;color:var(--mut)}
+td.n{font-variant-numeric:tabular-nums}
+td.n b{font-size:1rem}
+tr.eu td{background:var(--accbg)}
+tr.top1 td{background:var(--ourobg)}
+.pod{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+.pod>div{border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;min-width:0;overflow-wrap:anywhere}
+.pod .m{font-size:1.5rem;line-height:1}.pod .c{font-weight:700;font-size:.9rem;margin-top:4px;line-height:1.2}.pod .v{color:var(--mut);font-size:.85rem;margin-top:2px}
+.pod>div:first-child{border-color:var(--ouro);background:var(--ourobg)}
+.aviso{background:var(--accbg);border-radius:12px;padding:12px;font-size:.95rem;margin-top:10px}
+.campea{background:var(--ourobg);border:2px solid var(--ouro);border-radius:14px;padding:14px;margin-top:12px}
+.campea .t{font-weight:800;color:var(--ouro);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.campea .c{font-size:1.3rem;font-weight:800;margin-top:2px}
+.premios{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.premios>div{border:1px solid var(--line);border-radius:12px;padding:12px}
+.premios .v{font-size:1.35rem;font-weight:800;color:var(--ok)}
+.premios .q{font-size:.9rem;color:var(--mut)}
+.premios>div.gr{grid-column:1/-1;background:var(--okbg);border-color:transparent}
+ul.reg{padding-left:20px;margin:8px 0 0}ul.reg li{margin:6px 0}
+.ft{color:var(--mut);font-size:.8rem;margin-top:18px;text-align:center}
+.erro{color:#b91c1c}
+.sm{font-size:.8rem;color:var(--mut);font-weight:500}
+@media (max-width:380px){.tab{font-size:.85rem}td{padding:9px 4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topo">
+    <div class="lab">Campanha Grupo Sorria</div>
+    <h1>🏆 Clínica Campeã do Trimestre</h1>
+    <p>A clínica em 1º lugar no trimestre premia toda a equipe.</p>
+  </div>
+  <div class="sub" id="atual">Carregando…</div>
+  <label class="mut" for="minha" style="display:block;margin-top:12px">Minha clínica (para destacar no ranking)</label>
+  <select id="minha"><option value="">Escolha a sua clínica</option></select>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="t1" aria-selected="true" onclick="aba(1)">Ranking do mês</button>
+    <button class="tab" role="tab" id="t2" aria-selected="false" onclick="aba(2)">Ranking do trimestre</button>
+    <button class="tab" role="tab" id="t3" aria-selected="false" onclick="aba(3)">Prêmios e regras</button>
+  </div>
+  <div id="v1"></div>
+  <div id="v2" hidden></div>
+  <div id="v3" hidden></div>
+  <div class="ft">Página só para consulta · atualiza de segunda a sábado pela manhã com os dados do último dia trabalhado.</div>
+</div>
+<script>
+const INICIO = '2027-01';  // primeiro mês da campanha (1º trimestre de 2027: janeiro a março)
+const MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const PREMIOS = [['Parceiro', 5000, ''], ['Coordenador', 2000, ''], ['Gerente', 1000, ''], ['Colaborador', 500, 'para cada colaborador'], ['Dentista', 500, 'para cada dentista']];
+let D = null, minha = '';
+try { minha = localStorage.getItem('colab_clinica') || ''; } catch (e) {}
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f1 = v => v == null ? '–' : v.toFixed(1).replace('.', ',');
+const rs = v => 'R$ ' + v.toLocaleString('pt-BR');
+const nomeMes = ym => MESES[+ym.slice(5) - 1];
+const medalha = p => p === 1 ? '🥇' : p === 2 ? '🥈' : p === 3 ? '🥉' : p + 'º';
+function trimestre(ym) { const y = +ym.slice(0, 4), q = Math.floor((+ym.slice(5) - 1) / 3); return [1, 2, 3].map(i => y + '-' + String(q * 3 + i).padStart(2, '0')); }
+function anterior(ms) { const y = +ms[0].slice(0, 4), m = +ms[0].slice(5); return trimestre(m === 1 ? (y - 1) + '-12' : y + '-' + String(m - 1).padStart(2, '0')); }
+function nomeTri(ms) { const q = Math.floor((+ms[0].slice(5) - 1) / 3) + 1; return q + 'º trimestre de ' + ms[0].slice(0, 4) + ' (' + nomeMes(ms[0]) + ' a ' + nomeMes(ms[2]) + ')'; }
+
+function aba(n) { [1, 2, 3].forEach(i => { $('t' + i).setAttribute('aria-selected', i === n); $('v' + i).hidden = i !== n; }); }
+
+function linha(pos, nome, id, cols) {
+  const cls = [id === minha ? 'eu' : '', pos === 1 ? 'top1' : ''].join(' ').trim();
+  return `<tr class="${cls}"><td class="p">${medalha(pos)}</td><td>${esc(nome)}${id === minha ? ' <span class="sm">· minha clínica</span>' : ''}</td>${cols}</tr>`;
+}
+
+function podio(lista) {
+  return '<div class="pod">' + lista.slice(0, 3).map((c, i) => `<div><div class="m">${medalha(i + 1)}</div><div class="c">${esc(c.nome)}</div><div class="v">${f1(c.v)}</div></div>`).join('') + '</div>';
+}
+
+function rankingMes() {
+  const lista = D.clinicas.map(c => ({id: c.id, nome: c.nome, v: c.nota})).sort((a, b) => b.v - a.v || a.nome.localeCompare(b.nome));
+  const eu = lista.findIndex(c => c.id === minha);
+  $('v1').innerHTML = `<div class="card"><h2>Ranking geral de ${nomeMes(D.data.slice(0, 7))}</h2>
+    <div class="mut">Nota de 0 a 100 até ${D.data_br} (dia ${D.dia_trabalhado} de ${D.dias_mes} dias trabalhados). Parcial até o fim do mês.</div>
+    ${eu >= 0 ? `<div class="aviso">Sua clínica está em <b>${eu + 1}º lugar</b> no mês, com nota <b>${f1(lista[eu].v)}</b>.</div>` : ''}
+    ${podio(lista)}
+    <table><thead><tr><th></th><th>Clínica</th><th class="n">Nota</th></tr></thead><tbody>
+    ${lista.map((c, i) => linha(i + 1, c.nome, c.id, `<td class="n"><b>${f1(c.v)}</b></td>`)).join('')}
+    </tbody></table></div>`;
+}
+
+// Ranking de um trimestre: média das notas de fechamento dos meses (mês corrente = nota do dia); empate = maior nota no mês mais recente.
+function calcTri(ms) {
+  const H = D.historico_meses || {}, atual = D.data.slice(0, 7);
+  const notasMes = m => m === atual ? Object.fromEntries(D.clinicas.map(c => [c.id, c.nota])) : ((H[m] || {}).notas || {});
+  const nomes = {}; ms.forEach(m => Object.assign(nomes, (H[m] || {}).nomes || {})); D.clinicas.forEach(c => nomes[c.id] = c.nome);
+  const comDado = ms.filter(m => m <= atual && (m === atual || H[m]));
+  const ids = new Set(); comDado.forEach(m => Object.keys(notasMes(m)).forEach(id => ids.add(id)));
+  const lista = [...ids].map(id => {
+    const n = ms.map(m => comDado.includes(m) ? (notasMes(m)[id] ?? null) : null);
+    const val = n.filter(x => x != null);
+    let ult = null; for (let i = n.length - 1; i >= 0; i--) if (n[i] != null) { ult = n[i]; break; }
+    return {id, nome: nomes[id] || id, n, v: val.reduce((a, b) => a + b, 0) / val.length, ult, falta: val.length < comDado.length};
+  }).sort((a, b) => b.v - a.v || (b.ult ?? 0) - (a.ult ?? 0) || a.nome.localeCompare(b.nome));
+  return {lista, comDado, atual};
+}
+
+function tabelaTri(ms, r) {
+  const st = m => m < r.atual ? 'fechado' : m === r.atual ? 'parcial' : 'em breve';
+  const cab = ms.map(m => `<th class="n">${nomeMes(m).slice(0, 3)}<br><span class="sm">${st(m)}</span></th>`).join('');
+  return `<table><thead><tr><th></th><th>Clínica</th>${cab}<th class="n">Média</th></tr></thead><tbody>
+    ${r.lista.map((c, i) => linha(i + 1, c.nome + (c.falta ? ' *' : ''), c.id, c.n.map(x => `<td class="n">${f1(x)}</td>`).join('') + `<td class="n"><b>${f1(c.v)}</b></td>`)).join('')}
+    </tbody></table>${r.lista.some(c => c.falta) ? '<div class="mut" style="margin-top:8px">* Clínica sem nota em algum mês do trimestre: a média usa só os meses com nota.</div>' : ''}`;
+}
+
+function comoTri(ms) {
+  const [a, b, c] = ms.map(m => nomeMes(m));
+  return `<div class="card"><h2>Como é calculada a nota do trimestre</h2><ul class="reg">
+    <li>Todo mês a clínica tem uma nota de 0 a 100 no ranking geral, somando os 6 indicadores (veja em "Prêmios e regras").</li>
+    <li>A nota do mês que conta é a do <b>último dia trabalhado</b> do mês (a nota de fechamento).</li>
+    <li>A nota do trimestre é a <b>média das três notas de fechamento</b>, todas com o mesmo peso.</li>
+    <li>Enquanto o mês não termina, ele entra com a nota do dia, que ainda pode subir ou cair.</li>
+    <li>Empate: vence a clínica com a maior nota em ${c}.</li></ul>
+    <div class="aviso"><b>Exemplo:</b> ${a} fechou com 80,0, ${b} com 70,0 e ${c} com 90,0.<br>Nota do trimestre = (80,0 + 70,0 + 90,0) ÷ 3 = <b>80,0</b>.</div>
+    <div class="mut" style="margin-top:10px">Um mês fraco pesa no trimestre, mas dá para recuperar nos outros dois: cada mês vale um terço do resultado.</div></div>`;
+}
+
+function rankingTri() {
+  const atual = D.data.slice(0, 7);
+  if (atual < INICIO) {
+    const ms = trimestre(INICIO);
+    $('v2').innerHTML = `<div class="card"><h2>${nomeTri(ms)}</h2>
+      <div class="aviso">A campanha começa em <b>1º de janeiro de 2027</b>. O ranking do trimestre aparece aqui a partir dos primeiros dados de janeiro.</div>
+      <div class="mut" style="margin-top:10px">Enquanto isso, acompanhe o ranking de ${nomeMes(atual)} na aba "Ranking do mês": é a mesma nota que vai contar na campanha.</div></div>` + comoTri(ms);
+    return;
+  }
+  const ms = trimestre(atual), r = calcTri(ms);
+  let html = '';
+  const ant = anterior(ms);
+  if (ant[0] >= INICIO && (D.historico_meses || {})[ant[2]]) {
+    const ra = calcTri(ant), c = ra.lista[0];
+    if (c) html += `<div class="campea"><div class="t">Campeã do ${nomeTri(ant)}</div><div class="c">🏆 ${esc(c.nome)}</div><div class="mut">Média ${f1(c.v)}</div></div>`;
+  }
+  const eu = r.lista.findIndex(c => c.id === minha);
+  html += `<div class="card"><h2>${nomeTri(ms)}</h2>
+    <div class="mut">Média das notas de fechamento de cada mês. O mês em andamento entra com a nota do dia (${D.data_br}). Empate: vence a maior nota no último mês.</div>
+    ${eu >= 0 ? `<div class="aviso">Sua clínica está em <b>${eu + 1}º lugar</b> no trimestre, com média <b>${f1(r.lista[eu].v)}</b>.</div>` : ''}
+    ${r.lista[0] ? `<div class="campea"><div class="t">Em 1º lugar até agora</div><div class="c">🏆 ${esc(r.lista[0].nome)}</div><div class="mut">Média ${f1(r.lista[0].v)} · resultado final depois do fechamento de ${nomeMes(ms[2])}</div></div>` : ''}
+    ${tabelaTri(ms, r)}</div>` + comoTri(ms);
+  $('v2').innerHTML = html;
+}
+
+function regras() {
+  $('v3').innerHTML = `<div class="card"><h2>Prêmio da clínica campeã</h2>
+    <div class="mut">Para a clínica em 1º lugar no ranking geral do trimestre.</div>
+    <div class="premios">${PREMIOS.map((p, i) => `<div${i === 0 ? ' class="gr"' : ''}><div class="q">${p[0]}</div><div class="v">${rs(p[1])}</div>${p[2] ? `<div class="q">${p[2]}</div>` : ''}</div>`).join('')}</div></div>
+    <div class="card"><h2>Como funciona</h2><ul class="reg">
+      <li>Vale para todas as clínicas do ranking dos parceiros do Grupo Sorria.</li>
+      <li>A análise é trimestral. O primeiro trimestre vai de janeiro a março de 2027.</li>
+      <li>Cada mês tem o seu ranking geral, com a nota da clínica de 0 a 100.</li>
+      <li>No trimestre, conta a média das notas de fechamento dos três meses, todos com o mesmo peso.</li>
+      <li>Empate: vence a clínica com a maior nota no último mês do trimestre.</li>
+      <li>Durante o mês a nota é parcial e muda a cada dia. A nota que conta é a do último dia trabalhado do mês.</li>
+    </ul></div>
+    <div class="card"><h2>Como é calculada a nota da clínica</h2><ul class="reg">
+      <li><b>Faturamento</b> (até 30 pontos): a clínica no ritmo do objetivo do mês.</li>
+      <li><b>Performance de avaliação</b> (até 20): contratação, ticket e pedida das avaliações.</li>
+      <li><b>Crescimento de avaliação</b> (até 15): mais primeiras avaliações que no mês anterior.</li>
+      <li><b>Pagamento por atendimento</b> (até 15): valor recebido por paciente atendido.</li>
+      <li><b>Avaliação do Google</b> (até 10): avaliações 5★ no ritmo do plano.</li>
+      <li><b>Reclamações</b> (até 10): cada reclamação no mês tira 2 pontos.</li>
+    </ul><div class="mut" style="margin-top:8px">Cada pessoa da equipe ajuda: atender bem, pedir a avaliação 5★, registrar todo pagamento e evitar reclamação somam pontos para a clínica.</div></div>`;
+}
+
+function preencheSelect() {
+  const s = $('minha');
+  s.innerHTML = '<option value="">Escolha a sua clínica</option>' + D.clinicas.slice().sort((a, b) => a.nome.localeCompare(b.nome)).map(c => `<option value="${c.id}"${c.id === minha ? ' selected' : ''}>${esc(c.nome)}</option>`).join('');
+  s.onchange = () => { minha = s.value; try { localStorage.setItem('colab_clinica', minha); } catch (e) {} desenha(); };
+}
+
+function desenha() { rankingMes(); rankingTri(); regras(); }
+
+fetch('dados.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  D = d;
+  $('atual').textContent = 'Dados de ' + d.data_br + ' · ' + d.total_clinicas + ' clínicas';
+  preencheSelect(); desenha();
+}).catch(() => { $('atual').innerHTML = '<span class="erro">Não foi possível carregar o ranking agora. Tente de novo em alguns minutos.</span>'; });
+</script>
+</body>
+</html>
