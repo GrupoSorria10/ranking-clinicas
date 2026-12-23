@@ -398,7 +398,7 @@ function situacoesHTML(n,sv,lista){lista=lista||[];const op=[["","Situação…"
 const CALC={contratacao:["Contratação",g=>g("feitas")?[g("fechadas")/g("feitas")*100,0.65*100,x=>fmt(x)+"%"]:null],
   ticket:["Ticket",g=>g("fechadas")?[g("valor_fechado")/g("fechadas"),1621,rs0]:null],
   pedida:["Pedida",g=>g("feitas")?[g("valor_pedido")/g("feitas"),4500,rs0]:null],
-  faturamento:["Total faturado",(g,a,box)=>{const t=CAMPOS.faturamento.filter(x=>x[2]!=="sn").reduce((s,x)=>s+g(x[0]),0),m=box.dataset.modo,e=m?(m==="dissolver"?a.dia:a.hoje)*a.frac:null;return [t,e,rs0];}],
+  // Total faturado removido do report (Willian, 23/12/2026: "pode tirar essa parte").
   google:["Total de avaliações 5★",(g,a)=>[CAMPOS.google.reduce((s,x)=>s+g(x[0]),0),(a.n||0)*(a.frac||1),fmt]],
   pagantes:["Por atendimento",(g,a)=>g("atendimentos")?[g("recebido")/g("atendimentos"),(a&&a.rs_at)||300,rs0]:null]};
 function atualizaCalc(box){const k=box.dataset.k,c=CALC[k],el=box.querySelector("[data-calc]");if(!c||!el)return;
