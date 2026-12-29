@@ -1,8 +1,8 @@
 {
- "data": "2026-12-24",
- "data_br": "24/12/2026",
+ "data": "2026-12-28",
+ "data_br": "28/12/2026",
  "mes": "dezembro",
- "dia_trabalhado": 20,
+ "dia_trabalhado": 22,
  "dias_mes": 24,
  "obj": {
   "contr": 65,
@@ -25,10 +25,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "88% do ritmo do objetivo",
+     "status": "84% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 29272
+      "rs": 39543
      }
     },
     "avaliacao": {
@@ -36,7 +36,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 48,4% (objetivo 65%)",
+     "status": "Abaixo: contratação 48,6% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -44,7 +44,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "48,4% (objetivo 65%)",
+       "status": "48,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -52,7 +52,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.190 (objetivo R$ 1.621)",
+       "status": "R$ 2.073 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -60,7 +60,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.400 (objetivo R$ 4.500)",
+       "status": "R$ 5.939 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -70,10 +70,10 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 3 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 3 avaliação(ões) 5★ no Google.",
+     "status": "Faltam 4 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 4 avaliação(ões) 5★ no Google.",
      "alvo": {
-      "n": 3
+      "n": 4
      }
     },
     "reclamacoes": {
@@ -89,8 +89,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-41% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 56 para +10%).",
+     "status": "-39% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 57 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -100,7 +100,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 303 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 301 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -111,24 +111,24 @@
    },
    "sim": {
     "aval": {
-     "n": 64,
-     "contr": 48.4
+     "n": 70,
+     "contr": 48.6
     },
     "fat": {
-     "hoje": 29272,
-     "dia": 13783,
-     "media": 7588
+     "hoje": 39543,
+     "dia": 24082,
+     "media": 7215
     },
     "google": {
-     "falta": 3
+     "falta": 4
     },
     "cre": {
-     "atual": 64,
-     "anterior": 109
+     "atual": 70,
+     "anterior": 115
     },
     "recl": 2
    },
-   "posicao": 29
+   "posicao": 30
   },
   {
    "id": "SGA02",
@@ -142,7 +142,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "106% do ritmo do objetivo",
+     "status": "108% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -150,7 +150,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 58,2% (objetivo 65%)",
+     "status": "Abaixo: contratação 59,6% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -158,7 +158,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "58,2% (objetivo 65%)",
+       "status": "59,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -166,7 +166,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.566 (objetivo R$ 1.621)",
+       "status": "R$ 2.456 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -174,7 +174,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.246 (objetivo R$ 4.500)",
+       "status": "R$ 5.419 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -200,10 +200,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+4% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "-2% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%).",
      "alvo": {
-      "n": 4
+      "n": 6
      }
     },
     "pagantes": {
@@ -211,52 +211,55 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 306 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 326 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%)."
    },
    "sim": {
     "aval": {
-     "n": 55,
-     "contr": 58.2
+     "n": 57,
+     "contr": 59.6
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 55,
-     "anterior": 53
+     "atual": 57,
+     "anterior": 58
     },
     "recl": 0
    },
-   "posicao": 9
+   "posicao": 8
   },
   {
    "id": "GO030",
    "nome": "Barreiras",
    "gerencia": "Nathan",
-   "nota": 75.0,
-   "atencao": false,
+   "nota": 45.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "107% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "99% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,3 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 4940
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: ticket 44% do objetivo; pedida 80% do objetivo",
+     "status": "Abaixo: ticket 43% do objetivo; pedida 80% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -264,7 +267,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "65,0% (objetivo 65%)",
+       "status": "65,6% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -272,7 +275,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 714 (objetivo R$ 1.621)",
+       "status": "R$ 696 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -280,7 +283,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 3.603 (objetivo R$ 4.500)",
+       "status": "R$ 3.606 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -306,7 +309,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+18% de primeiras avaliações sobre o mês anterior",
+     "status": "+17% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -314,47 +317,52 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 199 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 804.",
+     "status": "R$ 198 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.422.",
      "alvo": {
-      "rs_at": 804
+      "rs_at": 1422
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,3 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 117,
-     "contr": 65.0
+     "n": 122,
+     "contr": 65.6
+    },
+    "fat": {
+     "hoje": 4940,
+     "dia": 4428,
+     "media": 3870
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 117,
-     "anterior": 99
+     "atual": 122,
+     "anterior": 104
     },
     "recl": 0
    },
-   "posicao": 12
+   "posicao": 21
   },
   {
    "id": "PB002",
    "nome": "Campina Grande",
    "gerencia": "Luiz",
-   "nota": 60.0,
-   "atencao": false,
+   "nota": 58.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "124% do ritmo do objetivo",
+     "status": "116% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -362,7 +370,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: ticket 77% do objetivo; pedida 86% do objetivo",
+     "status": "Abaixo: ticket 78% do objetivo; pedida 85% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -370,7 +378,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "66,4% (objetivo 65%)",
+       "status": "66,7% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -378,7 +386,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.251 (objetivo R$ 1.621)",
+       "status": "R$ 1.259 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -386,7 +394,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 3.855 (objetivo R$ 4.500)",
+       "status": "R$ 3.829 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -402,18 +410,18 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação."
+     "pts": 8,
+     "ok": false,
+     "status": "1 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 21 para +10%).",
+     "status": "-24% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 50 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -423,33 +431,33 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 293 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 337.",
+     "status": "R$ 286 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 453.",
      "alvo": {
-      "rs_at": 337
+      "rs_at": 453
      }
     }
    },
    "missao": {
     "indicador": "pagantes",
     "nome": "Pagamento por atendimento",
-    "texto": "Hoje: cada atendimento precisa render R$ 337."
+    "texto": "Hoje: cada atendimento precisa render R$ 453."
    },
    "sim": {
     "aval": {
-     "n": 107,
-     "contr": 66.4
+     "n": 111,
+     "contr": 66.7
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 107,
-     "anterior": 116
+     "atual": 111,
+     "anterior": 146
     },
-    "recl": 0
+    "recl": 1
    },
-   "posicao": 18
+   "posicao": 12
   },
   {
    "id": "GO022",
@@ -463,10 +471,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "56% do ritmo do objetivo",
+     "status": "53% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 90231
+      "rs": 105653
      }
     },
     "avaliacao": {
@@ -474,7 +482,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 54,6% (objetivo 65%); ticket 39% do objetivo",
+     "status": "Abaixo: contratação 53,5% (objetivo 65%); ticket 39% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -482,7 +490,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "54,6% (objetivo 65%)",
+       "status": "53,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -508,7 +516,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 10 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 9 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -527,10 +535,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+7% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "+1% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%).",
      "alvo": {
-      "n": 4
+      "n": 6
      }
     },
     "pagantes": {
@@ -538,44 +546,44 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 176 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 920.",
+     "status": "R$ 177 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.657.",
      "alvo": {
-      "rs_at": 920
+      "rs_at": 1657
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%)."
    },
    "sim": {
     "aval": {
-     "n": 97,
-     "contr": 54.6
+     "n": 99,
+     "contr": 53.5
     },
     "fat": {
-     "hoje": 90231,
-     "dia": 29534,
-     "media": 5254
+     "hoje": 105653,
+     "dia": 57477,
+     "media": 4921
     },
     "google": {
-     "falta": 10
+     "falta": 9
     },
     "cre": {
-     "atual": 97,
-     "anterior": 91
+     "atual": 99,
+     "anterior": 98
     },
     "recl": 1
    },
-   "posicao": 50
+   "posicao": 49
   },
   {
    "id": "GO025",
    "nome": "Castelo Branco",
    "gerencia": "Alef",
-   "nota": 20.0,
+   "nota": 35.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -583,10 +591,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "42% do ritmo do objetivo",
+     "status": "49% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 81705
+      "rs": 79518
      }
     },
     "avaliacao": {
@@ -594,7 +602,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 47,2% (objetivo 65%)",
+     "status": "Abaixo: contratação 44,2% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -602,7 +610,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "47,2% (objetivo 65%)",
+       "status": "44,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -610,7 +618,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.487 (objetivo R$ 1.621)",
+       "status": "R$ 2.625 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -618,7 +626,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.362 (objetivo R$ 4.500)",
+       "status": "R$ 6.092 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -628,7 +636,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 21 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 23 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -645,51 +653,48 @@
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "+6% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 2 primeira(s) avaliação(ões) a mais que a média do dia.",
-     "alvo": {
-      "n": 2
-     }
+     "pts": 15,
+     "ok": true,
+     "status": "+10% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
      "nome": "Pagamento por atendimento",
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 232 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 642.",
+     "status": "R$ 278 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 540.",
      "alvo": {
-      "rs_at": 642
+      "rs_at": 540
      }
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 2 primeira(s) avaliação(ões) a mais que a média do dia."
+    "indicador": "pagantes",
+    "nome": "Pagamento por atendimento",
+    "texto": "Hoje: cada atendimento precisa render R$ 540."
    },
    "sim": {
     "aval": {
-     "n": 36,
-     "contr": 47.2
+     "n": 43,
+     "contr": 44.2
     },
     "fat": {
-     "hoje": 81705,
-     "dia": 25287,
-     "media": 2720
+     "hoje": 79518,
+     "dia": 43000,
+     "media": 3162
     },
     "google": {
-     "falta": 21
+     "falta": 23
     },
     "cre": {
-     "atual": 36,
-     "anterior": 34
+     "atual": 43,
+     "anterior": 39
     },
     "recl": 0
    },
-   "posicao": 43
+   "posicao": 26
   },
   {
    "id": "GO028",
@@ -703,10 +708,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "57% do ritmo do objetivo",
+     "status": "52% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 62409
+      "rs": 74672
      }
     },
     "avaliacao": {
@@ -714,7 +719,7 @@
      "max": 20,
      "pts": 13,
      "ok": false,
-     "status": "Abaixo: ticket 95% do objetivo",
+     "status": "Abaixo: ticket 92% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -722,7 +727,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "81,3% (objetivo 65%)",
+       "status": "79,4% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -730,7 +735,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.535 (objetivo R$ 1.621)",
+       "status": "R$ 1.491 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -738,7 +743,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 10.410 (objetivo R$ 4.500)",
+       "status": "R$ 10.091 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -767,10 +772,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+7% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "-13% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%).",
      "alvo": {
-      "n": 1
+      "n": 6
      }
     },
     "pagantes": {
@@ -778,34 +783,34 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 261 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 493.",
+     "status": "R$ 259 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 748.",
      "alvo": {
-      "rs_at": 493
+      "rs_at": 748
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%)."
    },
    "sim": {
     "aval": {
-     "n": 32,
-     "contr": 81.3
+     "n": 34,
+     "contr": 79.4
     },
     "fat": {
-     "hoje": 62409,
-     "dia": 20463,
-     "media": 3685
+     "hoje": 74672,
+     "dia": 40577,
+     "media": 3382
     },
     "google": {
      "falta": 26
     },
     "cre": {
-     "atual": 32,
-     "anterior": 30
+     "atual": 34,
+     "anterior": 39
     },
     "recl": 0
    },
@@ -823,10 +828,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "82% do ritmo do objetivo",
+     "status": "81% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 38654
+      "rs": 44758
      }
     },
     "avaliacao": {
@@ -834,7 +839,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 62,0% (objetivo 65%); ticket 72% do objetivo",
+     "status": "Abaixo: contratação 61,3% (objetivo 65%); ticket 80% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -842,7 +847,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "62,0% (objetivo 65%)",
+       "status": "61,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -850,7 +855,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.164 (objetivo R$ 1.621)",
+       "status": "R$ 1.300 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -858,7 +863,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.456 (objetivo R$ 4.500)",
+       "status": "R$ 5.388 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -884,8 +889,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-15% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
+     "status": "-17% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 26 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -895,34 +900,34 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 281 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 397.",
+     "status": "R$ 291 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 394.",
      "alvo": {
-      "rs_at": 397
+      "rs_at": 394
      }
     }
    },
    "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": ""
+    "indicador": "pagantes",
+    "nome": "Pagamento por atendimento",
+    "texto": "Hoje: cada atendimento precisa render R$ 394."
    },
    "sim": {
     "aval": {
-     "n": 71,
-     "contr": 62.0
+     "n": 80,
+     "contr": 61.3
     },
     "fat": {
-     "hoje": 38654,
-     "dia": 16104,
-     "media": 7083
+     "hoje": 44758,
+     "dia": 26672,
+     "media": 6943
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 71,
-     "anterior": 84
+     "atual": 80,
+     "anterior": 96
     },
     "recl": 0
    },
@@ -940,10 +945,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "93% do ritmo do objetivo",
-     "hoje": "Faturar hoje 2,5 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "95% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,3 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 15673
+      "rs": 14556
      }
     },
     "avaliacao": {
@@ -951,7 +956,7 @@
      "max": 20,
      "pts": 0,
      "ok": false,
-     "status": "Abaixo: contratação 49,0% (objetivo 65%); ticket 66% do objetivo; pedida 74% do objetivo",
+     "status": "Abaixo: contratação 49,0% (objetivo 65%); ticket 67% do objetivo; pedida 86% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -967,7 +972,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.078 (objetivo R$ 1.621)",
+       "status": "R$ 1.088 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -975,7 +980,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 3.345 (objetivo R$ 4.500)",
+       "status": "R$ 3.859 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -1004,7 +1009,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+28% de primeiras avaliações sobre o mês anterior",
+     "status": "+26% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -1012,44 +1017,44 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 199 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 804.",
+     "status": "R$ 212 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.273.",
      "alvo": {
-      "rs_at": 804
+      "rs_at": 1273
      }
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 2,5 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Faturar hoje 2,3 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 96,
+     "n": 102,
      "contr": 49.0
     },
     "fat": {
-     "hoje": 15673,
-     "dia": 8877,
-     "media": 6158
+     "hoje": 14556,
+     "dia": 10583,
+     "media": 6250
     },
     "google": {
      "falta": 2
     },
     "cre": {
-     "atual": 96,
-     "anterior": 75
+     "atual": 102,
+     "anterior": 81
     },
     "recl": 0
    },
-   "posicao": 32
+   "posicao": 33
   },
   {
    "id": "GO009",
    "nome": "Garavelo",
    "gerencia": "Jéssica",
-   "nota": 11.0,
+   "nota": 9.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1057,10 +1062,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "90% do ritmo do objetivo",
+     "status": "86% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 44688
+      "rs": 61486
      }
     },
     "avaliacao": {
@@ -1068,7 +1073,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 52,5% (objetivo 65%); ticket 77% do objetivo",
+     "status": "Abaixo: contratação 51,9% (objetivo 65%); ticket 76% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -1076,7 +1081,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "52,5% (objetivo 65%)",
+       "status": "51,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -1084,7 +1089,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.255 (objetivo R$ 1.621)",
+       "status": "R$ 1.227 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -1092,7 +1097,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.252 (objetivo R$ 4.500)",
+       "status": "R$ 5.315 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1102,7 +1107,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 131 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 140 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -1111,18 +1116,18 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 6,
      "ok": false,
-     "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
+     "status": "2 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 2 reclamações do mês com os pacientes para poder tirá-las."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-13% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 47 para +10%).",
+     "status": "-15% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 56 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -1133,9 +1138,9 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 207 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 767.",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.327.",
      "alvo": {
-      "rs_at": 767
+      "rs_at": 1327
      }
     }
    },
@@ -1146,24 +1151,24 @@
    },
    "sim": {
     "aval": {
-     "n": 181,
-     "contr": 52.5
+     "n": 189,
+     "contr": 51.9
     },
     "fat": {
-     "hoje": 44688,
-     "dia": 22656,
-     "media": 13844
+     "hoje": 61486,
+     "dia": 38399,
+     "media": 13214
     },
     "google": {
-     "falta": 131
+     "falta": 140
     },
     "cre": {
-     "atual": 181,
-     "anterior": 207
+     "atual": 189,
+     "anterior": 222
     },
-    "recl": 1
+    "recl": 2
    },
-   "posicao": 49
+   "posicao": 52
   },
   {
    "id": "PE002",
@@ -1177,10 +1182,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "78% do ritmo do objetivo",
+     "status": "84% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 28571
+      "rs": 23407
      }
     },
     "avaliacao": {
@@ -1188,7 +1193,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: ticket 85% do objetivo; pedida 55% do objetivo",
+     "status": "Abaixo: ticket 83% do objetivo; pedida 72% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -1196,7 +1201,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "72,9% (objetivo 65%)",
+       "status": "73,8% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1204,7 +1209,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.375 (objetivo R$ 1.621)",
+       "status": "R$ 1.339 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -1212,7 +1217,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 2.486 (objetivo R$ 4.500)",
+       "status": "R$ 3.235 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -1238,8 +1243,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-3% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%).",
+     "status": "-6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 11 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -1249,7 +1254,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 305 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 339 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -1260,30 +1265,30 @@
    },
    "sim": {
     "aval": {
-     "n": 59,
-     "contr": 72.9
+     "n": 65,
+     "contr": 73.8
     },
     "fat": {
-     "hoje": 28571,
-     "dia": 11056,
-     "media": 4050
+     "hoje": 23407,
+     "dia": 14312,
+     "media": 4391
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 59,
-     "anterior": 61
+     "atual": 65,
+     "anterior": 69
     },
     "recl": 0
    },
-   "posicao": 24
+   "posicao": 22
   },
   {
    "id": "GO018",
    "nome": "Goianira",
    "gerencia": "Alef",
-   "nota": 13.0,
+   "nota": 28.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -1291,10 +1296,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "98% do ritmo do objetivo",
-     "hoje": "Faturar hoje 1,3 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "92% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 8942
+      "rs": 18323
      }
     },
     "avaliacao": {
@@ -1302,7 +1307,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 52,9% (objetivo 65%); ticket 99% do objetivo",
+     "status": "Abaixo: contratação 51,0% (objetivo 65%); ticket 94% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -1310,7 +1315,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "52,9% (objetivo 65%)",
+       "status": "51,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -1318,7 +1323,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.598 (objetivo R$ 1.621)",
+       "status": "R$ 1.522 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -1326,245 +1331,8 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.043 (objetivo R$ 4.500)",
+       "status": "R$ 6.215 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 4 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: 4 avaliação(ões) 5★ no Google.",
-     "alvo": {
-      "n": 4
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "+9% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
-     "alvo": {
-      "n": 1
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 186 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 872.",
-     "alvo": {
-      "rs_at": 872
-     }
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": "Faturar hoje 1,3 vez(es) a média diária da clínica para voltar ao ritmo."
-   },
-   "sim": {
-    "aval": {
-     "n": 87,
-     "contr": 52.9
-    },
-    "fat": {
-     "hoje": 8942,
-     "dia": 7340,
-     "media": 6699
-    },
-    "google": {
-     "falta": 4
-    },
-    "cre": {
-     "atual": 87,
-     "anterior": 80
-    },
-    "recl": 0
-   },
-   "posicao": 47
-  },
-  {
-   "id": "GO006",
-   "nome": "Goiânia 01",
-   "gerencia": "Murilo",
-   "nota": 26.0,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "88% do ritmo do objetivo",
-     "hoje": "",
-     "alvo": {
-      "rs": 46502
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 3,
-     "ok": false,
-     "status": "Abaixo: contratação 64,1% (objetivo 65%); ticket 87% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 0,
-       "ok": false,
-       "status": "64,1% (objetivo 65%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 0,
-       "ok": false,
-       "status": "R$ 1.408 (objetivo R$ 1.621)",
-       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 6.119 (objetivo R$ 4.500)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 81 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 8,
-     "ok": false,
-     "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-6% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 16 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "R$ 327 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": ""
-   },
-   "sim": {
-    "aval": {
-     "n": 92,
-     "contr": 64.1
-    },
-    "fat": {
-     "hoje": 46502,
-     "dia": 21834,
-     "media": 11967
-    },
-    "google": {
-     "falta": 81
-    },
-    "cre": {
-     "atual": 92,
-     "anterior": 98
-    },
-    "recl": 1
-   },
-   "posicao": 31
-  },
-  {
-   "id": "GO007",
-   "nome": "Goiânia 02",
-   "gerencia": "Murilo",
-   "nota": 25.0,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 0,
-     "ok": false,
-     "status": "83% do ritmo do objetivo",
-     "hoje": "",
-     "alvo": {
-      "rs": 57457
-     }
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 0,
-     "ok": false,
-     "status": "Abaixo: contratação 58,0% (objetivo 65%); ticket 99% do objetivo; pedida 95% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 0,
-       "ok": false,
-       "status": "58,0% (objetivo 65%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 0,
-       "ok": false,
-       "status": "R$ 1.599 (objetivo R$ 1.621)",
-       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 0,
-       "ok": false,
-       "status": "R$ 4.288 (objetivo R$ 4.500)",
-       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
     },
@@ -1592,7 +1360,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+19% de primeiras avaliações sobre o mês anterior",
+     "status": "+17% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -1600,60 +1368,63 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 258 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 511.",
+     "status": "R$ 181 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.608.",
      "alvo": {
-      "rs_at": 511
+      "rs_at": 1608
      }
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": ""
+    "texto": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 119,
-     "contr": 58.0
+     "n": 96,
+     "contr": 51.0
     },
     "fat": {
-     "hoje": 57457,
-     "dia": 24232,
-     "media": 10942
+     "hoje": 18323,
+     "dia": 12564,
+     "media": 6282
     },
     "google": {
      "falta": 7
     },
     "cre": {
-     "atual": 119,
-     "anterior": 100
+     "atual": 96,
+     "anterior": 82
     },
     "recl": 0
    },
-   "posicao": 33
+   "posicao": 32
   },
   {
-   "id": "SGG03",
-   "nome": "Goiânia 03",
-   "gerencia": "Paulo",
-   "nota": 84.0,
-   "atencao": false,
+   "id": "GO006",
+   "nome": "Goiânia 01",
+   "gerencia": "Murilo",
+   "nota": 31.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "117% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "97% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,8 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 23265
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 55,9% (objetivo 65%)",
+     "status": "Abaixo: contratação 62,3% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -1661,7 +1432,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "55,9% (objetivo 65%)",
+       "status": "62,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -1669,7 +1440,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.033 (objetivo R$ 1.621)",
+       "status": "R$ 1.693 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1677,110 +1448,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.379 (objetivo R$ 4.500)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 4,
-     "ok": false,
-     "status": "3 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação nova e resolver as 3 reclamações do mês com os pacientes para poder tirá-las."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "+12% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 15,
-     "ok": true,
-     "status": "R$ 337 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
-    }
-   },
-   "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-   },
-   "sim": {
-    "aval": {
-     "n": 170,
-     "contr": 55.9
-    },
-    "google": {
-     "falta": 0
-    },
-    "cre": {
-     "atual": 170,
-     "anterior": 152
-    },
-    "recl": 3
-   },
-   "posicao": 3
-  },
-  {
-   "id": "GO016",
-   "nome": "Independência",
-   "gerencia": "Paulo",
-   "nota": 58.0,
-   "atencao": true,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "105% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 3,
-     "ok": false,
-     "status": "Abaixo: contratação 55,9% (objetivo 65%); ticket 54% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 0,
-       "ok": false,
-       "status": "55,9% (objetivo 65%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 0,
-       "ok": false,
-       "status": "R$ 870 (objetivo R$ 1.621)",
-       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 4.871 (objetivo R$ 4.500)",
+       "status": "R$ 6.117 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1790,10 +1458,127 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 11 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 53 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 6,
+     "ok": false,
+     "status": "2 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 2 reclamações do mês com os pacientes para poder tirá-las."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-3% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 366 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,8 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "sim": {
+    "aval": {
+     "n": 106,
+     "contr": 62.3
+    },
+    "fat": {
+     "hoje": 23265,
+     "dia": 18438,
+     "media": 13172
+    },
+    "google": {
+     "falta": 53
+    },
+    "cre": {
+     "atual": 106,
+     "anterior": 109
+    },
+    "recl": 2
+   },
+   "posicao": 29
+  },
+  {
+   "id": "GO007",
+   "nome": "Goiânia 02",
+   "gerencia": "Murilo",
+   "nota": 32.0,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "92% do ritmo do objetivo",
+     "hoje": "",
+     "alvo": {
+      "rs": 36646
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 7,
+     "ok": false,
+     "status": "Abaixo: contratação 60,5% (objetivo 65%); pedida 95% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 0,
+       "ok": false,
+       "status": "60,5% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 1.662 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 0,
+       "ok": false,
+       "status": "R$ 4.264 (objetivo R$ 4.500)",
+       "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 4 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 4 avaliação(ões) 5★ no Google.",
+     "alvo": {
+      "n": 4
      }
     },
     "reclamacoes": {
@@ -1809,7 +1594,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+12% de primeiras avaliações sobre o mês anterior",
+     "status": "+21% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -1817,11 +1602,119 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 205 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 775.",
+     "status": "R$ 300 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 305.",
      "alvo": {
-      "rs_at": 775
+      "rs_at": 305
      }
+    }
+   },
+   "missao": {
+    "indicador": "pagantes",
+    "nome": "Pagamento por atendimento",
+    "texto": "Hoje: cada atendimento precisa render R$ 305."
+   },
+   "sim": {
+    "aval": {
+     "n": 129,
+     "contr": 60.5
+    },
+    "fat": {
+     "hoje": 36646,
+     "dia": 24901,
+     "media": 12090
+    },
+    "google": {
+     "falta": 4
+    },
+    "cre": {
+     "atual": 129,
+     "anterior": 107
+    },
+    "recl": 0
+   },
+   "posicao": 28
+  },
+  {
+   "id": "SGG03",
+   "nome": "Goiânia 03",
+   "gerencia": "Paulo",
+   "nota": 82.0,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "109% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 10,
+     "ok": false,
+     "status": "Abaixo: contratação 55,1% (objetivo 65%)",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 0,
+       "ok": false,
+       "status": "55,1% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 2.015 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 5.309 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 10,
+     "ok": true,
+     "status": "No ritmo do plano de notas",
+     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 2,
+     "ok": false,
+     "status": "4 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 4 reclamações do mês com os pacientes para poder tirá-las."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "+14% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 331 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -1831,19 +1724,139 @@
    },
    "sim": {
     "aval": {
-     "n": 136,
-     "contr": 55.9
+     "n": 178,
+     "contr": 55.1
     },
     "google": {
-     "falta": 11
+     "falta": 0
     },
     "cre": {
-     "atual": 136,
-     "anterior": 121
+     "atual": 178,
+     "anterior": 156
     },
-    "recl": 0
+    "recl": 4
    },
-   "posicao": 19
+   "posicao": 3
+  },
+  {
+   "id": "GO016",
+   "nome": "Independência",
+   "gerencia": "Paulo",
+   "nota": 11.0,
+   "atencao": true,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 0,
+     "ok": false,
+     "status": "98% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,4 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 10470
+     }
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 3,
+     "ok": false,
+     "status": "Abaixo: contratação 57,2% (objetivo 65%); ticket 53% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 0,
+       "ok": false,
+       "status": "57,2% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 0,
+       "ok": false,
+       "status": "R$ 858 (objetivo R$ 1.621)",
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 4.929 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 15 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 8,
+     "ok": false,
+     "status": "1 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "+10% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "alvo": {
+      "n": 1
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 205 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.344.",
+     "alvo": {
+      "rs_at": 1344
+     }
+    }
+   },
+   "missao": {
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,4 vez(es) a média diária da clínica para voltar ao ritmo."
+   },
+   "sim": {
+    "aval": {
+     "n": 145,
+     "contr": 57.2
+    },
+    "fat": {
+     "hoje": 10470,
+     "dia": 8994,
+     "media": 7384
+    },
+    "google": {
+     "falta": 15
+    },
+    "cre": {
+     "atual": 145,
+     "anterior": 132
+    },
+    "recl": 1
+   },
+   "posicao": 48
   },
   {
    "id": "SGI01",
@@ -1857,10 +1870,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "74% do ritmo do objetivo",
+     "status": "70% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 61023
+      "rs": 75011
      }
     },
     "avaliacao": {
@@ -1876,7 +1889,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "75,0% (objetivo 65%)",
+       "status": "74,1% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1884,7 +1897,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.376 (objetivo R$ 1.621)",
+       "status": "R$ 2.180 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -1892,7 +1905,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.727 (objetivo R$ 4.500)",
+       "status": "R$ 5.569 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -1902,7 +1915,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 75 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 82 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -1922,7 +1935,7 @@
      "pts": 0,
      "ok": false,
      "status": "-23% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 21 para +10%).",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 23 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -1932,10 +1945,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 243 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 584.",
+     "status": "R$ 236 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.008.",
      "alvo": {
-      "rs_at": 584
+      "rs_at": 1008
      }
     }
    },
@@ -1946,24 +1959,24 @@
    },
    "sim": {
     "aval": {
-     "n": 48,
-     "contr": 75.0
+     "n": 54,
+     "contr": 74.1
     },
     "fat": {
-     "hoje": 61023,
-     "dia": 22742,
-     "media": 7429
+     "hoje": 75011,
+     "dia": 42496,
+     "media": 7026
     },
     "google": {
-     "falta": 75
+     "falta": 82
     },
     "cre": {
-     "atual": 48,
-     "anterior": 62
+     "atual": 54,
+     "anterior": 70
     },
     "recl": 0
    },
-   "posicao": 30
+   "posicao": 31
   },
   {
    "id": "GO014",
@@ -1977,10 +1990,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "75% do ritmo do objetivo",
+     "status": "76% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 44475
+      "rs": 47739
      }
     },
     "avaliacao": {
@@ -1988,7 +2001,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 57,6% (objetivo 65%); ticket 95% do objetivo",
+     "status": "Abaixo: contratação 60,3% (objetivo 65%); ticket 90% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -1996,7 +2009,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "57,6% (objetivo 65%)",
+       "status": "60,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2004,7 +2017,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.546 (objetivo R$ 1.621)",
+       "status": "R$ 1.457 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2012,7 +2025,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.121 (objetivo R$ 4.500)",
+       "status": "R$ 6.767 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2022,7 +2035,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 41 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 45 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -2041,8 +2054,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-16% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
+     "status": "-6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 12 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2052,10 +2065,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 228 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 662.",
+     "status": "R$ 230 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.070.",
      "alvo": {
-      "rs_at": 662
+      "rs_at": 1070
      }
     }
    },
@@ -2066,24 +2079,24 @@
    },
    "sim": {
     "aval": {
-     "n": 59,
-     "contr": 57.6
+     "n": 68,
+     "contr": 60.3
     },
     "fat": {
-     "hoje": 44475,
-     "dia": 16770,
-     "media": 5688
+     "hoje": 47739,
+     "dia": 27637,
+     "media": 5707
     },
     "google": {
-     "falta": 41
+     "falta": 45
     },
     "cre": {
-     "atual": 59,
-     "anterior": 70
+     "atual": 68,
+     "anterior": 72
     },
     "recl": 0
    },
-   "posicao": 48
+   "posicao": 47
   },
   {
    "id": "MT002",
@@ -2097,10 +2110,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "47% do ritmo do objetivo",
+     "status": "44% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 61856
+      "rs": 70736
      }
     },
     "avaliacao": {
@@ -2108,7 +2121,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 42,9% (objetivo 65%); ticket 61% do objetivo",
+     "status": "Abaixo: contratação 44,4% (objetivo 65%); ticket 57% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -2116,7 +2129,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "42,9% (objetivo 65%)",
+       "status": "44,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2124,7 +2137,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 989 (objetivo R$ 1.621)",
+       "status": "R$ 918 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2132,7 +2145,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.298 (objetivo R$ 4.500)",
+       "status": "R$ 6.984 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2161,10 +2174,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "+2% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia.",
      "alvo": {
-      "n": 1
+      "n": 4
      }
     },
     "pagantes": {
@@ -2172,34 +2185,34 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 176 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 918.",
+     "status": "R$ 174 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.686.",
      "alvo": {
-      "rs_at": 918
+      "rs_at": 1686
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 4 primeira(s) avaliação(ões) a mais que a média do dia."
    },
    "sim": {
     "aval": {
-     "n": 42,
-     "contr": 42.9
+     "n": 45,
+     "contr": 44.4
     },
     "fat": {
-     "hoje": 61856,
-     "dia": 19450,
-     "media": 2488
+     "hoje": 70736,
+     "dia": 38025,
+     "media": 2341
     },
     "google": {
      "falta": 2
     },
     "cre": {
-     "atual": 42,
-     "anterior": 39
+     "atual": 45,
+     "anterior": 44
     },
     "recl": 0
    },
@@ -2217,7 +2230,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "121% do ritmo do objetivo",
+     "status": "117% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -2225,7 +2238,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 56,9% (objetivo 65%)",
+     "status": "Abaixo: contratação 58,4% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -2233,7 +2246,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "56,9% (objetivo 65%)",
+       "status": "58,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2241,7 +2254,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.100 (objetivo R$ 1.621)",
+       "status": "R$ 1.960 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2249,7 +2262,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.679 (objetivo R$ 4.500)",
+       "status": "R$ 5.895 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2259,7 +2272,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 46 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 50 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -2279,7 +2292,7 @@
      "pts": 0,
      "ok": false,
      "status": "-28% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 38 para +10%).",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 41 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2289,40 +2302,40 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 251 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 546.",
+     "status": "R$ 255 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 791.",
      "alvo": {
-      "rs_at": 546
+      "rs_at": 791
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+    "indicador": "pagantes",
+    "nome": "Pagamento por atendimento",
+    "texto": "Hoje: cada atendimento precisa render R$ 791."
    },
    "sim": {
     "aval": {
-     "n": 72,
-     "contr": 56.9
+     "n": 77,
+     "contr": 58.4
     },
     "google": {
-     "falta": 46
+     "falta": 50
     },
     "cre": {
-     "atual": 72,
-     "anterior": 100
+     "atual": 77,
+     "anterior": 107
     },
     "recl": 0
    },
-   "posicao": 21
+   "posicao": 15
   },
   {
    "id": "GO011",
    "nome": "Jataí",
    "gerencia": "Alex",
-   "nota": 63.0,
-   "atencao": false,
+   "nota": 53.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
@@ -2337,7 +2350,7 @@
      "max": 20,
      "pts": 13,
      "ok": false,
-     "status": "Abaixo: ticket 90% do objetivo",
+     "status": "Abaixo: ticket 91% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -2345,7 +2358,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "76,2% (objetivo 65%)",
+       "status": "77,4% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2353,7 +2366,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.461 (objetivo R$ 1.621)",
+       "status": "R$ 1.469 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2361,7 +2374,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.602 (objetivo R$ 4.500)",
+       "status": "R$ 6.298 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2369,10 +2382,13 @@
     "google": {
      "nome": "Avaliação do Google",
      "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "No ritmo do plano de notas",
-     "hoje": "Pedir avaliação 5★ a todo paciente satisfeito de hoje."
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 2 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: 2 avaliação(ões) 5★ no Google.",
+     "alvo": {
+      "n": 2
+     }
     },
     "reclamacoes": {
      "nome": "Reclamações",
@@ -2387,8 +2403,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-13% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
+     "status": "-14% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 24 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2398,33 +2414,33 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 208 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 762.",
+     "status": "R$ 219 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.186.",
      "alvo": {
-      "rs_at": 762
+      "rs_at": 1186
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
+    "indicador": "google",
+    "nome": "Avaliação do Google",
+    "texto": "Hoje: 2 avaliação(ões) 5★ no Google."
    },
    "sim": {
     "aval": {
-     "n": 80,
-     "contr": 76.2
+     "n": 84,
+     "contr": 77.4
     },
     "google": {
-     "falta": 0
+     "falta": 2
     },
     "cre": {
-     "atual": 80,
-     "anterior": 92
+     "atual": 84,
+     "anterior": 98
     },
     "recl": 0
    },
-   "posicao": 15
+   "posicao": 13
   },
   {
    "id": "PB001",
@@ -2438,7 +2454,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "165% do ritmo do objetivo",
+     "status": "167% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -2446,7 +2462,7 @@
      "max": 20,
      "pts": 13,
      "ok": false,
-     "status": "Abaixo: ticket 84% do objetivo",
+     "status": "Abaixo: ticket 82% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -2454,7 +2470,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "65,6% (objetivo 65%)",
+       "status": "67,6% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2462,7 +2478,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.367 (objetivo R$ 1.621)",
+       "status": "R$ 1.330 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2470,7 +2486,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.620 (objetivo R$ 4.500)",
+       "status": "R$ 7.636 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2496,8 +2512,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-4% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 19 para +10%).",
+     "status": "-3% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 20 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2507,7 +2523,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 315 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 328 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -2518,19 +2534,19 @@
    },
    "sim": {
     "aval": {
-     "n": 128,
-     "contr": 65.6
+     "n": 139,
+     "contr": 67.6
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 128,
-     "anterior": 133
+     "atual": 139,
+     "anterior": 144
     },
     "recl": 1
    },
-   "posicao": 6
+   "posicao": 7
   },
   {
    "id": "SGL01",
@@ -2544,7 +2560,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "122% do ritmo do objetivo",
+     "status": "133% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -2552,7 +2568,7 @@
      "max": 20,
      "pts": 13,
      "ok": false,
-     "status": "Abaixo: ticket 68% do objetivo",
+     "status": "Abaixo: ticket 88% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -2560,7 +2576,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "75,0% (objetivo 65%)",
+       "status": "76,8% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2568,7 +2584,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.104 (objetivo R$ 1.621)",
+       "status": "R$ 1.434 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2576,7 +2592,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.744 (objetivo R$ 4.500)",
+       "status": "R$ 7.636 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2586,7 +2602,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 18 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 20 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -2605,8 +2621,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-11% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 16 para +10%).",
+     "status": "-8% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 14 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -2616,33 +2632,33 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 232 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 640.",
+     "status": "R$ 262 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 717.",
      "alvo": {
-      "rs_at": 640
+      "rs_at": 717
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
+    "indicador": "pagantes",
+    "nome": "Pagamento por atendimento",
+    "texto": "Hoje: cada atendimento precisa render R$ 717."
    },
    "sim": {
     "aval": {
-     "n": 64,
-     "contr": 75.0
+     "n": 69,
+     "contr": 76.8
     },
     "google": {
-     "falta": 18
+     "falta": 20
     },
     "cre": {
-     "atual": 64,
-     "anterior": 72
+     "atual": 69,
+     "anterior": 75
     },
     "recl": 2
    },
-   "posicao": 22
+   "posicao": 16
   },
   {
    "id": "GO003",
@@ -2656,10 +2672,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "90% do ritmo do objetivo",
+     "status": "83% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 15184
+      "rs": 24723
      }
     },
     "avaliacao": {
@@ -2667,7 +2683,7 @@
      "max": 20,
      "pts": 0,
      "ok": false,
-     "status": "Abaixo: contratação 59,0% (objetivo 65%); ticket 64% do objetivo; pedida 89% do objetivo",
+     "status": "Abaixo: contratação 58,7% (objetivo 65%); ticket 63% do objetivo; pedida 88% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -2675,7 +2691,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "59,0% (objetivo 65%)",
+       "status": "58,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2683,7 +2699,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.033 (objetivo R$ 1.621)",
+       "status": "R$ 1.014 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2691,7 +2707,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 4.001 (objetivo R$ 4.500)",
+       "status": "R$ 3.969 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -2701,7 +2717,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 85 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 92 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -2720,7 +2736,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+17% de primeiras avaliações sobre o mês anterior",
+     "status": "+15% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -2728,10 +2744,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 212 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 740.",
+     "status": "R$ 205 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.340.",
      "alvo": {
-      "rs_at": 740
+      "rs_at": 1340
      }
     }
    },
@@ -2742,20 +2758,20 @@
    },
    "sim": {
     "aval": {
-     "n": 61,
-     "contr": 59.0
+     "n": 63,
+     "contr": 58.7
     },
     "fat": {
-     "hoje": 15184,
-     "dia": 7624,
-     "media": 4600
+     "hoje": 24723,
+     "dia": 14913,
+     "media": 4212
     },
     "google": {
-     "falta": 85
+     "falta": 92
     },
     "cre": {
-     "atual": 61,
-     "anterior": 52
+     "atual": 63,
+     "anterior": 55
     },
     "recl": 1
    },
@@ -2773,10 +2789,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "99% do ritmo do objetivo",
-     "hoje": "Faturar hoje 1,2 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "95% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,2 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 10479
+      "rs": 18240
      }
     },
     "avaliacao": {
@@ -2784,7 +2800,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 54,5% (objetivo 65%)",
+     "status": "Abaixo: contratação 51,8% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -2792,7 +2808,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "54,5% (objetivo 65%)",
+       "status": "51,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -2800,7 +2816,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.793 (objetivo R$ 1.621)",
+       "status": "R$ 1.830 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2808,7 +2824,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.404 (objetivo R$ 4.500)",
+       "status": "R$ 6.326 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -2818,7 +2834,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 15 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 17 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -2837,10 +2853,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+1% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%).",
+     "status": "+6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
      "alvo": {
-      "n": 6
+      "n": 3
      }
     },
     "pagantes": {
@@ -2848,35 +2864,35 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 389 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 384 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 1,2 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Faturar hoje 2,2 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 77,
-     "contr": 54.5
+     "n": 85,
+     "contr": 51.8
     },
     "fat": {
-     "hoje": 10479,
-     "dia": 9182,
-     "media": 8664
+     "hoje": 18240,
+     "dia": 13495,
+     "media": 8319
     },
     "google": {
-     "falta": 15
+     "falta": 17
     },
     "cre": {
-     "atual": 77,
-     "anterior": 76
+     "atual": 85,
+     "anterior": 80
     },
     "recl": 0
    },
-   "posicao": 28
+   "posicao": 27
   },
   {
    "id": "SGM01",
@@ -2890,10 +2906,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "78% do ritmo do objetivo",
+     "status": "83% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 49680
+      "rs": 43895
      }
     },
     "avaliacao": {
@@ -2901,7 +2917,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: ticket 64% do objetivo; pedida 80% do objetivo",
+     "status": "Abaixo: ticket 77% do objetivo; pedida 92% do objetivo",
      "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
@@ -2909,7 +2925,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "82,5% (objetivo 65%)",
+       "status": "81,1% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -2917,7 +2933,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.037 (objetivo R$ 1.621)",
+       "status": "R$ 1.253 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -2925,7 +2941,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 3.580 (objetivo R$ 4.500)",
+       "status": "R$ 4.143 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -2954,7 +2970,7 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-18% de primeiras avaliações sobre o mês anterior",
+     "status": "-15% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 27 para +10%).",
      "alvo": {
       "n": 6
@@ -2965,10 +2981,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 173 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 937.",
+     "status": "R$ 192 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.487.",
      "alvo": {
-      "rs_at": 937
+      "rs_at": 1487
      }
     }
    },
@@ -2979,30 +2995,30 @@
    },
    "sim": {
     "aval": {
-     "n": 80,
-     "contr": 82.5
+     "n": 90,
+     "contr": 81.1
     },
     "fat": {
-     "hoje": 49680,
-     "dia": 19225,
-     "media": 7044
+     "hoje": 43895,
+     "dia": 26484,
+     "media": 7491
     },
     "google": {
      "falta": 8
     },
     "cre": {
-     "atual": 80,
-     "anterior": 97
+     "atual": 90,
+     "anterior": 106
     },
     "recl": 0
    },
-   "posicao": 41
+   "posicao": 42
   },
   {
    "id": "GO021",
    "nome": "Morrinhos",
    "gerencia": "Alex",
-   "nota": 18.0,
+   "nota": 16.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3010,10 +3026,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "91% do ritmo do objetivo",
+     "status": "88% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 24408
+      "rs": 32009
      }
     },
     "avaliacao": {
@@ -3021,7 +3037,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 60,9% (objetivo 65%)",
+     "status": "Abaixo: contratação 62,0% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -3029,7 +3045,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "60,9% (objetivo 65%)",
+       "status": "62,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -3037,7 +3053,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.423 (objetivo R$ 1.621)",
+       "status": "R$ 2.490 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -3045,7 +3061,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 4.928 (objetivo R$ 4.500)",
+       "status": "R$ 4.899 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3055,7 +3071,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 13 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 14 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -3064,10 +3080,10 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 8,
+     "pts": 6,
      "ok": false,
-     "status": "1 reclamação(ões) no mês",
-     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
+     "status": "2 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 2 reclamações do mês com os pacientes para poder tirá-las."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
@@ -3075,7 +3091,7 @@
      "pts": 0,
      "ok": false,
      "status": "-22% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 19 para +10%).",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 21 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3085,10 +3101,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 255 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 527.",
+     "status": "R$ 260 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 742.",
      "alvo": {
-      "rs_at": 527
+      "rs_at": 742
      }
     }
    },
@@ -3099,30 +3115,30 @@
    },
    "sim": {
     "aval": {
-     "n": 46,
-     "contr": 60.9
+     "n": 50,
+     "contr": 62.0
     },
     "fat": {
-     "hoje": 24408,
-     "dia": 12567,
-     "media": 7831
+     "hoje": 32009,
+     "dia": 20314,
+     "media": 7557
     },
     "google": {
-     "falta": 13
+     "falta": 14
     },
     "cre": {
-     "atual": 46,
-     "anterior": 59
+     "atual": 50,
+     "anterior": 64
     },
-    "recl": 1
+    "recl": 2
    },
-   "posicao": 44
+   "posicao": 43
   },
   {
    "id": "GO012",
    "nome": "Novo Gama",
    "gerencia": "Mattheus",
-   "nota": 41.0,
+   "nota": 37.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -3130,7 +3146,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "104% do ritmo do objetivo",
+     "status": "100% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -3138,7 +3154,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 59,8% (objetivo 65%); ticket 89% do objetivo",
+     "status": "Abaixo: contratação 63,3% (objetivo 65%); ticket 84% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -3146,7 +3162,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "59,8% (objetivo 65%)",
+       "status": "63,3% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -3154,7 +3170,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.445 (objetivo R$ 1.621)",
+       "status": "R$ 1.357 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -3162,7 +3178,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.708 (objetivo R$ 4.500)",
+       "status": "R$ 5.685 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3172,7 +3188,119 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 48 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 51 avaliação(ões) 5★ para o ritmo",
+     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "reclamacoes": {
+     "nome": "Reclamações",
+     "max": 10,
+     "pts": 4,
+     "ok": false,
+     "status": "3 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver as 3 reclamações do mês com os pacientes para poder tirá-las."
+    },
+    "crescimento": {
+     "nome": "Crescimento de avaliação",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "-29% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 60 para +10%).",
+     "alvo": {
+      "n": 6
+     }
+    },
+    "pagantes": {
+     "nome": "Pagamento por atendimento",
+     "max": 15,
+     "pts": 0,
+     "ok": false,
+     "status": "R$ 209 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.297.",
+     "alvo": {
+      "rs_at": 1297
+     }
+    }
+   },
+   "missao": {
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+   },
+   "sim": {
+    "aval": {
+     "n": 109,
+     "contr": 63.3
+    },
+    "google": {
+     "falta": 51
+    },
+    "cre": {
+     "atual": 109,
+     "anterior": 153
+    },
+    "recl": 3
+   },
+   "posicao": 25
+  },
+  {
+   "id": "DF003",
+   "nome": "Núcleo Band.",
+   "gerencia": "Mattheus",
+   "nota": 63.0,
+   "atencao": false,
+   "indicadores": {
+    "faturamento": {
+     "nome": "Faturamento",
+     "max": 30,
+     "pts": 30,
+     "ok": true,
+     "status": "122% do ritmo do objetivo",
+     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+    },
+    "avaliacao": {
+     "nome": "Performance de avaliação",
+     "max": 20,
+     "pts": 10,
+     "ok": false,
+     "status": "Abaixo: contratação 64,4% (objetivo 65%)",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "partes": [
+      {
+       "nome": "Contratação",
+       "max": 10,
+       "pts": 0,
+       "ok": false,
+       "status": "64,4% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+      },
+      {
+       "nome": "Ticket",
+       "max": 7,
+       "pts": 7,
+       "ok": true,
+       "status": "R$ 2.223 (objetivo R$ 1.621)",
+       "hoje": "Manter o objetivo."
+      },
+      {
+       "nome": "Pedida",
+       "max": 3,
+       "pts": 3,
+       "ok": true,
+       "status": "R$ 6.648 (objetivo R$ 4.500)",
+       "hoje": "Manter o objetivo."
+      }
+     ]
+    },
+    "google": {
+     "nome": "Avaliação do Google",
+     "max": 10,
+     "pts": 0,
+     "ok": false,
+     "status": "Faltam 45 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -3191,120 +3319,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-1% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 11 para +10%).",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "pagantes": {
-     "nome": "Pagamento por atendimento",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 208 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 759.",
-     "alvo": {
-      "rs_at": 759
-     }
-    }
-   },
-   "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 11 para +10%)."
-   },
-   "sim": {
-    "aval": {
-     "n": 97,
-     "contr": 59.8
-    },
-    "google": {
-     "falta": 48
-    },
-    "cre": {
-     "atual": 97,
-     "anterior": 98
-    },
-    "recl": 1
-   },
-   "posicao": 26
-  },
-  {
-   "id": "DF003",
-   "nome": "Núcleo Band.",
-   "gerencia": "Mattheus",
-   "nota": 75.0,
-   "atencao": false,
-   "indicadores": {
-    "faturamento": {
-     "nome": "Faturamento",
-     "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "130% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
-    },
-    "avaliacao": {
-     "nome": "Performance de avaliação",
-     "max": 20,
-     "pts": 20,
-     "ok": true,
-     "status": "No objetivo",
-     "hoje": "Manter o padrão: todo paciente avaliado sai com plano completo apresentado.",
-     "partes": [
-      {
-       "nome": "Contratação",
-       "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "65,1% (objetivo 65%)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Ticket",
-       "max": 7,
-       "pts": 7,
-       "ok": true,
-       "status": "R$ 2.280 (objetivo R$ 1.621)",
-       "hoje": "Manter o objetivo."
-      },
-      {
-       "nome": "Pedida",
-       "max": 3,
-       "pts": 3,
-       "ok": true,
-       "status": "R$ 6.473 (objetivo R$ 4.500)",
-       "hoje": "Manter o objetivo."
-      }
-     ]
-    },
-    "google": {
-     "nome": "Avaliação do Google",
-     "max": 10,
-     "pts": 0,
-     "ok": false,
-     "status": "Faltam 43 avaliação(ões) 5★ para o ritmo",
-     "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
-     "alvo": {
-      "n": 6
-     }
-    },
-    "reclamacoes": {
-     "nome": "Reclamações",
-     "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação."
-    },
-    "crescimento": {
-     "nome": "Crescimento de avaliação",
-     "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "-8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%).",
+     "status": "-12% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 23 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3314,30 +3330,30 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 329 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 325 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%)."
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
    "sim": {
     "aval": {
-     "n": 86,
-     "contr": 65.1
+     "n": 90,
+     "contr": 64.4
     },
     "google": {
-     "falta": 43
+     "falta": 45
     },
     "cre": {
-     "atual": 86,
-     "anterior": 93
+     "atual": 90,
+     "anterior": 102
     },
-    "recl": 0
+    "recl": 1
    },
-   "posicao": 7
+   "posicao": 10
   },
   {
    "id": "GO036",
@@ -3351,7 +3367,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "113% do ritmo do objetivo",
+     "status": "117% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -3359,7 +3375,7 @@
      "max": 20,
      "pts": 0,
      "ok": false,
-     "status": "Abaixo: contratação 54,1% (objetivo 65%); ticket 67% do objetivo; pedida 84% do objetivo",
+     "status": "Abaixo: contratação 55,7% (objetivo 65%); ticket 79% do objetivo; pedida 80% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -3367,7 +3383,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "54,1% (objetivo 65%)",
+       "status": "55,7% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -3375,7 +3391,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.094 (objetivo R$ 1.621)",
+       "status": "R$ 1.274 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -3383,7 +3399,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 3.773 (objetivo R$ 4.500)",
+       "status": "R$ 3.603 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -3401,7 +3417,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+32% de primeiras avaliações sobre o mês anterior",
+     "status": "+25% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -3409,7 +3425,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 311 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 339 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -3420,16 +3436,16 @@
    },
    "sim": {
     "aval": {
-     "n": 74,
-     "contr": 54.1
+     "n": 79,
+     "contr": 55.7
     },
     "cre": {
-     "atual": 74,
-     "anterior": 56
+     "atual": 79,
+     "anterior": 63
     },
     "recl": 0
    },
-   "posicao": 5
+   "posicao": 6
   },
   {
    "id": "GO034",
@@ -3443,7 +3459,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "107% do ritmo do objetivo",
+     "status": "101% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -3467,7 +3483,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.510 (objetivo R$ 1.621)",
+       "status": "R$ 2.553 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -3475,7 +3491,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 6.846 (objetivo R$ 4.500)",
+       "status": "R$ 6.815 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3501,7 +3517,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 715 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 704 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -3512,11 +3528,11 @@
    },
    "sim": {
     "aval": {
-     "n": 109,
+     "n": 111,
      "contr": 55.0
     },
     "cre": {
-     "atual": 109,
+     "atual": 111,
      "anterior": 0
     },
     "recl": 0
@@ -3527,23 +3543,26 @@
    "id": "GO029",
    "nome": "Paracatu",
    "gerencia": "Nathan",
-   "nota": 53.0,
+   "nota": 23.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "101% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "93% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 12109
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 60,6% (objetivo 65%); ticket 57% do objetivo",
+     "status": "Abaixo: contratação 59,2% (objetivo 65%); ticket 57% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -3551,7 +3570,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "60,6% (objetivo 65%)",
+       "status": "59,2% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -3559,7 +3578,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 924 (objetivo R$ 1.621)",
+       "status": "R$ 923 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -3567,7 +3586,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.208 (objetivo R$ 4.500)",
+       "status": "R$ 5.159 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3593,8 +3612,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-5% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 15 para +10%).",
+     "status": "-6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -3604,33 +3623,38 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 229 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 655.",
+     "status": "R$ 226 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.111.",
      "alvo": {
-      "rs_at": 655
+      "rs_at": 1111
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 2,7 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 94,
-     "contr": 60.6
+     "n": 98,
+     "contr": 59.2
+    },
+    "fat": {
+     "hoje": 12109,
+     "dia": 8453,
+     "media": 4464
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 94,
-     "anterior": 99
+     "atual": 98,
+     "anterior": 104
     },
     "recl": 0
    },
-   "posicao": 20
+   "posicao": 38
   },
   {
    "id": "DF001",
@@ -3644,10 +3668,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "87% do ritmo do objetivo",
+     "status": "82% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 60113
+      "rs": 82151
      }
     },
     "avaliacao": {
@@ -3655,7 +3679,7 @@
      "max": 20,
      "pts": 0,
      "ok": false,
-     "status": "Abaixo: contratação 62,8% (objetivo 65%); ticket 75% do objetivo; pedida 91% do objetivo",
+     "status": "Abaixo: contratação 64,4% (objetivo 65%); ticket 69% do objetivo; pedida 90% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -3663,7 +3687,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "62,8% (objetivo 65%)",
+       "status": "64,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -3671,7 +3695,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.221 (objetivo R$ 1.621)",
+       "status": "R$ 1.124 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -3679,7 +3703,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 4.074 (objetivo R$ 4.500)",
+       "status": "R$ 4.029 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -3705,10 +3729,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "+10% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia.",
      "alvo": {
-      "n": 3
+      "n": 1
      }
     },
     "pagantes": {
@@ -3716,38 +3740,38 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 256 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 519.",
+     "status": "R$ 249 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 856.",
      "alvo": {
-      "rs_at": 519
+      "rs_at": 856
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 1 primeira(s) avaliação(ões) a mais que a média do dia."
    },
    "sim": {
     "aval": {
-     "n": 121,
-     "contr": 62.8
+     "n": 135,
+     "contr": 64.4
     },
     "fat": {
-     "hoje": 60113,
-     "dia": 27459,
-     "media": 14397
+     "hoje": 82151,
+     "dia": 49363,
+     "media": 13593
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 121,
-     "anterior": 112
+     "atual": 135,
+     "anterior": 123
     },
     "recl": 0
    },
-   "posicao": 39
+   "posicao": 40
   },
   {
    "id": "GO023",
@@ -3761,7 +3785,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "120% do ritmo do objetivo",
+     "status": "114% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -3769,7 +3793,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 52,6% (objetivo 65%)",
+     "status": "Abaixo: contratação 50,0% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -3777,7 +3801,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "52,6% (objetivo 65%)",
+       "status": "50,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -3785,7 +3809,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.980 (objetivo R$ 1.621)",
+       "status": "R$ 1.926 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -3793,7 +3817,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 4.525 (objetivo R$ 4.500)",
+       "status": "R$ 4.725 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -3819,7 +3843,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+33% de primeiras avaliações sobre o mês anterior",
+     "status": "+26% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -3827,7 +3851,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 325 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 323 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -3838,15 +3862,15 @@
    },
    "sim": {
     "aval": {
-     "n": 76,
-     "contr": 52.6
+     "n": 82,
+     "contr": 50.0
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 76,
-     "anterior": 57
+     "atual": 82,
+     "anterior": 65
     },
     "recl": 0
    },
@@ -3864,10 +3888,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "91% do ritmo do objetivo",
+     "status": "84% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 16759
+      "rs": 27115
      }
     },
     "avaliacao": {
@@ -3883,7 +3907,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "71,7% (objetivo 65%)",
+       "status": "70,4% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -3925,7 +3949,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+71% de primeiras avaliações sobre o mês anterior",
+     "status": "+69% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -3933,10 +3957,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 239 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 607.",
+     "status": "R$ 236 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 999.",
      "alvo": {
-      "rs_at": 607
+      "rs_at": 999
      }
     }
    },
@@ -3947,39 +3971,42 @@
    },
    "sim": {
     "aval": {
-     "n": 53,
-     "contr": 71.7
+     "n": 54,
+     "contr": 70.4
     },
     "fat": {
-     "hoje": 16759,
-     "dia": 8613,
-     "media": 5355
+     "hoje": 27115,
+     "dia": 16507,
+     "media": 4934
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 53,
-     "anterior": 31
+     "atual": 54,
+     "anterior": 32
     },
     "recl": 0
    },
-   "posicao": 23
+   "posicao": 17
   },
   {
    "id": "GO026",
    "nome": "Plano Piloto",
    "gerencia": "Mattheus",
-   "nota": 75.0,
-   "atencao": false,
+   "nota": 45.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "107% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "99% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,2 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 7723
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
@@ -3994,7 +4021,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "85,7% (objetivo 65%)",
+       "status": "81,8% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -4020,7 +4047,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 143 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 153 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -4039,7 +4066,7 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-38% de primeiras avaliações sobre o mês anterior",
+     "status": "-37% de primeiras avaliações sobre o mês anterior",
      "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%).",
      "alvo": {
       "n": 6
@@ -4050,36 +4077,41 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 634 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 623 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%)."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,2 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 21,
-     "contr": 85.7
+     "n": 22,
+     "contr": 81.8
+    },
+    "fat": {
+     "hoje": 7723,
+     "dia": 7077,
+     "media": 6373
     },
     "google": {
-     "falta": 143
+     "falta": 153
     },
     "cre": {
-     "atual": 21,
-     "anterior": 34
+     "atual": 22,
+     "anterior": 35
     },
     "recl": 0
    },
-   "posicao": 8
+   "posicao": 18
   },
   {
    "id": "RO001",
    "nome": "Porto Velho",
    "gerencia": "Murilo",
-   "nota": 68.0,
+   "nota": 78.0,
    "atencao": false,
    "indicadores": {
     "faturamento": {
@@ -4093,25 +4125,25 @@
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 3,
+     "pts": 13,
      "ok": false,
-     "status": "Abaixo: contratação 64,2% (objetivo 65%); ticket 71% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "status": "Abaixo: ticket 72% do objetivo",
+     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 0,
-       "ok": false,
-       "status": "64,2% (objetivo 65%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+       "pts": 10,
+       "ok": true,
+       "status": "65,2% (objetivo 65%)",
+       "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.145 (objetivo R$ 1.621)",
+       "status": "R$ 1.162 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -4119,7 +4151,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.883 (objetivo R$ 4.500)",
+       "status": "R$ 5.817 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4153,55 +4185,58 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 200 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 800.",
+     "status": "R$ 208 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.315.",
      "alvo": {
-      "rs_at": 800
+      "rs_at": 1315
      }
     }
    },
    "missao": {
     "indicador": "avaliacao",
     "nome": "Performance de avaliação",
-    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+    "texto": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
    },
    "sim": {
     "aval": {
-     "n": 109,
-     "contr": 64.2
+     "n": 115,
+     "contr": 65.2
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 109,
-     "anterior": 96
+     "atual": 115,
+     "anterior": 101
     },
     "recl": 0
    },
-   "posicao": 14
+   "posicao": 5
   },
   {
    "id": "GO032",
    "nome": "Praça A",
    "gerencia": "Alef",
-   "nota": 75.0,
-   "atencao": false,
+   "nota": 45.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "103% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "98% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,5 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 11957
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 57,3% (objetivo 65%)",
+     "status": "Abaixo: contratação 58,8% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -4209,7 +4244,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "57,3% (objetivo 65%)",
+       "status": "58,8% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4217,7 +4252,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.812 (objetivo R$ 1.621)",
+       "status": "R$ 2.731 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -4225,7 +4260,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 8.361 (objetivo R$ 4.500)",
+       "status": "R$ 8.084 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4251,8 +4286,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-3% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%).",
+     "status": "+0% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4262,30 +4297,35 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 469 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 465 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%)."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,5 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 75,
-     "contr": 57.3
+     "n": 80,
+     "contr": 58.8
+    },
+    "fat": {
+     "hoje": 11957,
+     "dia": 10026,
+     "media": 7918
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 75,
-     "anterior": 77
+     "atual": 80,
+     "anterior": 80
     },
     "recl": 0
    },
-   "posicao": 10
+   "posicao": 19
   },
   {
    "id": "GO017",
@@ -4299,10 +4339,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "79% do ritmo do objetivo",
+     "status": "73% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 46650
+      "rs": 62786
      }
     },
     "avaliacao": {
@@ -4318,7 +4358,7 @@
        "max": 10,
        "pts": 10,
        "ok": true,
-       "status": "67,3% (objetivo 65%)",
+       "status": "66,1% (objetivo 65%)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -4360,8 +4400,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-2% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%).",
+     "status": "-5% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 9 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4371,10 +4411,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 278 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 408.",
+     "status": "R$ 264 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 697.",
      "alvo": {
-      "rs_at": 408
+      "rs_at": 697
      }
     }
    },
@@ -4385,24 +4425,24 @@
    },
    "sim": {
     "aval": {
-     "n": 55,
-     "contr": 67.3
+     "n": 56,
+     "contr": 66.1
     },
     "fat": {
-     "hoje": 46650,
-     "dia": 18468,
-     "media": 7195
+     "hoje": 62786,
+     "dia": 35930,
+     "media": 6633
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 55,
-     "anterior": 56
+     "atual": 56,
+     "anterior": 59
     },
     "recl": 1
    },
-   "posicao": 27
+   "posicao": 24
   },
   {
    "id": "SGRV1",
@@ -4416,10 +4456,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "99% do ritmo do objetivo",
-     "hoje": "Faturar hoje 1,2 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "92% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 5345
+      "rs": 12668
      }
     },
     "avaliacao": {
@@ -4427,7 +4467,7 @@
      "max": 20,
      "pts": 0,
      "ok": false,
-     "status": "Abaixo: contratação 51,0% (objetivo 65%); ticket 62% do objetivo; pedida 97% do objetivo",
+     "status": "Abaixo: contratação 51,9% (objetivo 65%); ticket 62% do objetivo; pedida 97% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -4435,7 +4475,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "51,0% (objetivo 65%)",
+       "status": "51,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4451,7 +4491,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 4.344 (objetivo R$ 4.500)",
+       "status": "R$ 4.367 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -4461,7 +4501,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 165 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 189 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -4481,7 +4521,7 @@
      "pts": 0,
      "ok": false,
      "status": "-33% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 32 para +10%).",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 34 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4492,37 +4532,37 @@
      "pts": 0,
      "ok": false,
      "status": "R$ 169 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 956.",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.737.",
      "alvo": {
-      "rs_at": 956
+      "rs_at": 1737
      }
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 1,2 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Faturar hoje 2,9 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 49,
-     "contr": 51.0
+     "n": 52,
+     "contr": 51.9
     },
     "fat": {
-     "hoje": 5345,
-     "dia": 4836,
-     "media": 4633
+     "hoje": 12668,
+     "dia": 8667,
+     "media": 4303
     },
     "google": {
-     "falta": 165
+     "falta": 189
     },
     "cre": {
-     "atual": 49,
-     "anterior": 73
+     "atual": 52,
+     "anterior": 78
     },
     "recl": 0
    },
-   "posicao": 52
+   "posicao": 51
   },
   {
    "id": "MT001",
@@ -4536,10 +4576,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "83% do ritmo do objetivo",
+     "status": "88% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 39761
+      "rs": 33164
      }
     },
     "avaliacao": {
@@ -4547,7 +4587,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 41,3% (objetivo 65%); ticket 87% do objetivo",
+     "status": "Abaixo: contratação 46,4% (objetivo 65%); ticket 93% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -4555,7 +4595,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "41,3% (objetivo 65%)",
+       "status": "46,4% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4563,7 +4603,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.417 (objetivo R$ 1.621)",
+       "status": "R$ 1.510 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -4571,7 +4611,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 7.840 (objetivo R$ 4.500)",
+       "status": "R$ 7.764 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4581,7 +4621,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 15 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 17 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -4600,8 +4640,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-27% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 39 para +10%).",
+     "status": "-22% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 35 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4611,10 +4651,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 233 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 635.",
+     "status": "R$ 256 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 785.",
      "alvo": {
-      "rs_at": 635
+      "rs_at": 785
      }
     }
    },
@@ -4625,46 +4665,49 @@
    },
    "sim": {
     "aval": {
-     "n": 75,
-     "contr": 41.3
+     "n": 84,
+     "contr": 46.4
     },
     "fat": {
-     "hoje": 39761,
-     "dia": 16746,
-     "media": 7540
+     "hoje": 33164,
+     "dia": 21119,
+     "media": 7979
     },
     "google": {
-     "falta": 15
+     "falta": 17
     },
     "cre": {
-     "atual": 75,
-     "anterior": 103
+     "atual": 84,
+     "anterior": 108
     },
     "recl": 1
    },
-   "posicao": 51
+   "posicao": 50
   },
   {
    "id": "GO004",
    "nome": "Santa Rita",
    "gerencia": "Paulo",
-   "nota": 43.0,
+   "nota": 13.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "103% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "98% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,6 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 12423
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 60,4% (objetivo 65%); ticket 59% do objetivo",
+     "status": "Abaixo: contratação 58,0% (objetivo 65%); ticket 58% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -4672,7 +4715,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "60,4% (objetivo 65%)",
+       "status": "58,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4680,7 +4723,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 964 (objetivo R$ 1.621)",
+       "status": "R$ 939 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -4688,7 +4731,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 4.843 (objetivo R$ 4.500)",
+       "status": "R$ 4.717 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4717,8 +4760,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+0% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%).",
+     "status": "+2% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 8 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4728,71 +4771,76 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 197 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 815.",
+     "status": "R$ 191 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.503.",
      "alvo": {
-      "rs_at": 815
+      "rs_at": 1503
      }
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%)."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,6 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 91,
-     "contr": 60.4
+     "n": 100,
+     "contr": 58.0
+    },
+    "fat": {
+     "hoje": 12423,
+     "dia": 10295,
+     "media": 7973
     },
     "google": {
      "falta": 11
     },
     "cre": {
-     "atual": 91,
-     "anterior": 91
+     "atual": 100,
+     "anterior": 98
     },
     "recl": 0
    },
-   "posicao": 25
+   "posicao": 44
   },
   {
    "id": "PE004",
    "nome": "Santo Antão",
    "gerencia": "Luiz",
-   "nota": 63.0,
-   "atencao": false,
+   "nota": 51.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "137% do ritmo do objetivo",
+     "status": "128% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 13,
+     "pts": 3,
      "ok": false,
-     "status": "Abaixo: ticket 72% do objetivo",
-     "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento.",
+     "status": "Abaixo: contratação 63,7% (objetivo 65%); ticket 72% do objetivo",
+     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 10,
-       "ok": true,
-       "status": "65,5% (objetivo 65%)",
-       "hoje": "Manter o objetivo."
+       "pts": 0,
+       "ok": false,
+       "status": "63,7% (objetivo 65%)",
+       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.174 (objetivo R$ 1.621)",
+       "status": "R$ 1.164 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -4800,7 +4848,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.040 (objetivo R$ 4.500)",
+       "status": "R$ 5.038 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4816,18 +4864,18 @@
     "reclamacoes": {
      "nome": "Reclamações",
      "max": 10,
-     "pts": 10,
-     "ok": true,
-     "status": "Nenhuma reclamação no mês",
-     "hoje": "Hoje: nenhuma reclamação."
+     "pts": 8,
+     "ok": false,
+     "status": "1 reclamação(ões) no mês",
+     "hoje": "Hoje: nenhuma reclamação nova e resolver a reclamação do mês com o paciente para poder tirá-la."
     },
     "crescimento": {
      "nome": "Crescimento de avaliação",
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-1% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%).",
+     "status": "-6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 16 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -4837,33 +4885,33 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 254 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 528.",
+     "status": "R$ 250 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 854.",
      "alvo": {
-      "rs_at": 528
+      "rs_at": 854
      }
     }
    },
    "missao": {
-    "indicador": "crescimento",
-    "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%)."
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
    "sim": {
     "aval": {
-     "n": 87,
-     "contr": 65.5
+     "n": 91,
+     "contr": 63.7
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 87,
-     "anterior": 88
+     "atual": 91,
+     "anterior": 97
     },
-    "recl": 0
+    "recl": 1
    },
-   "posicao": 16
+   "posicao": 14
   },
   {
    "id": "GO001",
@@ -4877,10 +4925,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "74% do ritmo do objetivo",
+     "status": "70% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 54116
+      "rs": 65957
      }
     },
     "avaliacao": {
@@ -4888,7 +4936,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 62,3% (objetivo 65%); ticket 50% do objetivo",
+     "status": "Abaixo: contratação 62,9% (objetivo 65%); ticket 51% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -4896,7 +4944,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "62,3% (objetivo 65%)",
+       "status": "62,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -4904,7 +4952,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 812 (objetivo R$ 1.621)",
+       "status": "R$ 827 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -4912,7 +4960,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.800 (objetivo R$ 4.500)",
+       "status": "R$ 5.778 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -4938,10 +4986,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "+8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 2 primeira(s) avaliação(ões) a mais que a média do dia.",
+     "status": "+6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia.",
      "alvo": {
-      "n": 2
+      "n": 3
      }
     },
     "pagantes": {
@@ -4949,44 +4997,44 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 139 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 1.105.",
+     "status": "R$ 141 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 2.052.",
      "alvo": {
-      "rs_at": 1105
+      "rs_at": 2052
      }
     }
    },
    "missao": {
     "indicador": "crescimento",
     "nome": "Crescimento de avaliação",
-    "texto": "Hoje: 2 primeira(s) avaliação(ões) a mais que a média do dia."
+    "texto": "Hoje: 3 primeira(s) avaliação(ões) a mais que a média do dia."
    },
    "sim": {
     "aval": {
-     "n": 69,
-     "contr": 62.3
+     "n": 70,
+     "contr": 62.9
     },
     "fat": {
-     "hoje": 54116,
-     "dia": 19994,
-     "media": 6346
+     "hoje": 65957,
+     "dia": 37289,
+     "media": 6014
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 69,
-     "anterior": 64
+     "atual": 70,
+     "anterior": 66
     },
     "recl": 0
    },
-   "posicao": 38
+   "posicao": 39
   },
   {
    "id": "GO031",
    "nome": "Santo Hilário",
    "gerencia": "Felipe",
-   "nota": 15.0,
+   "nota": 40.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -4994,34 +5042,34 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "60% do ritmo do objetivo",
+     "status": "62% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 76376
+      "rs": 79109
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 7,
+     "pts": 17,
      "ok": false,
-     "status": "Abaixo: contratação 64,8% (objetivo 65%); pedida 98% do objetivo",
-     "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
+     "status": "Abaixo: pedida 98% do objetivo",
+     "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida.",
      "partes": [
       {
        "nome": "Contratação",
        "max": 10,
-       "pts": 0,
-       "ok": false,
-       "status": "64,8% (objetivo 65%)",
-       "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+       "pts": 10,
+       "ok": true,
+       "status": "65,0% (objetivo 65%)",
+       "hoje": "Manter o objetivo."
       },
       {
        "nome": "Ticket",
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.815 (objetivo R$ 1.621)",
+       "status": "R$ 2.017 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -5029,7 +5077,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 4.416 (objetivo R$ 4.500)",
+       "status": "R$ 4.417 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -5058,8 +5106,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-17% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
+     "status": "-12% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 15 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -5067,13 +5115,10 @@
     "pagantes": {
      "nome": "Pagamento por atendimento",
      "max": 15,
-     "pts": 0,
-     "ok": false,
-     "status": "R$ 276 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 419.",
-     "alvo": {
-      "rs_at": 419
-     }
+     "pts": 15,
+     "ok": true,
+     "status": "R$ 303 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
    "missao": {
@@ -5083,24 +5128,24 @@
    },
    "sim": {
     "aval": {
-     "n": 54,
-     "contr": 64.8
+     "n": 60,
+     "contr": 65.0
     },
     "fat": {
-     "hoje": 76376,
-     "dia": 25492,
-     "media": 5139
+     "hoje": 79109,
+     "dia": 43820,
+     "media": 5323
     },
     "google": {
-     "falta": -13
+     "falta": -16
     },
     "cre": {
-     "atual": 54,
-     "anterior": 65
+     "atual": 60,
+     "anterior": 68
     },
     "recl": 1
    },
-   "posicao": 45
+   "posicao": 23
   },
   {
    "id": "GSC01",
@@ -5114,7 +5159,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "126% do ritmo do objetivo",
+     "status": "119% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -5122,7 +5167,7 @@
      "max": 20,
      "pts": 7,
      "ok": false,
-     "status": "Abaixo: contratação 57,1% (objetivo 65%); pedida 73% do objetivo",
+     "status": "Abaixo: contratação 56,6% (objetivo 65%); pedida 72% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5130,7 +5175,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "57,1% (objetivo 65%)",
+       "status": "56,6% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5138,7 +5183,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.016 (objetivo R$ 1.621)",
+       "status": "R$ 1.932 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -5146,7 +5191,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 3.286 (objetivo R$ 4.500)",
+       "status": "R$ 3.260 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -5156,7 +5201,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 11 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 12 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -5175,7 +5220,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+25% de primeiras avaliações sobre o mês anterior",
+     "status": "+23% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -5183,10 +5228,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 228 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 658.",
+     "status": "R$ 226 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.113.",
      "alvo": {
-      "rs_at": 658
+      "rs_at": 1113
      }
     }
    },
@@ -5197,19 +5242,19 @@
    },
    "sim": {
     "aval": {
-     "n": 140,
-     "contr": 57.1
+     "n": 152,
+     "contr": 56.6
     },
     "google": {
-     "falta": 11
+     "falta": 12
     },
     "cre": {
-     "atual": 140,
-     "anterior": 112
+     "atual": 152,
+     "anterior": 124
     },
     "recl": 0
    },
-   "posicao": 17
+   "posicao": 11
   },
   {
    "id": "GO013",
@@ -5223,10 +5268,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "43% do ritmo do objetivo",
+     "status": "47% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 114580
+      "rs": 117753
      }
     },
     "avaliacao": {
@@ -5234,7 +5279,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 45,2% (objetivo 65%); ticket 82% do objetivo",
+     "status": "Abaixo: contratação 50,0% (objetivo 65%); ticket 97% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5242,7 +5287,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "45,2% (objetivo 65%)",
+       "status": "50,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5250,7 +5295,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.334 (objetivo R$ 1.621)",
+       "status": "R$ 1.572 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -5258,7 +5303,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.321 (objetivo R$ 4.500)",
+       "status": "R$ 5.139 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5284,8 +5329,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-22% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 18 para +10%).",
+     "status": "-25% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -5295,34 +5340,34 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 224 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 679.",
+     "status": "R$ 257 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 770.",
      "alvo": {
-      "rs_at": 679
+      "rs_at": 770
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+    "indicador": "pagantes",
+    "nome": "Pagamento por atendimento",
+    "texto": "Hoje: cada atendimento precisa render R$ 770."
    },
    "sim": {
     "aval": {
-     "n": 42,
-     "contr": 45.2
+     "n": 46,
+     "contr": 50.0
     },
     "fat": {
-     "hoje": 114580,
-     "dia": 35572,
-     "media": 3969
+     "hoje": 117753,
+     "dia": 63494,
+     "media": 4304
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 42,
-     "anterior": 54
+     "atual": 46,
+     "anterior": 61
     },
     "recl": 0
    },
@@ -5340,10 +5385,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "56% do ritmo do objetivo",
+     "status": "53% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 87162
+      "rs": 100789
      }
     },
     "avaliacao": {
@@ -5351,7 +5396,7 @@
      "max": 20,
      "pts": 0,
      "ok": false,
-     "status": "Abaixo: contratação 52,4% (objetivo 65%); ticket 65% do objetivo; pedida 97% do objetivo",
+     "status": "Abaixo: contratação 53,0% (objetivo 65%); ticket 61% do objetivo; pedida 99% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5359,7 +5404,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "52,4% (objetivo 65%)",
+       "status": "53,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5367,7 +5412,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.050 (objetivo R$ 1.621)",
+       "status": "R$ 992 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -5375,7 +5420,7 @@
        "max": 3,
        "pts": 0,
        "ok": false,
-       "status": "R$ 4.357 (objetivo R$ 4.500)",
+       "status": "R$ 4.456 (objetivo R$ 4.500)",
        "hoje": "Hoje: pedir o tratamento ideal em toda avaliação para subir a pedida."
       }
      ]
@@ -5385,7 +5430,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 86 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 94 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -5404,8 +5449,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-17% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 21 para +10%).",
+     "status": "-18% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 22 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -5415,34 +5460,34 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 171 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 947.",
+     "status": "R$ 172 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 1.705.",
      "alvo": {
-      "rs_at": 947
+      "rs_at": 1705
      }
     }
    },
    "missao": {
-    "indicador": "faturamento",
-    "nome": "Faturamento",
-    "texto": ""
+    "indicador": "avaliacao",
+    "nome": "Performance de avaliação",
+    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
    },
    "sim": {
     "aval": {
-     "n": 63,
-     "contr": 52.4
+     "n": 66,
+     "contr": 53.0
     },
     "fat": {
-     "hoje": 87162,
-     "dia": 28420,
-     "media": 4923
+     "hoje": 100789,
+     "dia": 54814,
+     "media": 4660
     },
     "google": {
-     "falta": 86
+     "falta": 94
     },
     "cre": {
-     "atual": 63,
-     "anterior": 76
+     "atual": 66,
+     "anterior": 80
     },
     "recl": 1
    },
@@ -5460,10 +5505,10 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "98% do ritmo do objetivo",
-     "hoje": "Faturar hoje 1,4 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "status": "95% do ritmo do objetivo",
+     "hoje": "Faturar hoje 2,3 vez(es) a média diária da clínica para voltar ao ritmo.",
      "alvo": {
-      "rs": 14449
+      "rs": 22151
      }
     },
     "avaliacao": {
@@ -5471,7 +5516,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 57,0% (objetivo 65%)",
+     "status": "Abaixo: contratação 54,1% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5479,7 +5524,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "57,0% (objetivo 65%)",
+       "status": "54,1% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5487,7 +5532,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.723 (objetivo R$ 1.621)",
+       "status": "R$ 1.753 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -5495,7 +5540,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.097 (objetivo R$ 4.500)",
+       "status": "R$ 5.259 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5505,7 +5550,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 34 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 29 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -5524,8 +5569,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-10% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 20 para +10%).",
+     "status": "-6% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 17 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -5535,38 +5580,38 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 256 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 518.",
+     "status": "R$ 255 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 792.",
      "alvo": {
-      "rs_at": 518
+      "rs_at": 792
      }
     }
    },
    "missao": {
     "indicador": "faturamento",
     "nome": "Faturamento",
-    "texto": "Faturar hoje 1,4 vez(es) a média diária da clínica para voltar ao ritmo."
+    "texto": "Faturar hoje 2,3 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 86,
-     "contr": 57.0
+     "n": 98,
+     "contr": 54.1
     },
     "fat": {
-     "hoje": 14449,
-     "dia": 11269,
-     "media": 9996
+     "hoje": 22151,
+     "dia": 16180,
+     "media": 9665
     },
     "google": {
-     "falta": 34
+     "falta": 29
     },
     "cre": {
-     "atual": 86,
-     "anterior": 96
+     "atual": 98,
+     "anterior": 104
     },
     "recl": 0
    },
-   "posicao": 40
+   "posicao": 41
   },
   {
    "id": "GO008",
@@ -5580,7 +5625,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "137% do ritmo do objetivo",
+     "status": "128% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -5588,7 +5633,7 @@
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 56,1% (objetivo 65%)",
+     "status": "Abaixo: contratação 55,0% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5596,7 +5641,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "56,1% (objetivo 65%)",
+       "status": "55,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5604,7 +5649,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 2.567 (objetivo R$ 1.621)",
+       "status": "R$ 2.541 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -5612,7 +5657,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.936 (objetivo R$ 4.500)",
+       "status": "R$ 5.927 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5622,7 +5667,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 90 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 94 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -5641,7 +5686,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+24% de primeiras avaliações sobre o mês anterior",
+     "status": "+20% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -5649,7 +5694,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 365 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 353 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -5660,15 +5705,15 @@
    },
    "sim": {
     "aval": {
-     "n": 173,
-     "contr": 56.1
+     "n": 180,
+     "contr": 55.0
     },
     "google": {
-     "falta": 90
+     "falta": 94
     },
     "cre": {
-     "atual": 173,
-     "anterior": 140
+     "atual": 180,
+     "anterior": 150
     },
     "recl": 0
    },
@@ -5678,7 +5723,7 @@
    "id": "GO019",
    "nome": "Vila Concórdia",
    "gerencia": "Felipe",
-   "nota": 20.0,
+   "nota": 13.0,
    "atencao": true,
    "indicadores": {
     "faturamento": {
@@ -5686,18 +5731,18 @@
      "max": 30,
      "pts": 0,
      "ok": false,
-     "status": "89% do ritmo do objetivo",
+     "status": "83% do ritmo do objetivo",
      "hoje": "",
      "alvo": {
-      "rs": 18577
+      "rs": 26554
      }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
-     "pts": 10,
+     "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 60,0% (objetivo 65%)",
+     "status": "Abaixo: contratação 61,5% (objetivo 65%); ticket 100% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5705,23 +5750,23 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "60,0% (objetivo 65%)",
+       "status": "61,5% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
        "nome": "Ticket",
        "max": 7,
-       "pts": 7,
-       "ok": true,
-       "status": "R$ 1.696 (objetivo R$ 1.621)",
-       "hoje": "Manter o objetivo."
+       "pts": 0,
+       "ok": false,
+       "status": "R$ 1.617 (objetivo R$ 1.621)",
+       "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
        "nome": "Pedida",
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.271 (objetivo R$ 4.500)",
+       "status": "R$ 5.171 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5731,7 +5776,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 50 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 53 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -5750,8 +5795,8 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "-8% de primeiras avaliações sobre o mês anterior",
-     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 7 para +10%).",
+     "status": "-11% de primeiras avaliações sobre o mês anterior",
+     "hoje": "Hoje: 6 primeira(s) avaliação(ões) a mais que a média do dia (faltam 10 para +10%).",
      "alvo": {
       "n": 6
      }
@@ -5761,10 +5806,10 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 262 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 489.",
+     "status": "R$ 265 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 686.",
      "alvo": {
-      "rs_at": 489
+      "rs_at": 686
      }
     }
    },
@@ -5775,24 +5820,24 @@
    },
    "sim": {
     "aval": {
-     "n": 35,
-     "contr": 60.0
+     "n": 39,
+     "contr": 61.5
     },
     "fat": {
-     "hoje": 18577,
-     "dia": 8922,
-     "media": 5060
+     "hoje": 26554,
+     "dia": 16129,
+     "media": 4756
     },
     "google": {
-     "falta": 50
+     "falta": 53
     },
     "cre": {
-     "atual": 35,
-     "anterior": 38
+     "atual": 39,
+     "anterior": 44
     },
     "recl": 0
    },
-   "posicao": 42
+   "posicao": 45
   },
   {
    "id": "GO027",
@@ -5806,7 +5851,7 @@
      "max": 30,
      "pts": 30,
      "ok": true,
-     "status": "118% do ritmo do objetivo",
+     "status": "111% do ritmo do objetivo",
      "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
     },
     "avaliacao": {
@@ -5814,7 +5859,7 @@
      "max": 20,
      "pts": 3,
      "ok": false,
-     "status": "Abaixo: contratação 62,3% (objetivo 65%); ticket 91% do objetivo",
+     "status": "Abaixo: contratação 61,9% (objetivo 65%); ticket 89% do objetivo",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5822,7 +5867,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "62,3% (objetivo 65%)",
+       "status": "61,9% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5830,7 +5875,7 @@
        "max": 7,
        "pts": 0,
        "ok": false,
-       "status": "R$ 1.473 (objetivo R$ 1.621)",
+       "status": "R$ 1.451 (objetivo R$ 1.621)",
        "hoje": "Hoje: agregar mais valor com todas as ferramentas e usar todos os meios de pagamento."
       },
       {
@@ -5838,7 +5883,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.763 (objetivo R$ 4.500)",
+       "status": "R$ 6.153 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5848,7 +5893,7 @@
      "max": 10,
      "pts": 0,
      "ok": false,
-     "status": "Faltam 43 avaliação(ões) 5★ para o ritmo",
+     "status": "Faltam 38 avaliação(ões) 5★ para o ritmo",
      "hoje": "Hoje: pelo menos 6 avaliações 5★ no Google.",
      "alvo": {
       "n": 6
@@ -5867,7 +5912,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "+35% de primeiras avaliações sobre o mês anterior",
+     "status": "+45% de primeiras avaliações sobre o mês anterior",
      "hoje": "Manter: pelo menos a média de primeiras avaliações por dia."
     },
     "pagantes": {
@@ -5875,7 +5920,7 @@
      "max": 15,
      "pts": 15,
      "ok": true,
-     "status": "R$ 383 por atendimento no mês (objetivo R$ 300)",
+     "status": "R$ 369 por atendimento no mês (objetivo R$ 300)",
      "hoje": "Manter o valor médio de pelo menos R$ 300 por atendimento."
     }
    },
@@ -5886,41 +5931,44 @@
    },
    "sim": {
     "aval": {
-     "n": 77,
-     "contr": 62.3
+     "n": 84,
+     "contr": 61.9
     },
     "google": {
-     "falta": 43
+     "falta": 38
     },
     "cre": {
-     "atual": 77,
-     "anterior": 57
+     "atual": 84,
+     "anterior": 58
     },
     "recl": 0
    },
-   "posicao": 13
+   "posicao": 9
   },
   {
    "id": "GO002",
    "nome": "Águas Lindas",
    "gerencia": "Nathan",
-   "nota": 75.0,
-   "atencao": false,
+   "nota": 45.0,
+   "atencao": true,
    "indicadores": {
     "faturamento": {
      "nome": "Faturamento",
      "max": 30,
-     "pts": 30,
-     "ok": true,
-     "status": "103% do ritmo do objetivo",
-     "hoje": "Manter o ritmo: fechar o dia igual ou acima da média diária."
+     "pts": 0,
+     "ok": false,
+     "status": "98% do ritmo do objetivo",
+     "hoje": "Faturar hoje 1,4 vez(es) a média diária da clínica para voltar ao ritmo.",
+     "alvo": {
+      "rs": 12369
+     }
     },
     "avaliacao": {
      "nome": "Performance de avaliação",
      "max": 20,
      "pts": 10,
      "ok": false,
-     "status": "Abaixo: contratação 42,0% (objetivo 65%)",
+     "status": "Abaixo: contratação 43,0% (objetivo 65%)",
      "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações.",
      "partes": [
       {
@@ -5928,7 +5976,7 @@
        "max": 10,
        "pts": 0,
        "ok": false,
-       "status": "42,0% (objetivo 65%)",
+       "status": "43,0% (objetivo 65%)",
        "hoje": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
       },
       {
@@ -5936,7 +5984,7 @@
        "max": 7,
        "pts": 7,
        "ok": true,
-       "status": "R$ 1.994 (objetivo R$ 1.621)",
+       "status": "R$ 1.956 (objetivo R$ 1.621)",
        "hoje": "Manter o objetivo."
       },
       {
@@ -5944,7 +5992,7 @@
        "max": 3,
        "pts": 3,
        "ok": true,
-       "status": "R$ 5.205 (objetivo R$ 4.500)",
+       "status": "R$ 5.095 (objetivo R$ 4.500)",
        "hoje": "Manter o objetivo."
       }
      ]
@@ -5978,91 +6026,96 @@
      "max": 15,
      "pts": 0,
      "ok": false,
-     "status": "R$ 241 por atendimento no mês (objetivo R$ 300)",
-     "hoje": "Hoje: cada atendimento precisa render R$ 596.",
+     "status": "R$ 243 por atendimento no mês (objetivo R$ 300)",
+     "hoje": "Hoje: cada atendimento precisa render R$ 930.",
      "alvo": {
-      "rs_at": 596
+      "rs_at": 930
      }
     }
    },
    "missao": {
-    "indicador": "avaliacao",
-    "nome": "Performance de avaliação",
-    "texto": "Hoje: fechar pelo menos 6 de cada 10 avaliações."
+    "indicador": "faturamento",
+    "nome": "Faturamento",
+    "texto": "Faturar hoje 1,4 vez(es) a média diária da clínica para voltar ao ritmo."
    },
    "sim": {
     "aval": {
-     "n": 112,
-     "contr": 42.0
+     "n": 121,
+     "contr": 43.0
+    },
+    "fat": {
+     "hoje": 12369,
+     "dia": 10721,
+     "media": 8924
     },
     "google": {
      "falta": 0
     },
     "cre": {
-     "atual": 112,
-     "anterior": 89
+     "atual": 121,
+     "anterior": 96
     },
     "recl": 0
    },
-   "posicao": 11
+   "posicao": 20
   }
  ],
  "historico_meses": {
   "2026-12": {
-   "data": "2026-12-24",
+   "data": "2026-12-28",
    "notas": {
     "GO023": 90.0,
     "GO034": 88.9,
-    "SGG03": 84.0,
+    "SGG03": 82.0,
     "GO008": 80.0,
+    "RO001": 78.0,
     "GO036": 77.8,
     "PB001": 76.0,
-    "DF003": 75.0,
-    "GO026": 75.0,
     "SGA02": 75.0,
-    "GO032": 75.0,
-    "GO002": 75.0,
-    "GO030": 75.0,
     "GO027": 73.0,
-    "RO001": 68.0,
-    "GO011": 63.0,
-    "PE004": 63.0,
+    "DF003": 63.0,
     "GSC01": 62.0,
-    "PB002": 60.0,
-    "GO016": 58.0,
-    "GO029": 53.0,
+    "PB002": 58.0,
+    "GO011": 53.0,
+    "PE004": 51.0,
     "GO020": 50.0,
     "SGL01": 49.0,
     "GO005": 48.0,
+    "GO026": 45.0,
+    "GO032": 45.0,
+    "GO002": 45.0,
+    "GO030": 45.0,
     "PE002": 45.0,
-    "GO004": 43.0,
-    "GO012": 41.0,
+    "GO031": 40.0,
     "GO017": 38.0,
+    "GO012": 37.0,
+    "GO025": 35.0,
     "GO015": 35.0,
+    "GO007": 32.0,
+    "GO006": 31.0,
     "SGA01": 31.0,
     "SGI01": 30.0,
-    "GO006": 26.0,
+    "GO018": 28.0,
     "GO010": 25.0,
-    "GO007": 25.0,
     "GO024": 23.0,
     "GO003": 23.0,
     "GO013": 23.0,
     "GO028": 23.0,
+    "GO029": 23.0,
     "GO001": 23.0,
     "DF001": 20.0,
     "SGT01": 20.0,
     "SGM01": 20.0,
-    "GO019": 20.0,
-    "GO025": 20.0,
-    "GO021": 18.0,
-    "GO031": 15.0,
+    "GO021": 16.0,
+    "GO004": 13.0,
+    "GO019": 13.0,
     "MT002": 13.0,
-    "GO018": 13.0,
     "GO014": 13.0,
-    "GO009": 11.0,
+    "GO016": 11.0,
     "GO022": 11.0,
     "MT001": 11.0,
     "SGRV1": 10.0,
+    "GO009": 9.0,
     "DF002": 8.0
    },
    "nomes": {
@@ -6070,54 +6123,54 @@
     "GO034": "Palmeiras de Goiás",
     "SGG03": "Goiânia 03",
     "GO008": "Vila Brasília",
+    "RO001": "Porto Velho",
     "GO036": "Núcleo Band. II",
     "PB001": "João Pessoa",
-    "DF003": "Núcleo Band.",
-    "GO026": "Plano Piloto",
     "SGA02": "Anápolis 02",
-    "GO032": "Praça A",
-    "GO002": "Águas Lindas",
-    "GO030": "Barreiras",
     "GO027": "Vila Nova",
-    "RO001": "Porto Velho",
-    "GO011": "Jataí",
-    "PE004": "Santo Antão",
+    "DF003": "Núcleo Band.",
     "GSC01": "Sen. Canedo",
     "PB002": "Campina Grande",
-    "GO016": "Independência",
-    "GO029": "Paracatu",
+    "GO011": "Jataí",
+    "PE004": "Santo Antão",
     "GO020": "Jardim Ingá",
     "SGL01": "Luziânia",
     "GO005": "Planaltina",
+    "GO026": "Plano Piloto",
+    "GO032": "Praça A",
+    "GO002": "Águas Lindas",
+    "GO030": "Barreiras",
     "PE002": "Goiana",
-    "GO004": "Santa Rita",
-    "GO012": "Novo Gama",
+    "GO031": "Santo Hilário",
     "GO017": "Quirinópolis",
+    "GO012": "Novo Gama",
+    "GO025": "Castelo Branco",
     "GO015": "Mangalô",
+    "GO007": "Goiânia 02",
+    "GO006": "Goiânia 01",
     "SGA01": "Anápolis 01",
     "SGI01": "Inhumas",
-    "GO006": "Goiânia 01",
+    "GO018": "Goianira",
     "GO010": "Formosa",
-    "GO007": "Goiânia 02",
     "GO024": "Ceilândia",
     "GO003": "Madre Germana",
     "GO013": "Studio OralGold",
     "GO028": "Catalão",
+    "GO029": "Paracatu",
     "GO001": "Santo Antônio",
     "DF001": "Paranoá",
     "SGT01": "Trindade",
     "SGM01": "Maysa",
-    "GO019": "Vila Concórdia",
-    "GO025": "Castelo Branco",
     "GO021": "Morrinhos",
-    "GO031": "Santo Hilário",
+    "GO004": "Santa Rita",
+    "GO019": "Vila Concórdia",
     "MT002": "Jaciara",
-    "GO018": "Goianira",
     "GO014": "Itumbiara",
-    "GO009": "Garavelo",
+    "GO016": "Independência",
     "GO022": "Canaã",
     "MT001": "Rondonópolis",
     "SGRV1": "Rio Verde 03",
+    "GO009": "Garavelo",
     "DF002": "Taguatinga"
    }
   }
