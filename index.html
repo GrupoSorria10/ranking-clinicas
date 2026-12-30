@@ -122,8 +122,9 @@ tr.at td{color:var(--warn)}tr.eu td{background:var(--accbg)}
 <div id="fCriar" hidden>
 <div class="sec" style="margin-top:0">Criar acesso</div>
 <p class="sub">Preencha os dados abaixo. O seu gerente vai aprovar o acesso e ligar você à sua clínica.</p>
-<input id="cNome" type="text" autocomplete="name" placeholder="Seu nome completo">
-<select id="cClin" aria-label="Sua clínica" style="margin-top:8px"><option value="">Escolha a sua clínica…</option><option value="__gerente">👔 Sou gerente</option></select>
+<select id="cClin" aria-label="Sua clínica"><option value="">Escolha a sua clínica…</option><option value="__gerente">👔 Sou gerente</option></select>
+<select id="cCargo" aria-label="Seu cargo" style="margin-top:8px"><option value="">Escolha o seu cargo…</option><option>Parceiro(a)</option><option>Coordenador(a)</option><option>Dentista</option><option>Avaliador(a)</option><option>Recepção</option><option>Auxiliar (ASB/TSB)</option><option>Comercial</option><option>Administrativo</option><option>Outro</option></select>
+<input id="cNome" type="text" autocomplete="name" placeholder="Nome completo (nome e sobrenome)">
 <input id="cEmail" type="email" inputmode="email" autocomplete="email" placeholder="seu@email.com">
 <input id="cSenha" type="password" autocomplete="new-password" placeholder="Crie uma senha (mínimo 6 caracteres)">
 <input id="cSenha2" type="password" autocomplete="new-password" placeholder="Repita a senha">
@@ -259,7 +260,9 @@ async function erroAuth(r){let j={};try{j=await r.json()}catch(e){} const c=j.er
   return "Não foi possível agora. Tente de novo em instantes.";}
 async function iniciar(){
   const t=await token();
-  if(!t){telaEntrada("fEntrar",msgHash);msgHash="";return;}
+  if(!t){telaEntrada("fEntrar",msgHash);msgHash="";
+    if(CRIAR){for(let i=0;i<50&&!D;i++)await new Promise(r=>setTimeout(r,200)); $("irCriar").click();}
+    return;}
   if(modoNova){telaEntrada("fNova","");return;}
   try{P=await meuPerfil();}catch(e){aviso('<p class="erro">Não foi possível conferir o seu acesso agora. Tente de novo em instantes.</p>');return;}
   if(!P){telaEntrada("fEntrar","Sua sessão terminou. Entre de novo.");return;}
@@ -276,11 +279,12 @@ $("bEntrar").onclick=async()=>{const e=$("lEmail").value.trim().toLowerCase(), s
   $("bEntrar").disabled=false;};
 $("lSenha").onkeydown=e=>{if(e.key==="Enter")$("bEntrar").click();};
 $("bCriar").onclick=async()=>{const n=$("cNome").value.trim(), e=$("cEmail").value.trim().toLowerCase(), s=$("cSenha").value, s2=$("cSenha2").value;
-  const cl=$("cClin").value;
-  if(n.length<3)return msgE("Digite o seu nome completo."); if(!cl)return msgE("Escolha a sua clínica (ou “Sou gerente”)."); if(!okEmail(e))return msgE("Digite um e-mail válido.");
+  const cl=$("cClin").value, cg=cl==="__gerente"?"Gerente":$("cCargo").value;
+  if(!cl)return msgE("Escolha a sua clínica (ou “Sou gerente”)."); if(!cg)return msgE("Escolha o seu cargo.");
+  if(n.length<5||n.split(/\s+/).filter(Boolean).length<2)return msgE("Digite o seu nome completo (nome e sobrenome)."); if(!okEmail(e))return msgE("Digite um e-mail válido.");
   if(s.length<6)return msgE("A senha precisa ter pelo menos 6 caracteres."); if(s!==s2)return msgE("As duas senhas não são iguais.");
   msgE("Criando…",1); $("bCriar").disabled=true;
-  try{const r=await fetch(`${SBU}/auth/v1/signup?redirect_to=${encodeURIComponent(voltarPara())}`,{method:"POST",headers:{apikey:SBK,"Content-Type":"application/json"},body:JSON.stringify({email:e,password:s,data:cl==="__gerente"?{nome:n.slice(0,80),gerente:true}:{nome:n.slice(0,80),clinica:cl}})});
+  try{const r=await fetch(`${SBU}/auth/v1/signup?redirect_to=${encodeURIComponent(voltarPara())}`,{method:"POST",headers:{apikey:SBK,"Content-Type":"application/json"},body:JSON.stringify({email:e,password:s,data:cl==="__gerente"?{nome:n.slice(0,80),gerente:true,cargo:"Gerente"}:{nome:n.slice(0,80),clinica:cl,cargo:cg}})});
     if(!r.ok){msgE(await erroAuth(r));}
     else{const j=await r.json();
       if(j.access_token){salvarSessao(j); await iniciar();}
@@ -301,11 +305,16 @@ $("bNova").onclick=async()=>{const s=$("nSenha").value, s2=$("nSenha2").value;
   catch(x){msgE("Sem conexão agora. Tente de novo.");}
   $("bNova").disabled=false;};
 function encherClinicas(){const cs=$("cClin"); if(D&&cs.options.length<3)cs.innerHTML='<option value="">Escolha a sua clínica…</option><option value="__gerente">👔 Sou gerente</option>'+D.clinicas.slice().sort((a,b)=>a.nome.localeCompare(b.nome)).map(c=>`<option value="${c.id}">${esc(c.nome)}</option>`).join("");}
+$("cClin").onchange=()=>{$("cCargo").hidden=$("cClin").value==="__gerente";};
 $("irCriar").onclick=()=>{encherClinicas();$("cEmail").value=$("cEmail").value||$("lEmail").value;telaEntrada("fCriar");};
 $("irEsqueci").onclick=()=>{$("rEmail").value=$("rEmail").value||$("lEmail").value;telaEntrada("fEsqueci");};
 document.querySelectorAll(".irEntrar").forEach(x=>x.onclick=()=>telaEntrada("fEntrar"));
 document.querySelectorAll(".sairConta").forEach(x=>x.onclick=sair);
+// Colaboradores e dentistas (cargo diferente de Parceiro) veem só a página da campanha (Willian, 30/12/2026).
+const VOLTA=new URLSearchParams(location.search).get("volta"), CRIAR=new URLSearchParams(location.search).get("criar");
+const soCampanha=p=>p&&p.papel==="parceiro"&&p.cargo&&!/^parceiro/i.test(p.cargo);
 function mostrarApp(){
+  if(soCampanha(P)||VOLTA==="campanha"){location.replace("colaboradores.html");return;}
   $("entrada").hidden=true; $("v5").hidden=true; $("v6").hidden=true; $("app").hidden=false;
   $("quem").innerHTML=`Entrou como ${esc(P.email)} · <span id="sair">sair</span>`;
   $("sair").onclick=sair;
@@ -609,12 +618,12 @@ async function carregarCadastros(el,perm,titulo){
   const opts=v=>`<option value="">Escolha a clínica…</option>`+perm.map(c=>`<option value="${c.id}"${c.id===v?" selected":""}>${esc(c.nome)}</option>`).join("");
   const quando=x=>`Pediu em ${x.criado_em?horaSP(x.criado_em):"—"}${x.decidido_por?` · ${x.status==="aprovado"?"aprovado":"recusado"} por ${esc(x.decidido_por)}${x.decidido_em?" em "+horaSP(x.decidido_em):""}`:""}`;
   const linha=x=>{const minha=x.status==="pendente"||pid.has(x.clinica);
-    return `<div class="cad" data-u="${x.user_id}"><div><b>${esc(x.nome||"(sem nome)")}</b> · ${esc(x.email)}${x.status==="aprovado"?`<div class="em">🏥 ${esc(nomeC(x.clinica))}</div>`:""}${x.status==="pendente"&&x.clinica?`<div class="em">🏥 Escolheu: ${esc(nomeC(x.clinica))}</div>`:""}<div class="em">${quando(x)}</div></div>
+    return `<div class="cad" data-u="${x.user_id}"><div><b>${esc(x.nome||"(sem nome)")}</b> · ${esc(x.email)}${x.cargo?`<div class="em">💼 Cargo: ${esc(x.cargo)}</div>`:""}${x.status==="aprovado"?`<div class="em">🏥 ${esc(nomeC(x.clinica))}</div>`:""}${x.status==="pendente"&&x.clinica?`<div class="em">🏥 Escolheu: ${esc(nomeC(x.clinica))}</div>`:""}<div class="em">${quando(x)}</div></div>
     <div class="cadac">${minha?`<select class="cadsel" aria-label="Clínica">${opts(x.clinica)}</select>`:""}
     ${x.status==="aprovado"?(minha?`<button class="btn2 cadok">Trocar clínica</button><button class="btn2 cadno">Tirar acesso</button>`:""):`<button class="btn2 cadok">Aprovar</button>`}${x.status==="pendente"?`<button class="btn2 cadno">Recusar</button>`:""}</div></div>`;};
   const pend=L.filter(x=>x.status==="pendente"&&(!x.clinica||pid.has(x.clinica))), apr=L.filter(x=>x.status==="aprovado").sort((a,b)=>nomeC(a.clinica).localeCompare(nomeC(b.clinica))), rec=L.filter(x=>x.status==="recusado"&&(!x.clinica||pid.has(x.clinica)));
   el.innerHTML=`<div class="card"><div class="sec" style="margin-top:0">👥 Cadastros${titulo?" · "+esc(titulo):""}</div>
-   <div class="sub">Quem pede acesso cria e-mail e senha no site e fica aguardando. Escolha a clínica da pessoa e aprove; quem não for da equipe, recuse.</div>
+   <div class="sub">Quem pede acesso cria e-mail e senha no site, informa clínica, cargo e nome completo, e fica aguardando. Confira se a pessoa é da equipe, escolha a clínica e aprove; quem não for da equipe, recuse. Colaboradores e dentistas aprovados entram só na página da campanha.</div>
    <div class="erro cadmsg"></div>
    <div class="sec">Aguardando aprovação (${pend.length})</div>${pend.length?pend.map(linha).join(""):'<div class="em">Ninguém aguardando agora.</div>'}
    <details style="margin-top:10px"><summary>Com acesso (${apr.length})</summary>${apr.map(linha).join("")||'<div class="em">Nenhum ainda.</div>'}</details>
